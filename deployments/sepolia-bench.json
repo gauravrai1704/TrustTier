@@ -3,8 +3,8 @@
   "schema": 3,
   "benchmark": true,
   "chainId": 11155111,
-  "deployBlock": 12204015,
-  "deployedAt": "2026-11-24T17:30:13.237Z",
+  "deployBlock": 12238604,
+  "deployedAt": "2026-11-29T19:01:38.111Z",
   "deployer": "0xC76D7c9E5bB0Bf5f5914D0AE13973e232a20769f",
   "verifierMode": "real",
   "modelHash": "0x749c7e40df794f4bd31d4dd12abdcaa1d9219f835d283f2ed4daa4eb85178e11",
@@ -14,8 +14,8 @@
     {
       "id": 0,
       "name": "ETH",
-      "priceFeed": "0x8f6B411B13F2A3D75454A2C0e8cE1036416Bd512",
-      "volatilityFeed": "0xf54DB867Ee1206d17879938926B812B293dC03b2",
+      "priceFeed": "0x577daA31718Ac12133F17B71E70BB2eF6A09D7cD",
+      "volatilityFeed": "0xb95b65575Be89ac0b39E8eD15dcD5e1007715E96",
       "thresholdBps": 8000,
       "mockPriceFeed": true,
       "mockVolatilityFeed": true
@@ -23,8 +23,8 @@
     {
       "id": 1,
       "name": "WBTC",
-      "priceFeed": "0xAf797eEF42578A5d006bB84587aB8e670089D8DC",
-      "volatilityFeed": "0xf024630e76F6DDa15fC9d77c3e7B17022aAd3E56",
+      "priceFeed": "0x69B6E022E022214Bf83Edf4472760a2dcB670c40",
+      "volatilityFeed": "0x3ff25f51b241eF8bE64DA576aBAe1706a649eA6C",
       "thresholdBps": 7500,
       "mockPriceFeed": true,
       "mockVolatilityFeed": true
@@ -32,8 +32,8 @@
     {
       "id": 2,
       "name": "LINK",
-      "priceFeed": "0x238003Fc7372eD00cd57f7fc4046a627292F9496",
-      "volatilityFeed": "0xF27194Ae537b891eE86A5b0c90d9D4EA03117283",
+      "priceFeed": "0x4d682a17d015e459A9a7c02e3C26307AfB22893C",
+      "volatilityFeed": "0xd89EA1F1d66049d685C4C7107eA93c8A1Ea98C3d",
       "thresholdBps": 7000,
       "mockPriceFeed": true,
       "mockVolatilityFeed": true
@@ -41,8 +41,8 @@
     {
       "id": 3,
       "name": "ETH volatile",
-      "priceFeed": "0x30B50f214ad6631e645387A8ee711350a1942631",
-      "volatilityFeed": "0x697b997Eb94Cc83257bF1D7823bd76AdB9E72Ebd",
+      "priceFeed": "0xD98E601cab861ea7b1EC96567468FfFb3407Ec48",
+      "volatilityFeed": "0x047602742756c6E66c0d5fFaB554beb0aa55a809",
       "thresholdBps": 8600,
       "mockPriceFeed": true,
       "mockVolatilityFeed": true
@@ -267,7 +267,7 @@
   "governance": null,
   "contracts": {
     "MockLendingPool": {
-      "address": "0x4Bc2Ad28Bb900F5cDa6Df8892dc4a1c32Ed20002",
+      "address": "0x3D468eCa3861e4a005099Cd2690cF7B39CD5EFaB",
       "abi": [
         {
           "inputs": [],
@@ -865,7 +865,7 @@
       "constructorArgs": []
     },
     "ModelRegistry": {
-      "address": "0xd3854Fc30e470759f49D282001fA66176Bad0eEe",
+      "address": "0xDf46eE5cc134BEAb382b0671D94C1Cd68Ac9a8D8",
       "abi": [
         {
           "inputs": [],
@@ -1136,7 +1136,7 @@
       "constructorArgs": []
     },
     "TierAuditLog": {
-      "address": "0xb418060EdF199f6AFE0C90305ED9b81Af368021A",
+      "address": "0x1DeFc7a61cDEc4ea7356Ba2659C71ECDA3a5edE5",
       "abi": [
         {
           "inputs": [],
@@ -1428,7 +1428,7 @@
       "constructorArgs": []
     },
     "Tier2Verifier": {
-      "address": "0xD5fc1D78c6440c8DB49fC2185a167D128dd71f2C",
+      "address": "0xda8f5DF123F3dD68337b3db36bEd292C2dBe0981",
       "abi": [
         {
           "inputs": [
@@ -1460,7 +1460,7 @@
       "constructorArgs": []
     },
     "LiquidationEngine": {
-      "address": "0xbd9c0004d233e7Ba5F053FC07B515FF09a0148A7",
+      "address": "0x18f2710cb4569D860c953C2832701534551407D6",
       "abi": [
         {
           "inputs": [
@@ -2363,6 +2363,37 @@
           "inputs": [
             {
               "indexed": true,
+              "internalType": "uint256",
+              "name": "version",
+              "type": "uint256"
+            },
+            {
+              "indexed": false,
+              "internalType": "address",
+              "name": "verifier",
+              "type": "address"
+            },
+            {
+              "indexed": false,
+              "internalType": "bytes32",
+              "name": "modelHash",
+              "type": "bytes32"
+            },
+            {
+              "indexed": false,
+              "internalType": "uint256",
+              "name": "weightsHash",
+              "type": "uint256"
+            }
+          ],
+          "name": "Tier2VersionSet",
+          "type": "event"
+        },
+        {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": true,
               "internalType": "address",
               "name": "account",
               "type": "address"
@@ -2915,6 +2946,25 @@
           "type": "function"
         },
         {
+          "inputs": [
+            {
+              "internalType": "uint256",
+              "name": "positionId",
+              "type": "uint256"
+            }
+          ],
+          "name": "claimModelVersion",
+          "outputs": [
+            {
+              "internalType": "uint256",
+              "name": "",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function"
+        },
+        {
           "inputs": [],
           "name": "claimReward",
           "outputs": [
@@ -3222,6 +3272,35 @@
               "internalType": "contract ModelRegistry",
               "name": "",
               "type": "address"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint24",
+              "name": "",
+              "type": "uint24"
+            }
+          ],
+          "name": "modelVersions",
+          "outputs": [
+            {
+              "internalType": "contract ITier2Verifier",
+              "name": "verifier",
+              "type": "address"
+            },
+            {
+              "internalType": "bytes32",
+              "name": "modelHash",
+              "type": "bytes32"
+            },
+            {
+              "internalType": "uint256",
+              "name": "weightsHash",
+              "type": "uint256"
             }
           ],
           "stateMutability": "view",
@@ -3546,6 +3625,19 @@
         },
         {
           "inputs": [],
+          "name": "tier2Version",
+          "outputs": [
+            {
+              "internalType": "uint24",
+              "name": "",
+              "type": "uint24"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function"
+        },
+        {
+          "inputs": [],
           "name": "tier2WeightsHash",
           "outputs": [
             {
@@ -3605,18 +3697,18 @@
       "artifactName": "LiquidationEngine",
       "sourceName": "contracts/LiquidationEngine.sol",
       "constructorArgs": [
-        "0xd3854Fc30e470759f49D282001fA66176Bad0eEe",
-        "0xb418060EdF199f6AFE0C90305ED9b81Af368021A",
-        "0xD5fc1D78c6440c8DB49fC2185a167D128dd71f2C",
+        "0xDf46eE5cc134BEAb382b0671D94C1Cd68Ac9a8D8",
+        "0x1DeFc7a61cDEc4ea7356Ba2659C71ECDA3a5edE5",
+        "0xda8f5DF123F3dD68337b3db36bEd292C2dBe0981",
         "0x749c7e40df794f4bd31d4dd12abdcaa1d9219f835d283f2ed4daa4eb85178e11",
         "10789035407577822182991734412431847775655763839413320722204466885300871089301",
-        "0x4Bc2Ad28Bb900F5cDa6Df8892dc4a1c32Ed20002",
+        "0x3D468eCa3861e4a005099Cd2690cF7B39CD5EFaB",
         10800,
         172800
       ]
     },
     "PositionSource": {
-      "address": "0x4Bc2Ad28Bb900F5cDa6Df8892dc4a1c32Ed20002",
+      "address": "0x3D468eCa3861e4a005099Cd2690cF7B39CD5EFaB",
       "abi": [
         {
           "inputs": [],
@@ -4214,7 +4306,7 @@
       "constructorArgs": []
     },
     "TrustTierLiquidator": {
-      "address": "0x89F54c19D4F25313B8634d676671ba12dc5FDC43",
+      "address": "0xbCfDF7843Ed5827485Af2Ecb9c40e4f70e191728",
       "abi": [
         {
           "inputs": [
@@ -4317,8 +4409,8 @@
       "artifactName": "TrustTierLiquidator",
       "sourceName": "contracts/consumers/TrustTierLiquidator.sol",
       "constructorArgs": [
-        "0xbd9c0004d233e7Ba5F053FC07B515FF09a0148A7",
-        "0x4Bc2Ad28Bb900F5cDa6Df8892dc4a1c32Ed20002"
+        "0x18f2710cb4569D860c953C2832701534551407D6",
+        "0x3D468eCa3861e4a005099Cd2690cF7B39CD5EFaB"
       ]
     }
   }
