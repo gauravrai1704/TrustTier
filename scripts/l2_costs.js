@@ -17,6 +17,12 @@
 // precompiles as Ethereum does. ETH/USD is Chainlink's mainnet feed.
 //
 // Writes off-chain/evaluation/results/l2_costs.json.
+//
+//   L2_REUSE_FEES=1 node scripts/l2_costs.js
+// re-prices the actions with the CURRENT measured gas but the fee data saved in
+// l2_costs.json (gas prices, L1 data fees, ETH/USD, base-fee percentiles), with
+// no network access: for when the contracts change but the fee snapshot should
+// stay the same. The calldata, and so each L1 data fee, depends only on the ABI.
 const fs = require("fs");
 const path = require("path");
 const { ethers } = require("ethers");
@@ -36,12 +42,57 @@ const SOME_CONTRACT = "0x5FbDB2315678afecb367f032d93F642f64180aa3"; // stands in
 
 const art = (p) => JSON.parse(fs.readFileSync(R(p), "utf8")).abi;
 
+// Per position-day and per year from the actions' USD costs (shared by both modes).
+function summarize(c, A, AAVE, GAS, BASE, scale) {
+  const mix = AAVE.policies.adaptive.random.tiers;
+  const n = mix[0] + mix[1] + mix[2];
+  const tt = (mix[0] * A.tier0.usd + mix[1] * (A.tier1.usd + A.tier1_reveal.usd) + mix[2] * A.tier2.usd) / n;
+  c.per_position_day_usd = { trusttier: tt, baseline_onchain_inference: A.baseline_decide.usd, always_zk: A.tier2.usd };
+  const at = (x) => x.exec_usd * scale + x.l1_data_usd;
+  c.per_position_day_usd_p90_base_fee = {
+    trusttier: (mix[0] * at(A.tier0) + mix[1] * (at(A.tier1) + at(A.tier1_reveal)) + mix[2] * at(A.tier2)) / n,
+    baseline_onchain_inference: at(A.baseline_decide), always_zk: at(A.tier2) };
+  c.per_position_year_usd = Object.fromEntries(Object.entries(c.per_position_day_usd).map(([k, v]) => [k, v * 365]));
+  c.min_debt_usd_at_0_5pct = Object.fromEntries(Object.entries(c.per_position_year_usd).map(([k, v]) => [k, v / 0.005]));
+  c.decisions_per_block = { tier0: Math.floor(c.block_gas_limit / GAS.decideHeuristic),
+    tier2: Math.floor(c.block_gas_limit / GAS.decideZkProof), baseline: Math.floor(c.block_gas_limit / BASE.samples.high_risk.decide) };
+  return tt;
+}
+
+// Re-price with the current gas and the saved fee snapshot (no network).
+function reuseFees(GAS, BASE, AAVE) {
+  const dest = R("off-chain/evaluation/results/l2_costs.json");
+  const old = JSON.parse(fs.readFileSync(dest, "utf8"));
+  const gasOf = { tier0: GAS.decideHeuristic, tier1: GAS.decideCommitment, tier1_reveal: GAS.revealCommitment,
+    tier2: GAS.decideZkProof, challenge: GAS.challengeDecision, liquidate: GAS.liquidate,
+    baseline_decide: BASE.samples.high_risk.decide };
+  const out = { measured_at: old.measured_at, eth_usd: old.eth_usd,
+    repriced_at: new Date().toISOString(), note: "fees from measured_at; gas re-measured since", chains: {} };
+  for (const [chain, oc] of Object.entries(old.chains)) {
+    const usdPerGas = oc.actions.tier0.exec_usd / oc.actions.tier0.exec_gas; // gas price x ETH/USD
+    const c = { gas_price_gwei: oc.gas_price_gwei, block_gas_limit: oc.block_gas_limit,
+                base_fee_gwei_1024_blocks: oc.base_fee_gwei_1024_blocks, actions: {} };
+    for (const [name, a] of Object.entries(oc.actions)) {
+      const exec_usd = gasOf[name] * usdPerGas;
+      c.actions[name] = { calldata_bytes: a.calldata_bytes, exec_gas: gasOf[name], exec_usd,
+        l1_data_usd: a.l1_data_usd, usd: exec_usd + a.l1_data_usd };
+    }
+    const scale = Math.max(1, oc.base_fee_gwei_1024_blocks.p90 / oc.gas_price_gwei);
+    const tt = summarize(c, c.actions, AAVE, GAS, BASE, scale);
+    out.chains[chain] = c;
+    console.log(chain, "per pos-day TT $" + tt.toFixed(4), "per year $" + (tt * 365).toFixed(2));
+  }
+  fs.writeFileSync(dest, JSON.stringify(out, null, 2) + "\n");
+  console.log("wrote", dest, "(fees reused from", old.measured_at + ")");
+}
+
 async function main() {
   const GAS = JSON.parse(fs.readFileSync(R("off-chain/evaluation/results/gas_measurements.json"), "utf8"));
   const BASE = JSON.parse(fs.readFileSync(R("off-chain/evaluation/results/baseline_onchain.json"), "utf8"));
   const AAVE = JSON.parse(fs.readFileSync(R("off-chain/evaluation/results/aave_eval.json"), "utf8"));
   const samples = JSON.parse(fs.readFileSync(R("circuits/samples.json"), "utf8"));
   const high = samples.samples.find((s) => s.name === "high_risk");
+  if (process.env.L2_REUSE_FEES) return reuseFees(GAS, BASE, AAVE);
 
   const engine = new ethers.Interface(art("artifacts/contracts/LiquidationEngine.sol/LiquidationEngine.json"));
   const liq = new ethers.Interface(art("artifacts/contracts/consumers/TrustTierLiquidator.sol/TrustTierLiquidator.json"));
@@ -97,24 +148,10 @@ async function main() {
     }
     // Per position-day on real Aave borrowers (random sample, adaptive bands): the
     // tier mix of evaluation/aave_eval.py, every decision TrustTier makes,
-    // against the baseline (model on every position) and always-zk.
-    const mix = AAVE.policies.adaptive.random.tiers;
-    const n = mix[0] + mix[1] + mix[2];
+    // against the baseline (model on every position) and always-zk; also at the
+    // 90th-percentile base fee of the last 1,024 blocks (execution part scaled).
     const A = c.actions;
-    const tt = (mix[0] * A.tier0.usd + mix[1] * (A.tier1.usd + A.tier1_reveal.usd) + mix[2] * A.tier2.usd) / n;
-    c.per_position_day_usd = { trusttier: tt, baseline_onchain_inference: A.baseline_decide.usd, always_zk: A.tier2.usd };
-    // The same at the 90th-percentile base fee of the last 1,024 blocks (execution part scaled).
-    const scale = Math.max(1, pct(0.9) / Number(gasPrice));
-    const at = (x) => x.exec_usd * scale + x.l1_data_usd;
-    c.per_position_day_usd_p90_base_fee = {
-      trusttier: (mix[0] * at(A.tier0) + mix[1] * (at(A.tier1) + at(A.tier1_reveal)) + mix[2] * at(A.tier2)) / n,
-      baseline_onchain_inference: at(A.baseline_decide), always_zk: at(A.tier2) };
-    c.per_position_year_usd = Object.fromEntries(Object.entries(c.per_position_day_usd).map(([k, v]) => [k, v * 365]));
-    // Smallest debt for which a year of daily decisions costs under 0.5% of it.
-    c.min_debt_usd_at_0_5pct = Object.fromEntries(Object.entries(c.per_position_year_usd).map(([k, v]) => [k, v / 0.005]));
-    // Decisions that fit in one block (execution gas only).
-    c.decisions_per_block = { tier0: Math.floor(c.block_gas_limit / GAS.decideHeuristic),
-      tier2: Math.floor(c.block_gas_limit / GAS.decideZkProof), baseline: Math.floor(c.block_gas_limit / BASE.samples.high_risk.decide) };
+    const tt = summarize(c, A, AAVE, GAS, BASE, Math.max(1, pct(0.9) / Number(gasPrice)));
     out.chains[chain] = c;
     console.log(chain, `gas ${c.gas_price_gwei.toFixed(4)} gwei`, "Tier0 $" + A.tier0.usd.toFixed(4), "Tier2 $" + A.tier2.usd.toFixed(4),
       `(L1 data $${A.tier2.l1_data_usd.toFixed(4)})`, "baseline $" + A.baseline_decide.usd.toFixed(4),

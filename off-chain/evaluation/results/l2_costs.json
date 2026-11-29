@@ -1,6 +1,8 @@
 {
   "measured_at": "2026-11-24T13:08:50.716Z",
   "eth_usd": 1699.38013953,
+  "repriced_at": "2026-11-29T10:42:04.739Z",
+  "note": "fees from measured_at; gas re-measured since",
   "chains": {
     "ethereum": {
       "gas_price_gwei": 0.230748591,
@@ -13,78 +15,78 @@
       "actions": {
         "tier0": {
           "calldata_bytes": 68,
-          "exec_gas": 270820,
-          "exec_usd": 0.1061965308975527,
+          "exec_gas": 271074,
+          "exec_usd": 0.10629613180903626,
           "l1_data_usd": 0,
-          "usd": 0.1061965308975527
+          "usd": 0.10629613180903626
         },
         "tier1": {
           "calldata_bytes": 132,
-          "exec_gas": 341390,
-          "exec_usd": 0.1338691148479267,
+          "exec_gas": 341644,
+          "exec_usd": 0.13396871575941027,
           "l1_data_usd": 0,
-          "usd": 0.1338691148479267
+          "usd": 0.13396871575941027
         },
         "tier1_reveal": {
           "calldata_bytes": 324,
-          "exec_gas": 39089,
-          "exec_usd": 0.015327952870003828,
+          "exec_gas": 39177,
+          "exec_usd": 0.015362460272407584,
           "l1_data_usd": 0,
-          "usd": 0.015327952870003828
+          "usd": 0.015362460272407584
         },
         "tier2": {
           "calldata_bytes": 4996,
-          "exec_gas": 1004422,
-          "exec_usd": 0.3938635697407195,
+          "exec_gas": 1004484,
+          "exec_usd": 0.3938878817742313,
           "l1_data_usd": 0,
-          "usd": 0.3938635697407195
+          "usd": 0.3938878817742313
         },
         "challenge": {
           "calldata_bytes": 4964,
-          "exec_gas": 804800,
-          "exec_usd": 0.31558588016524036,
+          "exec_gas": 797569,
+          "exec_usd": 0.312750391224541,
           "l1_data_usd": 0,
-          "usd": 0.31558588016524036
+          "usd": 0.312750391224541
         },
         "liquidate": {
           "calldata_bytes": 36,
-          "exec_gas": 96582,
-          "exec_usd": 0.03787265839726547,
+          "exec_gas": 96560,
+          "exec_usd": 0.03786403154666453,
           "l1_data_usd": 0,
-          "usd": 0.03787265839726547
+          "usd": 0.03786403154666453
         },
         "baseline_decide": {
           "calldata_bytes": 68,
-          "exec_gas": 303009,
-          "exec_usd": 0.118818789715444,
+          "exec_gas": 303076,
+          "exec_usd": 0.11884506239681958,
           "l1_data_usd": 0,
-          "usd": 0.118818789715444
+          "usd": 0.11884506239681958
         }
       },
       "per_position_day_usd": {
-        "trusttier": 0.1337346509788516,
-        "baseline_onchain_inference": 0.118818789715444,
-        "always_zk": 0.3938635697407195
+        "trusttier": 0.13383796042351523,
+        "baseline_onchain_inference": 0.11884506239681958,
+        "always_zk": 0.3938878817742313
       },
       "per_position_day_usd_p90_base_fee": {
-        "trusttier": 0.1337346509788516,
-        "baseline_onchain_inference": 0.118818789715444,
-        "always_zk": 0.3938635697407195
+        "trusttier": 0.13383796042351523,
+        "baseline_onchain_inference": 0.11884506239681958,
+        "always_zk": 0.3938878817742313
       },
       "per_position_year_usd": {
-        "trusttier": 48.81314760728083,
-        "baseline_onchain_inference": 43.36885824613706,
-        "always_zk": 143.76020295536262
+        "trusttier": 48.850855554583056,
+        "baseline_onchain_inference": 43.378447774839145,
+        "always_zk": 143.76907684759442
       },
       "min_debt_usd_at_0_5pct": {
-        "trusttier": 9762.629521456167,
-        "baseline_onchain_inference": 8673.771649227412,
-        "always_zk": 28752.040591072524
+        "trusttier": 9770.171110916612,
+        "baseline_onchain_inference": 8675.689554967828,
+        "always_zk": 28753.815369518885
       },
       "decisions_per_block": {
         "tier0": 221,
         "tier2": 59,
-        "baseline": 198
+        "baseline": 197
       }
     },
     "base": {
@@ -98,78 +100,78 @@
       "actions": {
         "tier0": {
           "calldata_bytes": 68,
-          "exec_gas": 270820,
-          "exec_usd": 0.0031835097787067616,
+          "exec_gas": 271074,
+          "exec_usd": 0.0031864955681011617,
           "l1_data_usd": 0.000002696121695464749,
-          "usd": 0.003186205900402226
+          "usd": 0.0031891916897966266
         },
         "tier1": {
           "calldata_bytes": 132,
-          "exec_gas": 341390,
-          "exec_usd": 0.004013065517143125,
+          "exec_gas": 341644,
+          "exec_usd": 0.004016051306537526,
           "l1_data_usd": 0.0000034526642279278394,
-          "usd": 0.004016518181371053
+          "usd": 0.004019503970765454
         },
         "tier1_reveal": {
           "calldata_bytes": 324,
-          "exec_gas": 39089,
-          "exec_usd": 0.0004594941796760527,
+          "exec_gas": 39177,
+          "exec_usd": 0.00046052862639537256,
           "l1_data_usd": 0.0000039037253878003516,
-          "usd": 0.000463397905063853
+          "usd": 0.00046443235178317293
         },
         "tier2": {
           "calldata_bytes": 4996,
-          "exec_gas": 1004422,
-          "exec_usd": 0.011807057303552922,
+          "exec_gas": 1004484,
+          "exec_usd": 0.01180778611828699,
           "l1_data_usd": 0.0001087979980936362,
-          "usd": 0.011915855301646558
+          "usd": 0.011916584116380627
         },
         "challenge": {
           "calldata_bytes": 4964,
-          "exec_gas": 804800,
-          "exec_usd": 0.009460485451234036,
+          "exec_gas": 797569,
+          "exec_usd": 0.009375484494104473,
           "l1_data_usd": 0.00010854991445613115,
-          "usd": 0.009569035365690166
+          "usd": 0.009484034408560604
         },
         "liquidate": {
           "calldata_bytes": 36,
-          "exec_gas": 96582,
-          "exec_usd": 0.0011353287846062195,
+          "exec_gas": 96560,
+          "exec_usd": 0.0011350701729263897,
           "l1_data_usd": 0.000002696121695464749,
-          "usd": 0.0011380249063016844
+          "usd": 0.0011377662946218546
         },
         "baseline_decide": {
           "calldata_bytes": 68,
-          "exec_gas": 303009,
-          "exec_usd": 0.003561893931527055,
+          "exec_gas": 303076,
+          "exec_usd": 0.003562681521642901,
           "l1_data_usd": 0.000002696121695464749,
-          "usd": 0.0035645900532225196
+          "usd": 0.003565377643338366
         }
       },
       "per_position_day_usd": {
-        "trusttier": 0.004019216194472716,
-        "baseline_onchain_inference": 0.0035645900532225196,
-        "always_zk": 0.011915855301646558
+        "trusttier": 0.004022313156534845,
+        "baseline_onchain_inference": 0.003565377643338366,
+        "always_zk": 0.011916584116380627
       },
       "per_position_day_usd_p90_base_fee": {
-        "trusttier": 0.004019216194472716,
-        "baseline_onchain_inference": 0.00356459005322252,
-        "always_zk": 0.011915855301646558
+        "trusttier": 0.004022313156534845,
+        "baseline_onchain_inference": 0.003565377643338366,
+        "always_zk": 0.011916584116380627
       },
       "per_position_year_usd": {
-        "trusttier": 1.4670139109825413,
-        "baseline_onchain_inference": 1.3010753694262196,
-        "always_zk": 4.3492871851009935
+        "trusttier": 1.4681443021352185,
+        "baseline_onchain_inference": 1.3013628398185035,
+        "always_zk": 4.349553202478929
       },
       "min_debt_usd_at_0_5pct": {
-        "trusttier": 293.40278219650827,
-        "baseline_onchain_inference": 260.2150738852439,
-        "always_zk": 869.8574370201987
+        "trusttier": 293.6288604270437,
+        "baseline_onchain_inference": 260.2725679637007,
+        "always_zk": 869.9106404957857
       },
       "decisions_per_block": {
         "tier0": 147,
         "tier2": 39,
-        "baseline": 132
+        "baseline": 131
       }
     },
     "optimism": {
@@ -183,78 +185,78 @@
       "actions": {
         "tier0": {
           "calldata_bytes": 68,
-          "exec_gas": 270820,
-          "exec_usd": 0.0004752184557784423,
+          "exec_gas": 271074,
+          "exec_usd": 0.00047566415952176894,
           "l1_data_usd": 0.000004592619423912827,
-          "usd": 0.0004798110752023551
+          "usd": 0.00048025677894568175
         },
         "tier1": {
           "calldata_bytes": 132,
-          "exec_gas": 341390,
-          "exec_usd": 0.0005990503973790799,
+          "exec_gas": 341644,
+          "exec_usd": 0.0005994961011224065,
           "l1_data_usd": 0.000005804492282041155,
-          "usd": 0.000604854889661121
+          "usd": 0.0006053005934044477
         },
         "tier1_reveal": {
           "calldata_bytes": 324,
-          "exec_gas": 39089,
-          "exec_usd": 0.00006859099851533687,
+          "exec_gas": 39177,
+          "exec_usd": 0.00006874541556026894,
           "l1_data_usd": 0.0000065728375125898014,
-          "usd": 0.00007516383602792667
+          "usd": 0.00007531825307285874
         },
         "tier2": {
           "calldata_bytes": 4996,
-          "exec_gas": 1004422,
-          "exec_usd": 0.0017624986034631659,
+          "exec_gas": 1004484,
+          "exec_usd": 0.001762607397290277,
           "l1_data_usd": 0.00018525152070750445,
-          "usd": 0.00194775012417067
+          "usd": 0.0019478589179977815
         },
         "challenge": {
           "calldata_bytes": 4964,
-          "exec_gas": 804800,
-          "exec_usd": 0.001412214065469649,
+          "exec_gas": 797569,
+          "exec_usd": 0.001399525546698015,
           "l1_data_usd": 0.00018482893083163735,
-          "usd": 0.0015970429963012864
+          "usd": 0.0015843544775296524
         },
         "liquidate": {
           "calldata_bytes": 36,
-          "exec_gas": 96582,
-          "exec_usd": 0.0001694762162912396,
+          "exec_gas": 96560,
+          "exec_usd": 0.0001694376120300066,
           "l1_data_usd": 0.000004592619423912827,
-          "usd": 0.00017406883571515242
+          "usd": 0.00017403023145391944
         },
         "baseline_decide": {
           "calldata_bytes": 68,
-          "exec_gas": 303009,
-          "exec_usd": 0.0005317017541797873,
+          "exec_gas": 303076,
+          "exec_usd": 0.0005318193217026334,
           "l1_data_usd": 0.000004592619423912827,
-          "usd": 0.0005362943736037003
+          "usd": 0.0005364119411265463
         }
       },
       "per_position_day_usd": {
-        "trusttier": 0.0006157508766164928,
-        "baseline_onchain_inference": 0.0005362943736037003,
-        "always_zk": 0.00194775012417067
+        "trusttier": 0.0006162131756609668,
+        "baseline_onchain_inference": 0.0005364119411265463,
+        "always_zk": 0.0019478589179977815
       },
       "per_position_day_usd_p90_base_fee": {
-        "trusttier": 0.0006157508766164928,
-        "baseline_onchain_inference": 0.0005362943736037002,
-        "always_zk": 0.0019477501241706703
+        "trusttier": 0.0006162131756609668,
+        "baseline_onchain_inference": 0.0005364119411265463,
+        "always_zk": 0.0019478589179977815
       },
       "per_position_year_usd": {
-        "trusttier": 0.22474906996501987,
-        "baseline_onchain_inference": 0.1957474463653506,
-        "always_zk": 0.7109287953222946
+        "trusttier": 0.22491780911625286,
+        "baseline_onchain_inference": 0.1957903585111894,
+        "always_zk": 0.7109685050691903
       },
       "min_debt_usd_at_0_5pct": {
-        "trusttier": 44.94981399300397,
-        "baseline_onchain_inference": 39.14948927307012,
-        "always_zk": 142.18575906445892
+        "trusttier": 44.983561823250575,
+        "baseline_onchain_inference": 39.158071702237876,
+        "always_zk": 142.19370101383805
       },
       "decisions_per_block": {
         "tier0": 147,
         "tier2": 39,
-        "baseline": 132
+        "baseline": 131
       }
     },
     "arbitrum": {
@@ -268,78 +270,78 @@
       "actions": {
         "tier0": {
           "calldata_bytes": 68,
-          "exec_gas": 270820,
-          "exec_usd": 0.009360999471742047,
+          "exec_gas": 271074,
+          "exec_usd": 0.00936977908131971,
           "l1_data_usd": 0.000023246765783988448,
-          "usd": 0.009384246237526036
+          "usd": 0.009393025847103697
         },
         "tier1": {
           "calldata_bytes": 132,
-          "exec_gas": 341390,
-          "exec_usd": 0.011800279187866544,
+          "exec_gas": 341644,
+          "exec_usd": 0.011809058797444207,
           "l1_data_usd": 0.000030336688486436538,
-          "usd": 0.01183061587635298
+          "usd": 0.011839395485930644
         },
         "tier1_reveal": {
           "calldata_bytes": 324,
-          "exec_gas": 39089,
-          "exec_usd": 0.0013511266093749533,
+          "exec_gas": 39177,
+          "exec_usd": 0.001354168363874301,
           "l1_data_usd": 0.00003572230284694999,
-          "usd": 0.0013868489122219035
+          "usd": 0.0013898906667212509
         },
         "tier2": {
           "calldata_bytes": 4996,
-          "exec_gas": 1004422,
-          "exec_usd": 0.03471824020163241,
+          "exec_gas": 1004484,
+          "exec_usd": 0.03472038325593877,
           "l1_data_usd": 0.0005323577536867032,
-          "usd": 0.03525059795531911
+          "usd": 0.03525274100962547
         },
         "challenge": {
           "calldata_bytes": 4964,
-          "exec_gas": 804800,
-          "exec_usd": 0.027818227512214754,
+          "exec_gas": 797569,
+          "exec_usd": 0.027568285162387685,
           "l1_data_usd": 0.000531331545603085,
-          "usd": 0.028349559057817837
+          "usd": 0.02809961670799077
         },
         "liquidate": {
           "calldata_bytes": 36,
-          "exec_gas": 96582,
-          "exec_usd": 0.003338394693817998,
+          "exec_gas": 96560,
+          "exec_usd": 0.0033376342551931617,
           "l1_data_usd": 0.000019622844433961283,
-          "usd": 0.00335801753825196
+          "usd": 0.0033572570996271227
         },
         "baseline_decide": {
           "calldata_bytes": 68,
-          "exec_gas": 303009,
-          "exec_usd": 0.010473624876054523,
+          "exec_gas": 303076,
+          "exec_usd": 0.010475940757321072,
           "l1_data_usd": 0.000023272004977820748,
-          "usd": 0.010496896881032343
+          "usd": 0.010499212762298893
         }
       },
       "per_position_day_usd": {
-        "trusttier": 0.011852469130555815,
-        "baseline_onchain_inference": 0.010496896881032343,
-        "always_zk": 0.03525059795531911
+        "trusttier": 0.01186157563948552,
+        "baseline_onchain_inference": 0.010499212762298893,
+        "always_zk": 0.03525274100962547
       },
       "per_position_day_usd_p90_base_fee": {
-        "trusttier": 0.011852469130555812,
-        "baseline_onchain_inference": 0.010496896881032345,
-        "always_zk": 0.03525059795531911
+        "trusttier": 0.01186157563948552,
+        "baseline_onchain_inference": 0.010499212762298893,
+        "always_zk": 0.03525274100962547
       },
       "per_position_year_usd": {
-        "trusttier": 4.326151232652872,
-        "baseline_onchain_inference": 3.831367361576805,
-        "always_zk": 12.866468253691476
+        "trusttier": 4.329475108412215,
+        "baseline_onchain_inference": 3.832212658239096,
+        "always_zk": 12.867250468513298
       },
       "min_debt_usd_at_0_5pct": {
-        "trusttier": 865.2302465305745,
-        "baseline_onchain_inference": 766.273472315361,
-        "always_zk": 2573.293650738295
+        "trusttier": 865.8950216824429,
+        "baseline_onchain_inference": 766.4425316478191,
+        "always_zk": 2573.4500937026596
       },
       "decisions_per_block": {
-        "tier0": 4157373557,
-        "tier2": 1120943096,
-        "baseline": 3715730908
+        "tier0": 4153478042,
+        "tier2": 1120873908,
+        "baseline": 3714909484
       }
     }
   }

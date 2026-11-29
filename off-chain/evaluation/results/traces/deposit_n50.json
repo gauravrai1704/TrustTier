@@ -17,10 +17,10 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#6fbf3b49b523bc27464b7dbfa6311951351b1d3efd07aa2ee4d1ce319801a0cf",
-    "LiquidationEngine#a",
+    "LiquidationEngine#c0fe3ac15929d25201e62b8c796afb6745bcdd80b8be9470092f43535ba0b48e",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#c8d233a0ebef7c9a17d2b0b17eea62cca39002a128ccf419119b4a1a1f1e742d",
     "LendingPool#c8d233a0ebef7c9a17d2b0b17eea62cca39002a128ccf419119b4a1a1f1e7428",
@@ -35,24 +35,24 @@
     "LendingPool#c8d233a0ebef7c9a17d2b0b17eea62cca39002a128ccf419119b4a1a1f1e742b",
     "LendingPool#c8d233a0ebef7c9a17d2b0b17eea62cca39002a128ccf419119b4a1a1f1e742c",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#bb3bba1210502f3fdd87eae9d3d764c8c4bd62c45301d5b2b1596373dcb3b3b3",
+    "LiquidationEngine#4f31f50983ecb6fa34df4893f0e696549cf96fa110b9492423820384d667e8cc",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#a4e0f4432e44d027a7b3f953940f096bca7a9bd910297cad2ba7c703c2b799d4",
     "TierAuditLog#fc111d09a6e2f0958402cbe16a5aef32c9d8ddb9a4df7271140de57bfed6525a"
    ],
    "writes": [
-    "LiquidationEngine#6fbf3b49b523bc27464b7dbfa6311951351b1d3efd07aa2ee4d1ce319801a0cf",
-    "LiquidationEngine#bb3bba1210502f3fdd87eae9d3d764c8c4bd62c45301d5b2b1596373dcb3b3b3",
-    "LiquidationEngine#6fbf3b49b523bc27464b7dbfa6311951351b1d3efd07aa2ee4d1ce319801a0ce",
-    "LiquidationEngine#6fbf3b49b523bc27464b7dbfa6311951351b1d3efd07aa2ee4d1ce319801a0d0",
+    "LiquidationEngine#c0fe3ac15929d25201e62b8c796afb6745bcdd80b8be9470092f43535ba0b48e",
+    "LiquidationEngine#4f31f50983ecb6fa34df4893f0e696549cf96fa110b9492423820384d667e8cc",
+    "LiquidationEngine#c0fe3ac15929d25201e62b8c796afb6745bcdd80b8be9470092f43535ba0b48d",
+    "LiquidationEngine#c0fe3ac15929d25201e62b8c796afb6745bcdd80b8be9470092f43535ba0b48f",
     "TierAuditLog#a4e0f4432e44d027a7b3f953940f096bca7a9bd910297cad2ba7c703c2b799d3",
     "TierAuditLog#a4e0f4432e44d027a7b3f953940f096bca7a9bd910297cad2ba7c703c2b799d4",
     "TierAuditLog#a4e0f4432e44d027a7b3f953940f096bca7a9bd910297cad2ba7c703c2b799d5",
@@ -61,9 +61,9 @@
     "TierAuditLog#fc111d09a6e2f0958402cbe16a5aef32c9d8ddb9a4df7271140de57bfed6525a"
    ],
    "balances": [
-    "account:0xd2335623b5ccddcee7f7e2f48b7ccf148fc0b5d7"
+    "account:0x7f70375ef849618f25c61e525372733bb7ec562a"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 1,
@@ -72,10 +72,10 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#b705463cf5f7356780ee6e96132d37412c1b5816a4d207b8dcd42c349767458",
-    "LiquidationEngine#a",
+    "LiquidationEngine#eab6bc3746954d8a0719de62c86ea908d362be2a58c781ada1046727253f9df3",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#4db623e5c4870b62d3fc9b4e8f893a1a77627d75ab45d9ff7e56ba19564af9a0",
     "LendingPool#4db623e5c4870b62d3fc9b4e8f893a1a77627d75ab45d9ff7e56ba19564af99b",
@@ -90,24 +90,24 @@
     "LendingPool#4db623e5c4870b62d3fc9b4e8f893a1a77627d75ab45d9ff7e56ba19564af99e",
     "LendingPool#4db623e5c4870b62d3fc9b4e8f893a1a77627d75ab45d9ff7e56ba19564af99f",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#344ba4d9a1159703e85de260146728f19a9a171fc44b24b8ff29cf6d3f6ddb16",
+    "LiquidationEngine#92e2ca3dc6f8f923709860a861bddf5206a7b29c26da704062b6bdea936c4f02",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#3a5ea591190eeb3f8fcdced843c78df04ec0dfd42f5510375207515664fa0a76",
     "TierAuditLog#85aaa47b6dc46495bb8824fad4583769726fea36efd831a35556690b830a8fbe"
    ],
    "writes": [
-    "LiquidationEngine#b705463cf5f7356780ee6e96132d37412c1b5816a4d207b8dcd42c349767458",
-    "LiquidationEngine#344ba4d9a1159703e85de260146728f19a9a171fc44b24b8ff29cf6d3f6ddb16",
-    "LiquidationEngine#b705463cf5f7356780ee6e96132d37412c1b5816a4d207b8dcd42c349767457",
-    "LiquidationEngine#b705463cf5f7356780ee6e96132d37412c1b5816a4d207b8dcd42c349767459",
+    "LiquidationEngine#eab6bc3746954d8a0719de62c86ea908d362be2a58c781ada1046727253f9df3",
+    "LiquidationEngine#92e2ca3dc6f8f923709860a861bddf5206a7b29c26da704062b6bdea936c4f02",
+    "LiquidationEngine#eab6bc3746954d8a0719de62c86ea908d362be2a58c781ada1046727253f9df2",
+    "LiquidationEngine#eab6bc3746954d8a0719de62c86ea908d362be2a58c781ada1046727253f9df4",
     "TierAuditLog#3a5ea591190eeb3f8fcdced843c78df04ec0dfd42f5510375207515664fa0a75",
     "TierAuditLog#3a5ea591190eeb3f8fcdced843c78df04ec0dfd42f5510375207515664fa0a76",
     "TierAuditLog#3a5ea591190eeb3f8fcdced843c78df04ec0dfd42f5510375207515664fa0a77",
@@ -116,9 +116,9 @@
     "TierAuditLog#85aaa47b6dc46495bb8824fad4583769726fea36efd831a35556690b830a8fbe"
    ],
    "balances": [
-    "account:0xe5afa0bc392251d00d6695efd9f15dc3a9c34743"
+    "account:0x81ec05bcff1072b61aa25bf03343862714027d2d"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 2,
@@ -127,12 +127,12 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346522,
+   "gasUsed": 346882,
    "reads": [
-    "LiquidationEngine#dd2af3330d298808a303a10bc360333536e7697099bb3fe7200b0c272de66559",
+    "LiquidationEngine#ad2085924f073c582f946bd77dc0abaa9c2630e9d25fd72a62a7ae1d39c64196",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#467a5c61216cad3003bc3395c339807c735d5c3d989ca4bc0ef2a37e14ce267e",
     "LendingPool#467a5c61216cad3003bc3395c339807c735d5c3d989ca4bc0ef2a37e14ce2679",
@@ -147,25 +147,25 @@
     "LendingPool#467a5c61216cad3003bc3395c339807c735d5c3d989ca4bc0ef2a37e14ce267c",
     "LendingPool#467a5c61216cad3003bc3395c339807c735d5c3d989ca4bc0ef2a37e14ce267d",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#e1d7e282a70ab88b4e7b8d56727f1eed5c5f06043eb2226953057351c6b0d159",
+    "LiquidationEngine#da47601bbf16d151d51776ab074cc1fad8111cfe3f93ed3e9155c8a970266d6f",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#50d9dffd10eb4437a15e8bb1c50afee98ea231805f136fb9a057e7aaeec448af",
     "TierAuditLog#ffe031ee7f67944a037276fd51f48fcc2fe05a729c43144606bc8777da8014f"
    ],
    "writes": [
-    "LiquidationEngine#dd2af3330d298808a303a10bc360333536e7697099bb3fe7200b0c272de66559",
-    "LiquidationEngine#e1d7e282a70ab88b4e7b8d56727f1eed5c5f06043eb2226953057351c6b0d159",
-    "LiquidationEngine#dd2af3330d298808a303a10bc360333536e7697099bb3fe7200b0c272de66558",
-    "LiquidationEngine#dd2af3330d298808a303a10bc360333536e7697099bb3fe7200b0c272de6655a",
+    "LiquidationEngine#ad2085924f073c582f946bd77dc0abaa9c2630e9d25fd72a62a7ae1d39c64196",
+    "LiquidationEngine#da47601bbf16d151d51776ab074cc1fad8111cfe3f93ed3e9155c8a970266d6f",
     "LiquidationEngine#ad2085924f073c582f946bd77dc0abaa9c2630e9d25fd72a62a7ae1d39c64195",
+    "LiquidationEngine#ad2085924f073c582f946bd77dc0abaa9c2630e9d25fd72a62a7ae1d39c64197",
+    "LiquidationEngine#7c16d5886e618926ff2a48ede610aee33ddc3e26b240b1a3e692dab251ff80af",
     "TierAuditLog#50d9dffd10eb4437a15e8bb1c50afee98ea231805f136fb9a057e7aaeec448ae",
     "TierAuditLog#50d9dffd10eb4437a15e8bb1c50afee98ea231805f136fb9a057e7aaeec448af",
     "TierAuditLog#50d9dffd10eb4437a15e8bb1c50afee98ea231805f136fb9a057e7aaeec448b0",
@@ -174,9 +174,9 @@
     "TierAuditLog#ffe031ee7f67944a037276fd51f48fcc2fe05a729c43144606bc8777da8014f"
    ],
    "balances": [
-    "account:0x9471163ba00824e03012891fa47f1bcd9d3ac331"
+    "account:0xa01738ce380cd1a8705f61138fb859e98bcf1d4a"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 3,
@@ -185,10 +185,10 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#a5049387d9cb649c59f4bda666105ba636c2a103d8e2b232ba4d125737cd214a",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b9bec7e2561f624fe753ff070f1599b306cbf59fafd4e8d5a8184a1ea1841bcf",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#e2689cd4a84e23ad2f564004f1c9013e9589d260bde6380aba3ca7e09e4df411",
     "LendingPool#e2689cd4a84e23ad2f564004f1c9013e9589d260bde6380aba3ca7e09e4df40c",
@@ -203,24 +203,24 @@
     "LendingPool#e2689cd4a84e23ad2f564004f1c9013e9589d260bde6380aba3ca7e09e4df40f",
     "LendingPool#e2689cd4a84e23ad2f564004f1c9013e9589d260bde6380aba3ca7e09e4df410",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#5feba96437d735a776f3a9c9d4696fe9495139da6be0ad77e76594697e8cadea",
+    "LiquidationEngine#64cccfa5c59da2ae72a7f8750b42845ae68841239e5a01209e1de542a31b1adf",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#b98b78633099fa36ed8b8680c4f8092689e1e04080eb9cbb077ca38a14d7e385",
     "TierAuditLog#405aad32e1adbac89bb7f176e338b8fc6e994ca210c9bb7bdca249b465942250"
    ],
    "writes": [
-    "LiquidationEngine#a5049387d9cb649c59f4bda666105ba636c2a103d8e2b232ba4d125737cd214a",
-    "LiquidationEngine#5feba96437d735a776f3a9c9d4696fe9495139da6be0ad77e76594697e8cadea",
-    "LiquidationEngine#a5049387d9cb649c59f4bda666105ba636c2a103d8e2b232ba4d125737cd2149",
-    "LiquidationEngine#a5049387d9cb649c59f4bda666105ba636c2a103d8e2b232ba4d125737cd214b",
+    "LiquidationEngine#b9bec7e2561f624fe753ff070f1599b306cbf59fafd4e8d5a8184a1ea1841bcf",
+    "LiquidationEngine#64cccfa5c59da2ae72a7f8750b42845ae68841239e5a01209e1de542a31b1adf",
+    "LiquidationEngine#b9bec7e2561f624fe753ff070f1599b306cbf59fafd4e8d5a8184a1ea1841bce",
+    "LiquidationEngine#b9bec7e2561f624fe753ff070f1599b306cbf59fafd4e8d5a8184a1ea1841bd0",
     "TierAuditLog#b98b78633099fa36ed8b8680c4f8092689e1e04080eb9cbb077ca38a14d7e384",
     "TierAuditLog#b98b78633099fa36ed8b8680c4f8092689e1e04080eb9cbb077ca38a14d7e385",
     "TierAuditLog#b98b78633099fa36ed8b8680c4f8092689e1e04080eb9cbb077ca38a14d7e386",
@@ -229,9 +229,9 @@
     "TierAuditLog#405aad32e1adbac89bb7f176e338b8fc6e994ca210c9bb7bdca249b465942250"
    ],
    "balances": [
-    "account:0xfc6f919d36eb936de7bc01f299bb344160326180"
+    "account:0x2a9d5507e54be378adff29353a275e9bb03bccfb"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 4,
@@ -240,13 +240,13 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287144,
+   "gasUsed": 287312,
    "reads": [
-    "LiquidationEngine#f7ec87cdd76be095e18903c05f30ffa226747789e75e20cc72401476b11a394c",
+    "LiquidationEngine#76e03eaa7af9af5522fce0f6a91d10c6a1f021c1595ee08481e3f4b76adf27b",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#38ccf7fe89e68e9cb9e9fc31f6d47173231206ebecc0bf076a9068dce0437183",
     "LendingPool#38ccf7fe89e68e9cb9e9fc31f6d47173231206ebecc0bf076a9068dce043717e",
@@ -261,14 +261,14 @@
     "LendingPool#38ccf7fe89e68e9cb9e9fc31f6d47173231206ebecc0bf076a9068dce0437181",
     "LendingPool#38ccf7fe89e68e9cb9e9fc31f6d47173231206ebecc0bf076a9068dce0437182",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -278,7 +278,7 @@
     "TierAuditLog#9f4e12e393433b9749089d7660b578840ae05c9423ce1aefceb0c80c340a21c6"
    ],
    "writes": [
-    "LiquidationEngine#f7ec87cdd76be095e18903c05f30ffa226747789e75e20cc72401476b11a394c",
+    "LiquidationEngine#76e03eaa7af9af5522fce0f6a91d10c6a1f021c1595ee08481e3f4b76adf27b",
     "TierAuditLog#20b9f448bd756afc257978f9292eb690e01b69b27011d24a9e480dc936eddce6",
     "TierAuditLog#20b9f448bd756afc257978f9292eb690e01b69b27011d24a9e480dc936eddce7",
     "TierAuditLog#20b9f448bd756afc257978f9292eb690e01b69b27011d24a9e480dc936eddce8",
@@ -287,9 +287,9 @@
     "TierAuditLog#9f4e12e393433b9749089d7660b578840ae05c9423ce1aefceb0c80c340a21c6"
    ],
    "balances": [
-    "account:0x425ff48aabfa660c780f1753cff59654de28d8db"
+    "account:0x0482fd52ac9915e29b1352bce5f36aae2825e3bb"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 5,
@@ -298,12 +298,12 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346522,
+   "gasUsed": 346882,
    "reads": [
-    "LiquidationEngine#a206051e911305809ddd48cf2baa7ead2c7fb038e505e1d02f9e6c2ce72930d",
+    "LiquidationEngine#3757bb026b72bf4f9cbbbf8f2bafe0ea3d356ae6d8f07ef005aafb99b4cbde41",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#40165e7164257b249280bf839a50283d248062ed7b0e6d8820cb6c506bfcf7d8",
     "LendingPool#40165e7164257b249280bf839a50283d248062ed7b0e6d8820cb6c506bfcf7d3",
@@ -318,25 +318,25 @@
     "LendingPool#40165e7164257b249280bf839a50283d248062ed7b0e6d8820cb6c506bfcf7d6",
     "LendingPool#40165e7164257b249280bf839a50283d248062ed7b0e6d8820cb6c506bfcf7d7",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#d5c3f79220cb0c3b4c67ae79cc0a0973f376d339f62a2bd8f79738b9977eed2e",
+    "LiquidationEngine#65989838833ccd8a09bf8c674fd55b618a4ea1d9514d4b17c3f4d9b8b5d04a9",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#c0c7c7c9a2a6655862feea3cc7ff13629582293fcfe0e1094efb20897bb02a66",
     "TierAuditLog#6a2b6bffaca788160f671fa62d34758b717f75a90ad5a468757c50d61f33c443"
    ],
    "writes": [
-    "LiquidationEngine#a206051e911305809ddd48cf2baa7ead2c7fb038e505e1d02f9e6c2ce72930d",
-    "LiquidationEngine#d5c3f79220cb0c3b4c67ae79cc0a0973f376d339f62a2bd8f79738b9977eed2e",
-    "LiquidationEngine#a206051e911305809ddd48cf2baa7ead2c7fb038e505e1d02f9e6c2ce72930c",
-    "LiquidationEngine#a206051e911305809ddd48cf2baa7ead2c7fb038e505e1d02f9e6c2ce72930e",
+    "LiquidationEngine#3757bb026b72bf4f9cbbbf8f2bafe0ea3d356ae6d8f07ef005aafb99b4cbde41",
+    "LiquidationEngine#65989838833ccd8a09bf8c674fd55b618a4ea1d9514d4b17c3f4d9b8b5d04a9",
     "LiquidationEngine#3757bb026b72bf4f9cbbbf8f2bafe0ea3d356ae6d8f07ef005aafb99b4cbde40",
+    "LiquidationEngine#3757bb026b72bf4f9cbbbf8f2bafe0ea3d356ae6d8f07ef005aafb99b4cbde42",
+    "LiquidationEngine#765724b689e31218aaf382b54d4ef85ae8209f9da80544d7ed82a51797a64b6d",
     "TierAuditLog#c0c7c7c9a2a6655862feea3cc7ff13629582293fcfe0e1094efb20897bb02a65",
     "TierAuditLog#c0c7c7c9a2a6655862feea3cc7ff13629582293fcfe0e1094efb20897bb02a66",
     "TierAuditLog#c0c7c7c9a2a6655862feea3cc7ff13629582293fcfe0e1094efb20897bb02a67",
@@ -345,9 +345,9 @@
     "TierAuditLog#6a2b6bffaca788160f671fa62d34758b717f75a90ad5a468757c50d61f33c443"
    ],
    "balances": [
-    "account:0x28e5c8614ab71a9e849ad2f5a3e41a86598dcd01"
+    "account:0xc618f19fc630fc21fbfa8e6ca9a710b4f2beaaf8"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 6,
@@ -356,13 +356,13 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287144,
+   "gasUsed": 287312,
    "reads": [
-    "LiquidationEngine#5f3c6c0b1e50e87c0039700bc4a6903edf183a5a76d5ce6710939618d0c56d37",
+    "LiquidationEngine#49497add93d4f18e64063a8f7817b0e4355b1c78d57825bcccbfc59b42a6106",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#af2afaf35ad6da1368c28c91ba52a84b6fc26e5aa0d9b26dc4fa0373e4d12c35",
     "LendingPool#af2afaf35ad6da1368c28c91ba52a84b6fc26e5aa0d9b26dc4fa0373e4d12c30",
@@ -377,14 +377,14 @@
     "LendingPool#af2afaf35ad6da1368c28c91ba52a84b6fc26e5aa0d9b26dc4fa0373e4d12c33",
     "LendingPool#af2afaf35ad6da1368c28c91ba52a84b6fc26e5aa0d9b26dc4fa0373e4d12c34",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -394,7 +394,7 @@
     "TierAuditLog#bb7ea1d025e27e153f156855239b4b128e9da3a64a6f0a0270f8920989588142"
    ],
    "writes": [
-    "LiquidationEngine#5f3c6c0b1e50e87c0039700bc4a6903edf183a5a76d5ce6710939618d0c56d37",
+    "LiquidationEngine#49497add93d4f18e64063a8f7817b0e4355b1c78d57825bcccbfc59b42a6106",
     "TierAuditLog#5859c04fd0363b95e824b76bab6d064bf500fe171eea5114a198e11ac4dfbbf0",
     "TierAuditLog#5859c04fd0363b95e824b76bab6d064bf500fe171eea5114a198e11ac4dfbbf1",
     "TierAuditLog#5859c04fd0363b95e824b76bab6d064bf500fe171eea5114a198e11ac4dfbbf2",
@@ -403,9 +403,9 @@
     "TierAuditLog#bb7ea1d025e27e153f156855239b4b128e9da3a64a6f0a0270f8920989588142"
    ],
    "balances": [
-    "account:0x4826e376b5d29adae01d63d8037472520d8c708f"
+    "account:0x8953578992de1fd2c26a1a5aa1acad39a48f60b2"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 7,
@@ -414,13 +414,13 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287132,
+   "gasUsed": 287300,
    "reads": [
-    "LiquidationEngine#16420cbe32b58b581cffaefb8a93a11d89da9a0fb022fce8e271d3984cfefd27",
+    "LiquidationEngine#660f3766e6df0ae3ac912a3eea62c1e458aaa9a8d181a1727a7d0aa56155f9ea",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#e03615811ae25b894de73e643038c13c37f602dc1e17ff1a02e5854893f3bd63",
     "LendingPool#e03615811ae25b894de73e643038c13c37f602dc1e17ff1a02e5854893f3bd5e",
@@ -435,14 +435,14 @@
     "LendingPool#e03615811ae25b894de73e643038c13c37f602dc1e17ff1a02e5854893f3bd61",
     "LendingPool#e03615811ae25b894de73e643038c13c37f602dc1e17ff1a02e5854893f3bd62",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -452,7 +452,7 @@
     "TierAuditLog#181ec19a0f957384e4ecbe9410e516ad0fe8cc3e53caac5ffc50eb11e64bf488"
    ],
    "writes": [
-    "LiquidationEngine#16420cbe32b58b581cffaefb8a93a11d89da9a0fb022fce8e271d3984cfefd27",
+    "LiquidationEngine#660f3766e6df0ae3ac912a3eea62c1e458aaa9a8d181a1727a7d0aa56155f9ea",
     "TierAuditLog#2c3ae7faa961c1022fc62c6e28aa6a8ca294093f03d2e3388f637423816a5ca5",
     "TierAuditLog#2c3ae7faa961c1022fc62c6e28aa6a8ca294093f03d2e3388f637423816a5ca6",
     "TierAuditLog#2c3ae7faa961c1022fc62c6e28aa6a8ca294093f03d2e3388f637423816a5ca7",
@@ -461,9 +461,9 @@
     "TierAuditLog#181ec19a0f957384e4ecbe9410e516ad0fe8cc3e53caac5ffc50eb11e64bf488"
    ],
    "balances": [
-    "account:0xbb33f9e9a8a71d4ff9080039fd3b21c4b25c3add"
+    "account:0xecc34a3bae7ddbb197e90f86d05c02680dc9c2f4"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 8,
@@ -472,13 +472,13 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287108,
+   "gasUsed": 287276,
    "reads": [
-    "LiquidationEngine#eaa1832c18f7f80e4eee941d4ad1affa18337e15a87344672494a3a710b1932f",
+    "LiquidationEngine#c07f4fe9e7a67d59a6d916831877a58b85ff9aa619bc0726a102b66b7e76c9c",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#4d08cb3ffa33592f3b5eeb877647984f4070d1d2997d57c9aea4c3e34ddd6e93",
     "LendingPool#4d08cb3ffa33592f3b5eeb877647984f4070d1d2997d57c9aea4c3e34ddd6e8e",
@@ -493,14 +493,14 @@
     "LendingPool#4d08cb3ffa33592f3b5eeb877647984f4070d1d2997d57c9aea4c3e34ddd6e91",
     "LendingPool#4d08cb3ffa33592f3b5eeb877647984f4070d1d2997d57c9aea4c3e34ddd6e92",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -510,7 +510,7 @@
     "TierAuditLog#a6d60d4ff1c38ae572157a43d1b8579039e4b4cc96e22c75c07379751785fe51"
    ],
    "writes": [
-    "LiquidationEngine#eaa1832c18f7f80e4eee941d4ad1affa18337e15a87344672494a3a710b1932f",
+    "LiquidationEngine#c07f4fe9e7a67d59a6d916831877a58b85ff9aa619bc0726a102b66b7e76c9c",
     "TierAuditLog#6db3ef05809c347508073838d040f85e724aad0387cbd203710480231a932b90",
     "TierAuditLog#6db3ef05809c347508073838d040f85e724aad0387cbd203710480231a932b91",
     "TierAuditLog#6db3ef05809c347508073838d040f85e724aad0387cbd203710480231a932b92",
@@ -519,9 +519,9 @@
     "TierAuditLog#a6d60d4ff1c38ae572157a43d1b8579039e4b4cc96e22c75c07379751785fe51"
    ],
    "balances": [
-    "account:0x1ad52701e3e6f4d4da236e40667df8980afe2090"
+    "account:0xe627cc3040b609b26d40edda8dc2bfdfcc1267dc"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 9,
@@ -530,10 +530,10 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#e0af3347aa7e5af384208c9d29458f902f0ceddbc90963608afa77235658b361",
-    "LiquidationEngine#a",
+    "LiquidationEngine#9d0231707eb2041153c28e130d22114ee38b252cf17233585036af02278e4182",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#86b3fa87ee245373978e0d2d334dbde866c9b8b039036b87c5eb2fd89bcb6bb0",
     "LendingPool#86b3fa87ee245373978e0d2d334dbde866c9b8b039036b87c5eb2fd89bcb6bab",
@@ -548,24 +548,24 @@
     "LendingPool#86b3fa87ee245373978e0d2d334dbde866c9b8b039036b87c5eb2fd89bcb6bae",
     "LendingPool#86b3fa87ee245373978e0d2d334dbde866c9b8b039036b87c5eb2fd89bcb6baf",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#4c1ca79cbad15702a93c4d79f0ab18cfb3f6aa43f2927eae6da6ac796918f574",
+    "LiquidationEngine#57e01085a16b8cd1d3c87f335f548348f1ecd4cf5d72678f2d016b0e81797a84",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#eb5d92aa5b18af35c2d0c0d14a538792cf1a66aa06ab9dae49d32446e9063ca2",
     "TierAuditLog#a8f2d96126c6d0ad63adabaef7bf5cf47f163fb0c218a473d28f62312d197bcf"
    ],
    "writes": [
-    "LiquidationEngine#e0af3347aa7e5af384208c9d29458f902f0ceddbc90963608afa77235658b361",
-    "LiquidationEngine#4c1ca79cbad15702a93c4d79f0ab18cfb3f6aa43f2927eae6da6ac796918f574",
-    "LiquidationEngine#e0af3347aa7e5af384208c9d29458f902f0ceddbc90963608afa77235658b360",
-    "LiquidationEngine#e0af3347aa7e5af384208c9d29458f902f0ceddbc90963608afa77235658b362",
+    "LiquidationEngine#9d0231707eb2041153c28e130d22114ee38b252cf17233585036af02278e4182",
+    "LiquidationEngine#57e01085a16b8cd1d3c87f335f548348f1ecd4cf5d72678f2d016b0e81797a84",
+    "LiquidationEngine#9d0231707eb2041153c28e130d22114ee38b252cf17233585036af02278e4181",
+    "LiquidationEngine#9d0231707eb2041153c28e130d22114ee38b252cf17233585036af02278e4183",
     "TierAuditLog#eb5d92aa5b18af35c2d0c0d14a538792cf1a66aa06ab9dae49d32446e9063ca1",
     "TierAuditLog#eb5d92aa5b18af35c2d0c0d14a538792cf1a66aa06ab9dae49d32446e9063ca2",
     "TierAuditLog#eb5d92aa5b18af35c2d0c0d14a538792cf1a66aa06ab9dae49d32446e9063ca3",
@@ -574,9 +574,9 @@
     "TierAuditLog#a8f2d96126c6d0ad63adabaef7bf5cf47f163fb0c218a473d28f62312d197bcf"
    ],
    "balances": [
-    "account:0xbd90906f586961f6d9a8ea92eab28335b36e4469"
+    "account:0x15a6022d97df0e82d697d765e1addf6cc5cf077c"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 10,
@@ -585,13 +585,13 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287144,
+   "gasUsed": 287312,
    "reads": [
-    "LiquidationEngine#6ac758b3451d4d5df25347818aca7a69ccd73c13fb19aa4d3a98992b8e38ea5b",
+    "LiquidationEngine#be1c30e381e02bd4c9909abf61a02e988401285c9bcb2992bf720c8af27c9ffd",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#669beea0e2381f1cf6b3a3f857b6e0ae3b31c4bc1558bc7f3ac7e4091d6aafd1",
     "LendingPool#669beea0e2381f1cf6b3a3f857b6e0ae3b31c4bc1558bc7f3ac7e4091d6aafcc",
@@ -606,14 +606,14 @@
     "LendingPool#669beea0e2381f1cf6b3a3f857b6e0ae3b31c4bc1558bc7f3ac7e4091d6aafcf",
     "LendingPool#669beea0e2381f1cf6b3a3f857b6e0ae3b31c4bc1558bc7f3ac7e4091d6aafd0",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -623,7 +623,7 @@
     "TierAuditLog#37e56e4c2b6ed73b31a7a63e641bfee67245b50921806a650aa65bb58a213ba7"
    ],
    "writes": [
-    "LiquidationEngine#6ac758b3451d4d5df25347818aca7a69ccd73c13fb19aa4d3a98992b8e38ea5b",
+    "LiquidationEngine#be1c30e381e02bd4c9909abf61a02e988401285c9bcb2992bf720c8af27c9ffd",
     "TierAuditLog#6185c5e8994dce17071ce177c03c6de8690044327ac7998c1b8b6b55cca70ba8",
     "TierAuditLog#6185c5e8994dce17071ce177c03c6de8690044327ac7998c1b8b6b55cca70ba9",
     "TierAuditLog#6185c5e8994dce17071ce177c03c6de8690044327ac7998c1b8b6b55cca70baa",
@@ -632,9 +632,9 @@
     "TierAuditLog#37e56e4c2b6ed73b31a7a63e641bfee67245b50921806a650aa65bb58a213ba7"
    ],
    "balances": [
-    "account:0x0aa0f0c70dd055c3e831e4a568d88d5be898f4d2"
+    "account:0x9b39e9b7c34ec057cb933bdc91f2e770114806af"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 11,
@@ -643,10 +643,10 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#10a81eed9d63d16face5e76357905348e6253d3394086026bb2bf2145d7cc24a",
-    "LiquidationEngine#a",
+    "LiquidationEngine#9adb202b1492743bc00c81d33cdc6423fa8c79109027eb6a845391e8fc1f0482",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#d9d16d34ffb15ba3a3d852f0d403e2ce1d691fb54de27ac87cd2f993f3ec3314",
     "LendingPool#d9d16d34ffb15ba3a3d852f0d403e2ce1d691fb54de27ac87cd2f993f3ec330f",
@@ -661,24 +661,24 @@
     "LendingPool#d9d16d34ffb15ba3a3d852f0d403e2ce1d691fb54de27ac87cd2f993f3ec3312",
     "LendingPool#d9d16d34ffb15ba3a3d852f0d403e2ce1d691fb54de27ac87cd2f993f3ec3313",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#b283ece7bcf686bc41fbf621151e7f6df74a4a05ca755a700a7b84bc809a9f70",
+    "LiquidationEngine#1ca28d361d262df79af9938d29e336313e7873353e0473a7b332b63f0a14c737",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
     "TierAuditLog#c3a24b0501bd2c13a7e57f2db4369ec4c223447539fc0724a9d55ac4a06ebd4d"
    ],
    "writes": [
-    "LiquidationEngine#10a81eed9d63d16face5e76357905348e6253d3394086026bb2bf2145d7cc24a",
-    "LiquidationEngine#b283ece7bcf686bc41fbf621151e7f6df74a4a05ca755a700a7b84bc809a9f70",
-    "LiquidationEngine#10a81eed9d63d16face5e76357905348e6253d3394086026bb2bf2145d7cc249",
-    "LiquidationEngine#10a81eed9d63d16face5e76357905348e6253d3394086026bb2bf2145d7cc24b",
+    "LiquidationEngine#9adb202b1492743bc00c81d33cdc6423fa8c79109027eb6a845391e8fc1f0482",
+    "LiquidationEngine#1ca28d361d262df79af9938d29e336313e7873353e0473a7b332b63f0a14c737",
+    "LiquidationEngine#9adb202b1492743bc00c81d33cdc6423fa8c79109027eb6a845391e8fc1f0481",
+    "LiquidationEngine#9adb202b1492743bc00c81d33cdc6423fa8c79109027eb6a845391e8fc1f0483",
     "TierAuditLog#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "TierAuditLog#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
     "TierAuditLog#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28e",
@@ -687,9 +687,9 @@
     "TierAuditLog#c3a24b0501bd2c13a7e57f2db4369ec4c223447539fc0724a9d55ac4a06ebd4d"
    ],
    "balances": [
-    "account:0x153c31ddaba0795807d58673382d0ef6150850ac"
+    "account:0x64fd5a33776e617fdbba75fc56c3301bd596e6fe"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 12,
@@ -698,10 +698,10 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#154ef5b709dcdc8b49a2af6408b8a1af209c39b5fa796f03680257c97692546f",
-    "LiquidationEngine#a",
+    "LiquidationEngine#a6897c210c76a29b3d6bf757063b10a3faa77fe0657de0ee282493e99a18ed51",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#57aaafa65c4e563d39fff90096a5fa76d42117f53d87ef870784e64d63a8a170",
     "LendingPool#57aaafa65c4e563d39fff90096a5fa76d42117f53d87ef870784e64d63a8a16b",
@@ -716,24 +716,24 @@
     "LendingPool#57aaafa65c4e563d39fff90096a5fa76d42117f53d87ef870784e64d63a8a16e",
     "LendingPool#57aaafa65c4e563d39fff90096a5fa76d42117f53d87ef870784e64d63a8a16f",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#12b4e505a4abb7af5546fcd32d485e1b0152170433e2a07a21186a8b6b30d467",
+    "LiquidationEngine#e6d4c4955b29c85f8107451a38f7b94863036bf2520e48e1905176dba36c3e6f",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#20de3dd312970f46a1d560f6c70f0e5bd10e638b9bb3836368f28838c607ea3f",
     "TierAuditLog#d6ebcc64c739277b117ce359e436534b234b76e914c80ad276abf5b562078939"
    ],
    "writes": [
-    "LiquidationEngine#154ef5b709dcdc8b49a2af6408b8a1af209c39b5fa796f03680257c97692546f",
-    "LiquidationEngine#12b4e505a4abb7af5546fcd32d485e1b0152170433e2a07a21186a8b6b30d467",
-    "LiquidationEngine#154ef5b709dcdc8b49a2af6408b8a1af209c39b5fa796f03680257c97692546e",
-    "LiquidationEngine#154ef5b709dcdc8b49a2af6408b8a1af209c39b5fa796f03680257c976925470",
+    "LiquidationEngine#a6897c210c76a29b3d6bf757063b10a3faa77fe0657de0ee282493e99a18ed51",
+    "LiquidationEngine#e6d4c4955b29c85f8107451a38f7b94863036bf2520e48e1905176dba36c3e6f",
+    "LiquidationEngine#a6897c210c76a29b3d6bf757063b10a3faa77fe0657de0ee282493e99a18ed50",
+    "LiquidationEngine#a6897c210c76a29b3d6bf757063b10a3faa77fe0657de0ee282493e99a18ed52",
     "TierAuditLog#20de3dd312970f46a1d560f6c70f0e5bd10e638b9bb3836368f28838c607ea3e",
     "TierAuditLog#20de3dd312970f46a1d560f6c70f0e5bd10e638b9bb3836368f28838c607ea3f",
     "TierAuditLog#20de3dd312970f46a1d560f6c70f0e5bd10e638b9bb3836368f28838c607ea40",
@@ -742,9 +742,9 @@
     "TierAuditLog#d6ebcc64c739277b117ce359e436534b234b76e914c80ad276abf5b562078939"
    ],
    "balances": [
-    "account:0x4f22da6dcbe0d0e7f7131c0b6f0c3bdd416e7ecb"
+    "account:0x9fb520216aca37470b8edf073982e20a03ed4b93"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 13,
@@ -753,12 +753,12 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346522,
+   "gasUsed": 346882,
    "reads": [
-    "LiquidationEngine#fb3ec49021610accdbb5331dfb9427abd3a48df4a63296fa21c9774e949ef612",
+    "LiquidationEngine#63a95b9616c622c07053963654670b5e448d2e5bc2586b50f21c88e28c6e272b",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#ddd2ed02835f51d041d738f145bf914e284838547c9bcc952ea4f9de82c9f098",
     "LendingPool#ddd2ed02835f51d041d738f145bf914e284838547c9bcc952ea4f9de82c9f093",
@@ -773,25 +773,25 @@
     "LendingPool#ddd2ed02835f51d041d738f145bf914e284838547c9bcc952ea4f9de82c9f096",
     "LendingPool#ddd2ed02835f51d041d738f145bf914e284838547c9bcc952ea4f9de82c9f097",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#f63d52a0733077872da94afaf3753ae9c40d23d90a465f71b5ce63f8fe1a2fad",
+    "LiquidationEngine#86309fad3b113c7f9ccbfbb79e0e847bd7ed7bc1c92a4435f04a4d973803fe63",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#2cc0eb4b3ec5bf92d601b8938793073ef9a83f91d7e5985435824ae87524336b",
     "TierAuditLog#68fc0e82119a780903c8e97d959a36d433d1e401ad7b7a461ff2087e524d54a8"
    ],
    "writes": [
-    "LiquidationEngine#fb3ec49021610accdbb5331dfb9427abd3a48df4a63296fa21c9774e949ef612",
-    "LiquidationEngine#f63d52a0733077872da94afaf3753ae9c40d23d90a465f71b5ce63f8fe1a2fad",
-    "LiquidationEngine#fb3ec49021610accdbb5331dfb9427abd3a48df4a63296fa21c9774e949ef611",
-    "LiquidationEngine#fb3ec49021610accdbb5331dfb9427abd3a48df4a63296fa21c9774e949ef613",
+    "LiquidationEngine#63a95b9616c622c07053963654670b5e448d2e5bc2586b50f21c88e28c6e272b",
+    "LiquidationEngine#86309fad3b113c7f9ccbfbb79e0e847bd7ed7bc1c92a4435f04a4d973803fe63",
     "LiquidationEngine#63a95b9616c622c07053963654670b5e448d2e5bc2586b50f21c88e28c6e272a",
+    "LiquidationEngine#63a95b9616c622c07053963654670b5e448d2e5bc2586b50f21c88e28c6e272c",
+    "LiquidationEngine#79729ea47ac56680935ff238088f3adf24187bfdeaa55e064f71e8811d5ce3d4",
     "TierAuditLog#2cc0eb4b3ec5bf92d601b8938793073ef9a83f91d7e5985435824ae87524336a",
     "TierAuditLog#2cc0eb4b3ec5bf92d601b8938793073ef9a83f91d7e5985435824ae87524336b",
     "TierAuditLog#2cc0eb4b3ec5bf92d601b8938793073ef9a83f91d7e5985435824ae87524336c",
@@ -800,9 +800,9 @@
     "TierAuditLog#68fc0e82119a780903c8e97d959a36d433d1e401ad7b7a461ff2087e524d54a8"
    ],
    "balances": [
-    "account:0xa713ac27c46232085a686db614ac7e2fd0c8fffc"
+    "account:0x3392291e9871c4eae40107f16225ba38611a856e"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 14,
@@ -811,13 +811,13 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287120,
+   "gasUsed": 287288,
    "reads": [
-    "LiquidationEngine#f6c1fdf8e88daefcde180aece33b25aea92c0bed92258e7fbdaca3b42868bcb3",
+    "LiquidationEngine#f9dcd18c9119282f748aba2570598ab3b5957ef6d543e79d393a250894b40701",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#5a24c9b3971c014c51c7c161d38b480cbcde22ab593a7a6bb0c9e5a9763a6f1b",
     "LendingPool#5a24c9b3971c014c51c7c161d38b480cbcde22ab593a7a6bb0c9e5a9763a6f16",
@@ -832,14 +832,14 @@
     "LendingPool#5a24c9b3971c014c51c7c161d38b480cbcde22ab593a7a6bb0c9e5a9763a6f19",
     "LendingPool#5a24c9b3971c014c51c7c161d38b480cbcde22ab593a7a6bb0c9e5a9763a6f1a",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -849,7 +849,7 @@
     "TierAuditLog#8a3a0b6f6fa9438554c4aa5bdaf7838f6c90507836aabb33d6ebaeb414e248f9"
    ],
    "writes": [
-    "LiquidationEngine#f6c1fdf8e88daefcde180aece33b25aea92c0bed92258e7fbdaca3b42868bcb3",
+    "LiquidationEngine#f9dcd18c9119282f748aba2570598ab3b5957ef6d543e79d393a250894b40701",
     "TierAuditLog#1bccf7cdda3c8614e4cd7494b1ac91ffd64f111d8f3e8157c677e5d8ec07514a",
     "TierAuditLog#1bccf7cdda3c8614e4cd7494b1ac91ffd64f111d8f3e8157c677e5d8ec07514b",
     "TierAuditLog#1bccf7cdda3c8614e4cd7494b1ac91ffd64f111d8f3e8157c677e5d8ec07514c",
@@ -858,9 +858,9 @@
     "TierAuditLog#8a3a0b6f6fa9438554c4aa5bdaf7838f6c90507836aabb33d6ebaeb414e248f9"
    ],
    "balances": [
-    "account:0x5d33350bf374e7ea6583b52723ef2ea1d77b1df4"
+    "account:0x919c184ff3c2475ed4820bb9ad85b679b6ec8c06"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 15,
@@ -869,12 +869,12 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346510,
+   "gasUsed": 346870,
    "reads": [
-    "LiquidationEngine#35c0ef8c6f7488ebe28ad34a3af68b3aa3aea0693e227054e9ec90bd504f66d3",
+    "LiquidationEngine#3acbbd99b1d795e2737bd4514a5a2e4c70b9b25dcfdfbb7fdeb840da20f59d94",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#4e788733fe0bff9af5f3e3a353367490c603293e53707fe7e4e0071b9ed497db",
     "LendingPool#4e788733fe0bff9af5f3e3a353367490c603293e53707fe7e4e0071b9ed497d6",
@@ -889,25 +889,25 @@
     "LendingPool#4e788733fe0bff9af5f3e3a353367490c603293e53707fe7e4e0071b9ed497d9",
     "LendingPool#4e788733fe0bff9af5f3e3a353367490c603293e53707fe7e4e0071b9ed497da",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#f9c6467af16874b19ff7a58cafe90a11bc85b0c99919f221fb7d273aaf427c45",
+    "LiquidationEngine#bf5abaf1fbfbcb950cef23f1c9bd6c7218ac0549718bef3acbbbfc95b1a190b5",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#44f9494ddace41673149b1ce2120e2a8dc5880bba93ff68e6b6c883c57a0c696",
     "TierAuditLog#94f2575c7592b1dfd5a8846a17482da7b0e38fb10c93880d74916c5f16792464"
    ],
    "writes": [
-    "LiquidationEngine#35c0ef8c6f7488ebe28ad34a3af68b3aa3aea0693e227054e9ec90bd504f66d3",
-    "LiquidationEngine#f9c6467af16874b19ff7a58cafe90a11bc85b0c99919f221fb7d273aaf427c45",
-    "LiquidationEngine#35c0ef8c6f7488ebe28ad34a3af68b3aa3aea0693e227054e9ec90bd504f66d2",
-    "LiquidationEngine#35c0ef8c6f7488ebe28ad34a3af68b3aa3aea0693e227054e9ec90bd504f66d4",
+    "LiquidationEngine#3acbbd99b1d795e2737bd4514a5a2e4c70b9b25dcfdfbb7fdeb840da20f59d94",
+    "LiquidationEngine#bf5abaf1fbfbcb950cef23f1c9bd6c7218ac0549718bef3acbbbfc95b1a190b5",
     "LiquidationEngine#3acbbd99b1d795e2737bd4514a5a2e4c70b9b25dcfdfbb7fdeb840da20f59d93",
+    "LiquidationEngine#3acbbd99b1d795e2737bd4514a5a2e4c70b9b25dcfdfbb7fdeb840da20f59d95",
+    "LiquidationEngine#20f1ba09e90a9b31be73a65ad973088bae45dec1c476bc20be866b29a09e06c9",
     "TierAuditLog#44f9494ddace41673149b1ce2120e2a8dc5880bba93ff68e6b6c883c57a0c695",
     "TierAuditLog#44f9494ddace41673149b1ce2120e2a8dc5880bba93ff68e6b6c883c57a0c696",
     "TierAuditLog#44f9494ddace41673149b1ce2120e2a8dc5880bba93ff68e6b6c883c57a0c697",
@@ -916,9 +916,9 @@
     "TierAuditLog#94f2575c7592b1dfd5a8846a17482da7b0e38fb10c93880d74916c5f16792464"
    ],
    "balances": [
-    "account:0xb6c9dad46d29c63f1700a1b6e0a77562461a44c9"
+    "account:0x8f8b903e434eb2bb57a4ef95afefba1ba9035c7e"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 16,
@@ -927,10 +927,10 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#ba9d637f252776d5e1b3534bbd7554a1265a4ef0539d9ca50abe118598a6973d",
-    "LiquidationEngine#a",
+    "LiquidationEngine#978afefdfd541f3bdffe34b0f19bc4ce1d7b3554d278a75e04686adf3223b3a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#2a32391a76c35a36352b711f9152c0d0a340cd686850c8ef25fbb11c71b89e80",
     "LendingPool#2a32391a76c35a36352b711f9152c0d0a340cd686850c8ef25fbb11c71b89e7b",
@@ -945,24 +945,24 @@
     "LendingPool#2a32391a76c35a36352b711f9152c0d0a340cd686850c8ef25fbb11c71b89e7e",
     "LendingPool#2a32391a76c35a36352b711f9152c0d0a340cd686850c8ef25fbb11c71b89e7f",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#44817c0f88b37320402cc86d9cdec99ff607a0cc4a666e02184a62397c850b59",
+    "LiquidationEngine#85cb0531b7df8c09d14962a10bbcb30604f1443db48520d4fcd22d3dcf7a5a42",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#d3604db978f6137b0d18816b77b2ce810487a3af08a922e0b184963be5f3adfd",
     "TierAuditLog#9dcb9783ba5cd0b54745f65f4f918525e461e91888c334e5342cb380ac558d53"
    ],
    "writes": [
-    "LiquidationEngine#ba9d637f252776d5e1b3534bbd7554a1265a4ef0539d9ca50abe118598a6973d",
-    "LiquidationEngine#44817c0f88b37320402cc86d9cdec99ff607a0cc4a666e02184a62397c850b59",
-    "LiquidationEngine#ba9d637f252776d5e1b3534bbd7554a1265a4ef0539d9ca50abe118598a6973c",
-    "LiquidationEngine#ba9d637f252776d5e1b3534bbd7554a1265a4ef0539d9ca50abe118598a6973e",
+    "LiquidationEngine#978afefdfd541f3bdffe34b0f19bc4ce1d7b3554d278a75e04686adf3223b3a",
+    "LiquidationEngine#85cb0531b7df8c09d14962a10bbcb30604f1443db48520d4fcd22d3dcf7a5a42",
+    "LiquidationEngine#978afefdfd541f3bdffe34b0f19bc4ce1d7b3554d278a75e04686adf3223b39",
+    "LiquidationEngine#978afefdfd541f3bdffe34b0f19bc4ce1d7b3554d278a75e04686adf3223b3b",
     "TierAuditLog#d3604db978f6137b0d18816b77b2ce810487a3af08a922e0b184963be5f3adfc",
     "TierAuditLog#d3604db978f6137b0d18816b77b2ce810487a3af08a922e0b184963be5f3adfd",
     "TierAuditLog#d3604db978f6137b0d18816b77b2ce810487a3af08a922e0b184963be5f3adfe",
@@ -971,9 +971,9 @@
     "TierAuditLog#9dcb9783ba5cd0b54745f65f4f918525e461e91888c334e5342cb380ac558d53"
    ],
    "balances": [
-    "account:0xfc874ca0ec4fe0b21c698867b3c9472e73b7f619"
+    "account:0x562bbd9edadff1f70dbca92806ab1f7e9df5fa6f"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 17,
@@ -982,10 +982,10 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#e399baa2fabbab2a0309615b124a802277bab50ec0ca3452a00889e216c4b903",
-    "LiquidationEngine#a",
+    "LiquidationEngine#47a2bf86628ea95bf13ae7e8527a13a64f52541d600ba060a013f0b8e72a5e2e",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#23bf72df16f8335be9a3eddfb5ef1c739b12847d13a384ec83f578699d38eb8e",
     "LendingPool#23bf72df16f8335be9a3eddfb5ef1c739b12847d13a384ec83f578699d38eb89",
@@ -1000,24 +1000,24 @@
     "LendingPool#23bf72df16f8335be9a3eddfb5ef1c739b12847d13a384ec83f578699d38eb8c",
     "LendingPool#23bf72df16f8335be9a3eddfb5ef1c739b12847d13a384ec83f578699d38eb8d",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#948f994e29012df5b0cb830728c220f23eea93d9d28f7569b3ac966cea86cc3b",
+    "LiquidationEngine#188f882b4c061bdb980f43516f7b8b2692ca8dc717eb9bbc6010825fce5101c0",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#bd814762a7e35d5c162a7570d14baa68bd622cabb1ad83d40dd70f8a88aa67c1",
     "TierAuditLog#d56a60595ebefebed7f22dcee6c2acc61b06cf8c68e84c88677840365d1ff92b"
    ],
    "writes": [
-    "LiquidationEngine#e399baa2fabbab2a0309615b124a802277bab50ec0ca3452a00889e216c4b903",
-    "LiquidationEngine#948f994e29012df5b0cb830728c220f23eea93d9d28f7569b3ac966cea86cc3b",
-    "LiquidationEngine#e399baa2fabbab2a0309615b124a802277bab50ec0ca3452a00889e216c4b902",
-    "LiquidationEngine#e399baa2fabbab2a0309615b124a802277bab50ec0ca3452a00889e216c4b904",
+    "LiquidationEngine#47a2bf86628ea95bf13ae7e8527a13a64f52541d600ba060a013f0b8e72a5e2e",
+    "LiquidationEngine#188f882b4c061bdb980f43516f7b8b2692ca8dc717eb9bbc6010825fce5101c0",
+    "LiquidationEngine#47a2bf86628ea95bf13ae7e8527a13a64f52541d600ba060a013f0b8e72a5e2d",
+    "LiquidationEngine#47a2bf86628ea95bf13ae7e8527a13a64f52541d600ba060a013f0b8e72a5e2f",
     "TierAuditLog#bd814762a7e35d5c162a7570d14baa68bd622cabb1ad83d40dd70f8a88aa67c0",
     "TierAuditLog#bd814762a7e35d5c162a7570d14baa68bd622cabb1ad83d40dd70f8a88aa67c1",
     "TierAuditLog#bd814762a7e35d5c162a7570d14baa68bd622cabb1ad83d40dd70f8a88aa67c2",
@@ -1026,9 +1026,9 @@
     "TierAuditLog#d56a60595ebefebed7f22dcee6c2acc61b06cf8c68e84c88677840365d1ff92b"
    ],
    "balances": [
-    "account:0xd7e2f8e6eb4b08f248ec689ee51862bd36b14703"
+    "account:0x87834bcdc9931b02faf97a9d9d7e3d0f0d27f785"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 18,
@@ -1037,10 +1037,10 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#1a49be1e7ea084651fd665847100d28826db0b17160863a99534933cbbd2dcf",
-    "LiquidationEngine#a",
+    "LiquidationEngine#33820a7b4c4724aafa212ecdbe06d3782aeae3dbe20fcf670d9acc29d388ea91",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#755311b9e2cee471a91b161ccc5deed933d844b5af2b885543cc3c04eb640988",
     "LendingPool#755311b9e2cee471a91b161ccc5deed933d844b5af2b885543cc3c04eb640983",
@@ -1055,24 +1055,24 @@
     "LendingPool#755311b9e2cee471a91b161ccc5deed933d844b5af2b885543cc3c04eb640986",
     "LendingPool#755311b9e2cee471a91b161ccc5deed933d844b5af2b885543cc3c04eb640987",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6ee70d9557050dfe5de47649edebe4d7167982dbeabd9005cc3f7471585615b",
+    "LiquidationEngine#50f6ee380be4ffa35240a8ee004ce72e534ae18a54f80d84514039de7981b0a6",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#328b8e687a0a963892a735f0237cb763bbbbf8ba0c1dfe2c221debb32c4bbd8a",
     "TierAuditLog#47d4745e02b343689a5e7ac121d2a352b7a15c10328a8759fd7d4cf0999002bb"
    ],
    "writes": [
-    "LiquidationEngine#1a49be1e7ea084651fd665847100d28826db0b17160863a99534933cbbd2dcf",
-    "LiquidationEngine#6ee70d9557050dfe5de47649edebe4d7167982dbeabd9005cc3f7471585615b",
-    "LiquidationEngine#1a49be1e7ea084651fd665847100d28826db0b17160863a99534933cbbd2dce",
-    "LiquidationEngine#1a49be1e7ea084651fd665847100d28826db0b17160863a99534933cbbd2dd0",
+    "LiquidationEngine#33820a7b4c4724aafa212ecdbe06d3782aeae3dbe20fcf670d9acc29d388ea91",
+    "LiquidationEngine#50f6ee380be4ffa35240a8ee004ce72e534ae18a54f80d84514039de7981b0a6",
+    "LiquidationEngine#33820a7b4c4724aafa212ecdbe06d3782aeae3dbe20fcf670d9acc29d388ea90",
+    "LiquidationEngine#33820a7b4c4724aafa212ecdbe06d3782aeae3dbe20fcf670d9acc29d388ea92",
     "TierAuditLog#328b8e687a0a963892a735f0237cb763bbbbf8ba0c1dfe2c221debb32c4bbd89",
     "TierAuditLog#328b8e687a0a963892a735f0237cb763bbbbf8ba0c1dfe2c221debb32c4bbd8a",
     "TierAuditLog#328b8e687a0a963892a735f0237cb763bbbbf8ba0c1dfe2c221debb32c4bbd8b",
@@ -1081,9 +1081,9 @@
     "TierAuditLog#47d4745e02b343689a5e7ac121d2a352b7a15c10328a8759fd7d4cf0999002bb"
    ],
    "balances": [
-    "account:0x84d7523c437b23480de46bc9f145a3131cf4e22b"
+    "account:0xc2f3777e0fa17ae5bfc3a1f33ad08c8eb2cb9239"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 19,
@@ -1092,13 +1092,13 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287144,
+   "gasUsed": 287312,
    "reads": [
-    "LiquidationEngine#a0272111609cfa27a441fa15273fba60a697b3bb82abb7269d1e8cbfaeef51cc",
+    "LiquidationEngine#402ff062a9c543790f02e6d234e65ed9318fd647d1ec696d9591cf4797c0a136",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#b45c265061aa22e7658e9b26b3853f5506e5bc5b9f4d73625eb6f5e4ce181e13",
     "LendingPool#b45c265061aa22e7658e9b26b3853f5506e5bc5b9f4d73625eb6f5e4ce181e0e",
@@ -1113,14 +1113,14 @@
     "LendingPool#b45c265061aa22e7658e9b26b3853f5506e5bc5b9f4d73625eb6f5e4ce181e11",
     "LendingPool#b45c265061aa22e7658e9b26b3853f5506e5bc5b9f4d73625eb6f5e4ce181e12",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -1130,7 +1130,7 @@
     "TierAuditLog#28eef39a072497d2105dcb780594e4ed840d3beb94e2ea31a78a935b50a4ae2e"
    ],
    "writes": [
-    "LiquidationEngine#a0272111609cfa27a441fa15273fba60a697b3bb82abb7269d1e8cbfaeef51cc",
+    "LiquidationEngine#402ff062a9c543790f02e6d234e65ed9318fd647d1ec696d9591cf4797c0a136",
     "TierAuditLog#716ee643adc48c0d54d1cca3fd34acddf96d91766d436fe06943cbddbf3657c8",
     "TierAuditLog#716ee643adc48c0d54d1cca3fd34acddf96d91766d436fe06943cbddbf3657c9",
     "TierAuditLog#716ee643adc48c0d54d1cca3fd34acddf96d91766d436fe06943cbddbf3657ca",
@@ -1139,9 +1139,9 @@
     "TierAuditLog#28eef39a072497d2105dcb780594e4ed840d3beb94e2ea31a78a935b50a4ae2e"
    ],
    "balances": [
-    "account:0x4d49c7c3bc80f008415360e067a9de4f730090ed"
+    "account:0x1bc02d3c31552dee6690dd0aa5a107d321197a56"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 20,
@@ -1150,12 +1150,12 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346522,
+   "gasUsed": 346882,
    "reads": [
-    "LiquidationEngine#e08c955e5efff0d87732e6655002ef18ef6cad920399de609dbb470f9b226660",
+    "LiquidationEngine#e3e8d4d0c0a4c6954d73282fe4432276404522c9fcca5859a98c1b050481266",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#2d9f8353bca53bc9b195aa186ab6d98b49a9120c00257ee2c7d860c26f864ef",
     "LendingPool#2d9f8353bca53bc9b195aa186ab6d98b49a9120c00257ee2c7d860c26f864ea",
@@ -1170,25 +1170,25 @@
     "LendingPool#2d9f8353bca53bc9b195aa186ab6d98b49a9120c00257ee2c7d860c26f864ed",
     "LendingPool#2d9f8353bca53bc9b195aa186ab6d98b49a9120c00257ee2c7d860c26f864ee",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#cbbd5c35056ddf5b3d4b402fb3a4a54c7e7d42a299e1d39883fdefd8caa2c526",
+    "LiquidationEngine#8c0f7f99e8170174ecdb783fea6c73ff5df534ed9bd29342ca6f71494b6524fe",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#7352bc45c8aa6995480780fe15a07c4daa795263b5e7a9d04d9ed979c93ca85f",
     "TierAuditLog#57023ef7fe58b878582140ea36f22723905ad724896eaf74090fba76c229bd22"
    ],
    "writes": [
-    "LiquidationEngine#e08c955e5efff0d87732e6655002ef18ef6cad920399de609dbb470f9b226660",
-    "LiquidationEngine#cbbd5c35056ddf5b3d4b402fb3a4a54c7e7d42a299e1d39883fdefd8caa2c526",
-    "LiquidationEngine#e08c955e5efff0d87732e6655002ef18ef6cad920399de609dbb470f9b22665f",
-    "LiquidationEngine#e08c955e5efff0d87732e6655002ef18ef6cad920399de609dbb470f9b226661",
+    "LiquidationEngine#e3e8d4d0c0a4c6954d73282fe4432276404522c9fcca5859a98c1b050481266",
+    "LiquidationEngine#8c0f7f99e8170174ecdb783fea6c73ff5df534ed9bd29342ca6f71494b6524fe",
     "LiquidationEngine#e3e8d4d0c0a4c6954d73282fe4432276404522c9fcca5859a98c1b050481265",
+    "LiquidationEngine#e3e8d4d0c0a4c6954d73282fe4432276404522c9fcca5859a98c1b050481267",
+    "LiquidationEngine#ada117729e5f6073ccc6b23b9788aeb8a1e94d1a514b8b23189e24cecaf60d96",
     "TierAuditLog#7352bc45c8aa6995480780fe15a07c4daa795263b5e7a9d04d9ed979c93ca85e",
     "TierAuditLog#7352bc45c8aa6995480780fe15a07c4daa795263b5e7a9d04d9ed979c93ca85f",
     "TierAuditLog#7352bc45c8aa6995480780fe15a07c4daa795263b5e7a9d04d9ed979c93ca860",
@@ -1197,9 +1197,9 @@
     "TierAuditLog#57023ef7fe58b878582140ea36f22723905ad724896eaf74090fba76c229bd22"
    ],
    "balances": [
-    "account:0xb09ff83f72d4dbd9ed298711f11b72facbe66a82"
+    "account:0x3b447c35c93571236626950b3b44085e38f49753"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 21,
@@ -1208,12 +1208,12 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346510,
+   "gasUsed": 346870,
    "reads": [
-    "LiquidationEngine#7168f6bbe73ace5e8cd185ae572d98139e24d2e7580b476484635c9f54ecf577",
+    "LiquidationEngine#44e03dbd624a27d622b68a614bb2fcdc0a3c0d48a3e0952eb6bb06da342d3594",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#80f14989282b60fa53cdd4f20dddf40419d0398091709cceef4ea6608cb53a8b",
     "LendingPool#80f14989282b60fa53cdd4f20dddf40419d0398091709cceef4ea6608cb53a86",
@@ -1228,25 +1228,25 @@
     "LendingPool#80f14989282b60fa53cdd4f20dddf40419d0398091709cceef4ea6608cb53a89",
     "LendingPool#80f14989282b60fa53cdd4f20dddf40419d0398091709cceef4ea6608cb53a8a",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#3e9c4da3ad697aed60c69b5c1e655ae26c52d16c738181e6f7957211ef8d0768",
+    "LiquidationEngine#842ec8c71fbaadeabf2e46441fb548f4b18498dc711f6d1740fb7b6ec63493f6",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#9542868bcbb5bd2ea274742292a8fd9233b9d5ee15ffeb027d991190493290d9",
     "TierAuditLog#a3ddc4e8d053be09ec661eb04964a206cbd921c2c11fc03088857923bed1485a"
    ],
    "writes": [
-    "LiquidationEngine#7168f6bbe73ace5e8cd185ae572d98139e24d2e7580b476484635c9f54ecf577",
-    "LiquidationEngine#3e9c4da3ad697aed60c69b5c1e655ae26c52d16c738181e6f7957211ef8d0768",
-    "LiquidationEngine#7168f6bbe73ace5e8cd185ae572d98139e24d2e7580b476484635c9f54ecf576",
-    "LiquidationEngine#7168f6bbe73ace5e8cd185ae572d98139e24d2e7580b476484635c9f54ecf578",
+    "LiquidationEngine#44e03dbd624a27d622b68a614bb2fcdc0a3c0d48a3e0952eb6bb06da342d3594",
+    "LiquidationEngine#842ec8c71fbaadeabf2e46441fb548f4b18498dc711f6d1740fb7b6ec63493f6",
     "LiquidationEngine#44e03dbd624a27d622b68a614bb2fcdc0a3c0d48a3e0952eb6bb06da342d3593",
+    "LiquidationEngine#44e03dbd624a27d622b68a614bb2fcdc0a3c0d48a3e0952eb6bb06da342d3595",
+    "LiquidationEngine#ce4009ab69a690ec74d200148d9dd9b0bbc0d506a275d88c9684b1a56bbd674e",
     "TierAuditLog#9542868bcbb5bd2ea274742292a8fd9233b9d5ee15ffeb027d991190493290d8",
     "TierAuditLog#9542868bcbb5bd2ea274742292a8fd9233b9d5ee15ffeb027d991190493290d9",
     "TierAuditLog#9542868bcbb5bd2ea274742292a8fd9233b9d5ee15ffeb027d991190493290da",
@@ -1255,9 +1255,9 @@
     "TierAuditLog#a3ddc4e8d053be09ec661eb04964a206cbd921c2c11fc03088857923bed1485a"
    ],
    "balances": [
-    "account:0x012d26a4cdbab9e82d4c1c1b3388887754e378cb"
+    "account:0x2cec4ef89bfefc997bb8d1c1c9fce179c5cfdfdf"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 22,
@@ -1266,13 +1266,13 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287132,
+   "gasUsed": 287300,
    "reads": [
-    "LiquidationEngine#84b44b4b915a5e8b8f05e8c5b5eab937eeca6a50a7c3617f70b593bb58db0177",
+    "LiquidationEngine#2ea41e58b11602759f1683af45a764aa8dcc37674c9a64070cf320a49ab59167",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#f7459e621ec1fc60fd62c436d4281de72cb9f48787dc9c8288a3050292b09009",
     "LendingPool#f7459e621ec1fc60fd62c436d4281de72cb9f48787dc9c8288a3050292b09004",
@@ -1287,14 +1287,14 @@
     "LendingPool#f7459e621ec1fc60fd62c436d4281de72cb9f48787dc9c8288a3050292b09007",
     "LendingPool#f7459e621ec1fc60fd62c436d4281de72cb9f48787dc9c8288a3050292b09008",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -1304,7 +1304,7 @@
     "TierAuditLog#3ba015d6b845e102ce2f76836007be82508e3543856f2a3c2ff4b56eb46d920e"
    ],
    "writes": [
-    "LiquidationEngine#84b44b4b915a5e8b8f05e8c5b5eab937eeca6a50a7c3617f70b593bb58db0177",
+    "LiquidationEngine#2ea41e58b11602759f1683af45a764aa8dcc37674c9a64070cf320a49ab59167",
     "TierAuditLog#6d00efa09a7071d855bc5fb7d93921fbf02f2c4e3992802f2a9b08050cf48ea8",
     "TierAuditLog#6d00efa09a7071d855bc5fb7d93921fbf02f2c4e3992802f2a9b08050cf48ea9",
     "TierAuditLog#6d00efa09a7071d855bc5fb7d93921fbf02f2c4e3992802f2a9b08050cf48eaa",
@@ -1313,9 +1313,9 @@
     "TierAuditLog#3ba015d6b845e102ce2f76836007be82508e3543856f2a3c2ff4b56eb46d920e"
    ],
    "balances": [
-    "account:0x0d9c49ef1728d7d62ddc0981d91ce72e00a71ea0"
+    "account:0xd942f8958282147faea3ff4bf893b6f0c356d1ff"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 23,
@@ -1324,13 +1324,13 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287120,
+   "gasUsed": 287288,
    "reads": [
-    "LiquidationEngine#f862e31c060b91f4cdafa9376ea8e63d83d8cf50bceec82b7f106cef25b3d70f",
+    "LiquidationEngine#156cd391437a66e89e3dd79e84438c6b85a5c2f292d759080c53ac86398ce2e",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#9062a4b4dbb38897d7030e75266746773c25296ddcc4429a1573d7e14899dc4f",
     "LendingPool#9062a4b4dbb38897d7030e75266746773c25296ddcc4429a1573d7e14899dc4a",
@@ -1345,14 +1345,14 @@
     "LendingPool#9062a4b4dbb38897d7030e75266746773c25296ddcc4429a1573d7e14899dc4d",
     "LendingPool#9062a4b4dbb38897d7030e75266746773c25296ddcc4429a1573d7e14899dc4e",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -1362,7 +1362,7 @@
     "TierAuditLog#6e80044b428a86ddb5f7277680f16ac528219bbc3f477f367a023fd1680fef05"
    ],
    "writes": [
-    "LiquidationEngine#f862e31c060b91f4cdafa9376ea8e63d83d8cf50bceec82b7f106cef25b3d70f",
+    "LiquidationEngine#156cd391437a66e89e3dd79e84438c6b85a5c2f292d759080c53ac86398ce2e",
     "TierAuditLog#59120eb83699c466c74218988aa3115ae72e537ee35dc8cc4c4abd122c83ad0a",
     "TierAuditLog#59120eb83699c466c74218988aa3115ae72e537ee35dc8cc4c4abd122c83ad0b",
     "TierAuditLog#59120eb83699c466c74218988aa3115ae72e537ee35dc8cc4c4abd122c83ad0c",
@@ -1371,9 +1371,9 @@
     "TierAuditLog#6e80044b428a86ddb5f7277680f16ac528219bbc3f477f367a023fd1680fef05"
    ],
    "balances": [
-    "account:0xce1ae7c5ca938a0e2c5b09c8ebe71d0017430e08"
+    "account:0xb2120e1c185ec77da882d501b4f4a0a71b897eaf"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 24,
@@ -1382,10 +1382,10 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#fd54ff1ed53f34a900b24c5ba64f85761163b5d82d98a47b9bd80e45466993c6",
-    "LiquidationEngine#a",
+    "LiquidationEngine#a7c5ba7114a813b50159add3a36832908dc83db71d0b9a24c2ad0f83be958208",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#cc69885fda6bcc1a4ace058b4a62bf5e179ea78fd58a1ccd71c22cc9b6887934",
     "LendingPool#cc69885fda6bcc1a4ace058b4a62bf5e179ea78fd58a1ccd71c22cc9b688792f",
@@ -1400,24 +1400,24 @@
     "LendingPool#cc69885fda6bcc1a4ace058b4a62bf5e179ea78fd58a1ccd71c22cc9b6887932",
     "LendingPool#cc69885fda6bcc1a4ace058b4a62bf5e179ea78fd58a1ccd71c22cc9b6887933",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#bda6724d6613d5954222d35880cb53650c406ea5a18a8de56c4095d72fbd8d69",
+    "LiquidationEngine#f87cbf787538e1521391eef47ed7d8fe60394f4eb342d1c6fa8e57e509e65b3e",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
     "TierAuditLog#a15bc60c955c405d20d9149c709e2460f1c2d9a497496a7f46004d1772c3054c"
    ],
    "writes": [
-    "LiquidationEngine#fd54ff1ed53f34a900b24c5ba64f85761163b5d82d98a47b9bd80e45466993c6",
-    "LiquidationEngine#bda6724d6613d5954222d35880cb53650c406ea5a18a8de56c4095d72fbd8d69",
-    "LiquidationEngine#fd54ff1ed53f34a900b24c5ba64f85761163b5d82d98a47b9bd80e45466993c5",
-    "LiquidationEngine#fd54ff1ed53f34a900b24c5ba64f85761163b5d82d98a47b9bd80e45466993c7",
+    "LiquidationEngine#a7c5ba7114a813b50159add3a36832908dc83db71d0b9a24c2ad0f83be958208",
+    "LiquidationEngine#f87cbf787538e1521391eef47ed7d8fe60394f4eb342d1c6fa8e57e509e65b3e",
+    "LiquidationEngine#a7c5ba7114a813b50159add3a36832908dc83db71d0b9a24c2ad0f83be958207",
+    "LiquidationEngine#a7c5ba7114a813b50159add3a36832908dc83db71d0b9a24c2ad0f83be958209",
     "TierAuditLog#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "TierAuditLog#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
     "TierAuditLog#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e2",
@@ -1426,9 +1426,9 @@
     "TierAuditLog#a15bc60c955c405d20d9149c709e2460f1c2d9a497496a7f46004d1772c3054c"
    ],
    "balances": [
-    "account:0x9bfaa2679e7a75c9bcb467db5e5a9bb057d55f9c"
+    "account:0xa7f8d760d5ed85c8f7bc85851dfcfcb6e50f140a"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 25,
@@ -1437,13 +1437,13 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287120,
+   "gasUsed": 287288,
    "reads": [
-    "LiquidationEngine#3aae3b634cb9b99b51566b75af7ff73cac8547b09fca90ff6208ea0c2fb59fec",
+    "LiquidationEngine#661d7ca5ad5b75e592e91071d1b2ca8fdcaee5f32e9d2d97c1dc3892d2a0b6a1",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#31ff9da46623ded696608610c3749320b1cb2c2dfd644b1139da5367a8e616d4",
     "LendingPool#31ff9da46623ded696608610c3749320b1cb2c2dfd644b1139da5367a8e616cf",
@@ -1458,14 +1458,14 @@
     "LendingPool#31ff9da46623ded696608610c3749320b1cb2c2dfd644b1139da5367a8e616d2",
     "LendingPool#31ff9da46623ded696608610c3749320b1cb2c2dfd644b1139da5367a8e616d3",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -1475,7 +1475,7 @@
     "TierAuditLog#4ba0d371c59a4c8176901cb7799ecdd8b41b974be3a1349b5d0a9ff9aaa230d9"
    ],
    "writes": [
-    "LiquidationEngine#3aae3b634cb9b99b51566b75af7ff73cac8547b09fca90ff6208ea0c2fb59fec",
+    "LiquidationEngine#661d7ca5ad5b75e592e91071d1b2ca8fdcaee5f32e9d2d97c1dc3892d2a0b6a1",
     "TierAuditLog#82fb8bdd0a53542a1f59046c16f7a1350c43d22db36425bb53f551e7c6a09181",
     "TierAuditLog#82fb8bdd0a53542a1f59046c16f7a1350c43d22db36425bb53f551e7c6a09182",
     "TierAuditLog#82fb8bdd0a53542a1f59046c16f7a1350c43d22db36425bb53f551e7c6a09183",
@@ -1484,9 +1484,9 @@
     "TierAuditLog#4ba0d371c59a4c8176901cb7799ecdd8b41b974be3a1349b5d0a9ff9aaa230d9"
    ],
    "balances": [
-    "account:0x72ae18335b94da5466dd75c9c10802efdd9fb1fd"
+    "account:0x3a81b97e9f6ca5702ceb4976433b128e7baa5f96"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 26,
@@ -1495,13 +1495,13 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287144,
+   "gasUsed": 287312,
    "reads": [
-    "LiquidationEngine#5c1068c15d0014786adff47666a6f741765d11ba76b450cc40b635343b70372a",
+    "LiquidationEngine#acd05e631b0d698f89d62443d4ee3d3515bec98eb8dba893e0cd5daf3bf32fd6",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#7d8f31d22c75db1e8e364ca358d5a3691a36535d438f852fd3533a53c8f16ad4",
     "LendingPool#7d8f31d22c75db1e8e364ca358d5a3691a36535d438f852fd3533a53c8f16acf",
@@ -1516,14 +1516,14 @@
     "LendingPool#7d8f31d22c75db1e8e364ca358d5a3691a36535d438f852fd3533a53c8f16ad2",
     "LendingPool#7d8f31d22c75db1e8e364ca358d5a3691a36535d438f852fd3533a53c8f16ad3",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -1533,7 +1533,7 @@
     "TierAuditLog#a4b6f6c87384a4c75064343ffd6646b01b98a7d0701dec60343872fe39d78894"
    ],
    "writes": [
-    "LiquidationEngine#5c1068c15d0014786adff47666a6f741765d11ba76b450cc40b635343b70372a",
+    "LiquidationEngine#acd05e631b0d698f89d62443d4ee3d3515bec98eb8dba893e0cd5daf3bf32fd6",
     "TierAuditLog#929186da681e8492d5c67674d8a4dc7a9df883794b8e9896af8955a73f171239",
     "TierAuditLog#929186da681e8492d5c67674d8a4dc7a9df883794b8e9896af8955a73f17123a",
     "TierAuditLog#929186da681e8492d5c67674d8a4dc7a9df883794b8e9896af8955a73f17123b",
@@ -1542,9 +1542,9 @@
     "TierAuditLog#a4b6f6c87384a4c75064343ffd6646b01b98a7d0701dec60343872fe39d78894"
    ],
    "balances": [
-    "account:0x31ff31eb9697db8765ca0fc8123505df6bbcb13a"
+    "account:0xe0db4cc7ac71278abd5cf50da55e33956c4840d2"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 27,
@@ -1553,13 +1553,13 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287144,
+   "gasUsed": 287312,
    "reads": [
-    "LiquidationEngine#5b1cbcad200ce926e5f5a9dc769f5bf6b891b3955aac7ec4238aa9877c7c6487",
+    "LiquidationEngine#16b639777c4b89c1fc9f57eed394d7c1848b10a8f8fb7109f89dd08a075844fb",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#4a7072cae31c8066404bff29911e471dd7b488d543a218806da51870552a74c0",
     "LendingPool#4a7072cae31c8066404bff29911e471dd7b488d543a218806da51870552a74bb",
@@ -1574,14 +1574,14 @@
     "LendingPool#4a7072cae31c8066404bff29911e471dd7b488d543a218806da51870552a74be",
     "LendingPool#4a7072cae31c8066404bff29911e471dd7b488d543a218806da51870552a74bf",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -1591,7 +1591,7 @@
     "TierAuditLog#5f3ffac152518418b730c1b4427b48de47a050e582434504c9ffd15088f0d196"
    ],
    "writes": [
-    "LiquidationEngine#5b1cbcad200ce926e5f5a9dc769f5bf6b891b3955aac7ec4238aa9877c7c6487",
+    "LiquidationEngine#16b639777c4b89c1fc9f57eed394d7c1848b10a8f8fb7109f89dd08a075844fb",
     "TierAuditLog#e7ee43b207a5830b8f1cfb6dd5e3a4a684b78ee29fa74602d586f8fb3f0c8bed",
     "TierAuditLog#e7ee43b207a5830b8f1cfb6dd5e3a4a684b78ee29fa74602d586f8fb3f0c8bee",
     "TierAuditLog#e7ee43b207a5830b8f1cfb6dd5e3a4a684b78ee29fa74602d586f8fb3f0c8bef",
@@ -1600,9 +1600,9 @@
     "TierAuditLog#5f3ffac152518418b730c1b4427b48de47a050e582434504c9ffd15088f0d196"
    ],
    "balances": [
-    "account:0x4b438d068fdd1469961987dd164f519bf81d1579"
+    "account:0xe84a853ec40dc9a144adba39cbbc2838b74b214b"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 28,
@@ -1611,13 +1611,13 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287132,
+   "gasUsed": 287300,
    "reads": [
-    "LiquidationEngine#e507abdd9f918da3cb66dcd78a764d90f4fa5ae10debe885ddffc4f6256ef193",
+    "LiquidationEngine#34d3bf46be22e80b324162c4355c21c6b4225120cd159f1e6a2be771b6c331a",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#d9ae7388d2083c2e208c0dfdf9b10bc72bbfb00d63d88b3c7fd7c315bfc1cf45",
     "LendingPool#d9ae7388d2083c2e208c0dfdf9b10bc72bbfb00d63d88b3c7fd7c315bfc1cf40",
@@ -1632,14 +1632,14 @@
     "LendingPool#d9ae7388d2083c2e208c0dfdf9b10bc72bbfb00d63d88b3c7fd7c315bfc1cf43",
     "LendingPool#d9ae7388d2083c2e208c0dfdf9b10bc72bbfb00d63d88b3c7fd7c315bfc1cf44",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -1649,7 +1649,7 @@
     "TierAuditLog#fbefd6df65b5da21e9f0dc3da2df6dc37be71551086f5aba2b0ad548c4758150"
    ],
    "writes": [
-    "LiquidationEngine#e507abdd9f918da3cb66dcd78a764d90f4fa5ae10debe885ddffc4f6256ef193",
+    "LiquidationEngine#34d3bf46be22e80b324162c4355c21c6b4225120cd159f1e6a2be771b6c331a",
     "TierAuditLog#2a41d6eb867ddcfeac667c3fe429f7b1dc4c811189b3ece5135425064920a1b7",
     "TierAuditLog#2a41d6eb867ddcfeac667c3fe429f7b1dc4c811189b3ece5135425064920a1b8",
     "TierAuditLog#2a41d6eb867ddcfeac667c3fe429f7b1dc4c811189b3ece5135425064920a1b9",
@@ -1658,9 +1658,9 @@
     "TierAuditLog#fbefd6df65b5da21e9f0dc3da2df6dc37be71551086f5aba2b0ad548c4758150"
    ],
    "balances": [
-    "account:0x9066398244be74dcd837be7980501777ec807e0e"
+    "account:0x5867714c0bcd8bc4769611c6f77e1e67bd292c8a"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 29,
@@ -1669,10 +1669,10 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#7b6f1ece0cbe5122a575776770f0494c2d57ed2a50e36c2ba0d811d70ee03b65",
-    "LiquidationEngine#a",
+    "LiquidationEngine#d5ccdc17421fca5ca768ae29a27b8b2aa886c9e56e3482f9ba55d79d3a80665",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#74a5fbcb419ab7dbacbb2c92a4e163730f0da5c72b911deecf4f05a6b327d0a9",
     "LendingPool#74a5fbcb419ab7dbacbb2c92a4e163730f0da5c72b911deecf4f05a6b327d0a4",
@@ -1687,24 +1687,24 @@
     "LendingPool#74a5fbcb419ab7dbacbb2c92a4e163730f0da5c72b911deecf4f05a6b327d0a7",
     "LendingPool#74a5fbcb419ab7dbacbb2c92a4e163730f0da5c72b911deecf4f05a6b327d0a8",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#4ac7b788c254a82177a9792db773303a8dcbc0622bdc3e731c34aa885b69cb24",
+    "LiquidationEngine#46953300329cca3daf23d5200300bef6c3e575de2d09aa910cabc818b178b245",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#f85cc6ffc513dc6cf7d199ef87b7a63cf9defe62251c1c247cd12f1eec7bff2a",
     "TierAuditLog#8a8dc4e5242ea8b1ab1d60606dae757e6c2cca9f92a2cced9f72c19960bcb458"
    ],
    "writes": [
-    "LiquidationEngine#7b6f1ece0cbe5122a575776770f0494c2d57ed2a50e36c2ba0d811d70ee03b65",
-    "LiquidationEngine#4ac7b788c254a82177a9792db773303a8dcbc0622bdc3e731c34aa885b69cb24",
-    "LiquidationEngine#7b6f1ece0cbe5122a575776770f0494c2d57ed2a50e36c2ba0d811d70ee03b64",
-    "LiquidationEngine#7b6f1ece0cbe5122a575776770f0494c2d57ed2a50e36c2ba0d811d70ee03b66",
+    "LiquidationEngine#d5ccdc17421fca5ca768ae29a27b8b2aa886c9e56e3482f9ba55d79d3a80665",
+    "LiquidationEngine#46953300329cca3daf23d5200300bef6c3e575de2d09aa910cabc818b178b245",
+    "LiquidationEngine#d5ccdc17421fca5ca768ae29a27b8b2aa886c9e56e3482f9ba55d79d3a80664",
+    "LiquidationEngine#d5ccdc17421fca5ca768ae29a27b8b2aa886c9e56e3482f9ba55d79d3a80666",
     "TierAuditLog#f85cc6ffc513dc6cf7d199ef87b7a63cf9defe62251c1c247cd12f1eec7bff29",
     "TierAuditLog#f85cc6ffc513dc6cf7d199ef87b7a63cf9defe62251c1c247cd12f1eec7bff2a",
     "TierAuditLog#f85cc6ffc513dc6cf7d199ef87b7a63cf9defe62251c1c247cd12f1eec7bff2b",
@@ -1713,9 +1713,9 @@
     "TierAuditLog#8a8dc4e5242ea8b1ab1d60606dae757e6c2cca9f92a2cced9f72c19960bcb458"
    ],
    "balances": [
-    "account:0x667cd69f332a6e41f52c70eb8b8872974ec0c173"
+    "account:0xaf0c47c779bd542465202413efa81b4db8c37cbb"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 30,
@@ -1724,10 +1724,10 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#b91432bedff11256dbe14161d3606a2657bc9dacf8742f6b817d871dd53fb977",
-    "LiquidationEngine#a",
+    "LiquidationEngine#376529bb8a2d41b4a589a133407fc64f3212472dbd74744348be1098bf7ba08e",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#dc686ec4a0ff239c70e7c7c36e8f853eced3bc8618f48d2b816da2a743112383",
     "LendingPool#dc686ec4a0ff239c70e7c7c36e8f853eced3bc8618f48d2b816da2a74311237e",
@@ -1742,24 +1742,24 @@
     "LendingPool#dc686ec4a0ff239c70e7c7c36e8f853eced3bc8618f48d2b816da2a743112381",
     "LendingPool#dc686ec4a0ff239c70e7c7c36e8f853eced3bc8618f48d2b816da2a743112382",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#e4f623f22b014952b420f5047d7acb0b1e22fe1f10a0ab9ede4adde7422ffc16",
+    "LiquidationEngine#3e9bf15ccc1363576a0f8f668d70b0f10d372b91e7b6e224694ad711d622adc5",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#acd8ef244210bb6898e73c48bf820ed8ecc857a3bab8d79c10e4fa92b1e9ca66",
     "TierAuditLog#f2c49132ed1cee2a7e75bde50d332a2f81f1d01e5456d8a19d1df09bd561dbd2"
    ],
    "writes": [
-    "LiquidationEngine#b91432bedff11256dbe14161d3606a2657bc9dacf8742f6b817d871dd53fb977",
-    "LiquidationEngine#e4f623f22b014952b420f5047d7acb0b1e22fe1f10a0ab9ede4adde7422ffc16",
-    "LiquidationEngine#b91432bedff11256dbe14161d3606a2657bc9dacf8742f6b817d871dd53fb976",
-    "LiquidationEngine#b91432bedff11256dbe14161d3606a2657bc9dacf8742f6b817d871dd53fb978",
+    "LiquidationEngine#376529bb8a2d41b4a589a133407fc64f3212472dbd74744348be1098bf7ba08e",
+    "LiquidationEngine#3e9bf15ccc1363576a0f8f668d70b0f10d372b91e7b6e224694ad711d622adc5",
+    "LiquidationEngine#376529bb8a2d41b4a589a133407fc64f3212472dbd74744348be1098bf7ba08d",
+    "LiquidationEngine#376529bb8a2d41b4a589a133407fc64f3212472dbd74744348be1098bf7ba08f",
     "TierAuditLog#acd8ef244210bb6898e73c48bf820ed8ecc857a3bab8d79c10e4fa92b1e9ca65",
     "TierAuditLog#acd8ef244210bb6898e73c48bf820ed8ecc857a3bab8d79c10e4fa92b1e9ca66",
     "TierAuditLog#acd8ef244210bb6898e73c48bf820ed8ecc857a3bab8d79c10e4fa92b1e9ca67",
@@ -1768,9 +1768,9 @@
     "TierAuditLog#f2c49132ed1cee2a7e75bde50d332a2f81f1d01e5456d8a19d1df09bd561dbd2"
    ],
    "balances": [
-    "account:0x7733c49566c1b394746437f0b43346d8d2487088"
+    "account:0xf78f8d3a57bedb8b0568dd082e8face8ec77f63c"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 31,
@@ -1779,13 +1779,13 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287132,
+   "gasUsed": 287300,
    "reads": [
-    "LiquidationEngine#c18c762cd57b960f55a02c55bb27432df7a820d284ca9c1007828f75083f19af",
+    "LiquidationEngine#e26ed9d99babfec354f7cfa35997d140fd73e605c766a5636a0b075f5e200d16",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#950e937492ee34259869433cf638f9ddc3db789216033729827dca31e9130b2d",
     "LendingPool#950e937492ee34259869433cf638f9ddc3db789216033729827dca31e9130b28",
@@ -1800,14 +1800,14 @@
     "LendingPool#950e937492ee34259869433cf638f9ddc3db789216033729827dca31e9130b2b",
     "LendingPool#950e937492ee34259869433cf638f9ddc3db789216033729827dca31e9130b2c",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -1817,7 +1817,7 @@
     "TierAuditLog#a7d0f7195d52522be008ca0e9c182cb8d5cdec7c4327b16f8f80417732546566"
    ],
    "writes": [
-    "LiquidationEngine#c18c762cd57b960f55a02c55bb27432df7a820d284ca9c1007828f75083f19af",
+    "LiquidationEngine#e26ed9d99babfec354f7cfa35997d140fd73e605c766a5636a0b075f5e200d16",
     "TierAuditLog#e3c071b83ece3f25966730b2cdbe352aaff3ac63e58b83ca8d2e852975ab811a",
     "TierAuditLog#e3c071b83ece3f25966730b2cdbe352aaff3ac63e58b83ca8d2e852975ab811b",
     "TierAuditLog#e3c071b83ece3f25966730b2cdbe352aaff3ac63e58b83ca8d2e852975ab811c",
@@ -1826,9 +1826,9 @@
     "TierAuditLog#a7d0f7195d52522be008ca0e9c182cb8d5cdec7c4327b16f8f80417732546566"
    ],
    "balances": [
-    "account:0x54317e3782e74e8b658d533e8eec94d6b7fe41c0"
+    "account:0x275c8746bbb88a3a6d4503f4a58a5b94218d8d19"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 32,
@@ -1837,13 +1837,13 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287132,
+   "gasUsed": 287300,
    "reads": [
-    "LiquidationEngine#59b085cd4aa50a5e34d1d7817f076ef2fadcebca100de5aa37c8a83c8e2ed5a6",
+    "LiquidationEngine#aa3fac4e1c1c54f4b9aa2872b8327c38574f06178847983c0d3070726ddcb174",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#2ad561dc52a39ba65c35d8ffc50780b2be420e6593582aa43068d94afe08aa10",
     "LendingPool#2ad561dc52a39ba65c35d8ffc50780b2be420e6593582aa43068d94afe08aa0b",
@@ -1858,14 +1858,14 @@
     "LendingPool#2ad561dc52a39ba65c35d8ffc50780b2be420e6593582aa43068d94afe08aa0e",
     "LendingPool#2ad561dc52a39ba65c35d8ffc50780b2be420e6593582aa43068d94afe08aa0f",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -1875,7 +1875,7 @@
     "TierAuditLog#10f3a17841c6d818ccbb16e4596978865bb77ba586b583c9de26b166e55de864"
    ],
    "writes": [
-    "LiquidationEngine#59b085cd4aa50a5e34d1d7817f076ef2fadcebca100de5aa37c8a83c8e2ed5a6",
+    "LiquidationEngine#aa3fac4e1c1c54f4b9aa2872b8327c38574f06178847983c0d3070726ddcb174",
     "TierAuditLog#a82effcee24f9d07d1b8ac005bd5c8627d3d8c14e389a86d3b62ee3d5f63ab89",
     "TierAuditLog#a82effcee24f9d07d1b8ac005bd5c8627d3d8c14e389a86d3b62ee3d5f63ab8a",
     "TierAuditLog#a82effcee24f9d07d1b8ac005bd5c8627d3d8c14e389a86d3b62ee3d5f63ab8b",
@@ -1884,9 +1884,9 @@
     "TierAuditLog#10f3a17841c6d818ccbb16e4596978865bb77ba586b583c9de26b166e55de864"
    ],
    "balances": [
-    "account:0x0f89e5044173061142238b867add42d1813a8cda"
+    "account:0x5708e918462535c88d230c241f979f5c46f15db9"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 33,
@@ -1895,10 +1895,10 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#52fb6a28cb3c239105f8f829bc7376f939b6bfb040c470bdc2bda0af2e784b95",
-    "LiquidationEngine#a",
+    "LiquidationEngine#60dd7f0393e3d3987afafbb50883ff45658a7a0c2d4460aa7a872d45c2ea2353",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#12bd632ff333b55931f9f8bda8b4ed27e86687f88c95871969d72474fb428c19",
     "LendingPool#12bd632ff333b55931f9f8bda8b4ed27e86687f88c95871969d72474fb428c14",
@@ -1913,24 +1913,24 @@
     "LendingPool#12bd632ff333b55931f9f8bda8b4ed27e86687f88c95871969d72474fb428c17",
     "LendingPool#12bd632ff333b55931f9f8bda8b4ed27e86687f88c95871969d72474fb428c18",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#98843628b246c59c968b7fbead71d24e5375e4b14462757233bb5fd1deb5d5d",
+    "LiquidationEngine#8807a27d9a2a96c854a742fcddee545c03af1cb2d81935c5abe09d0e2d1d0e05",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#353061a88c0592f32d7468be32ff6e5e91e49a3ea3ffb3c4fbe417c36501ba3",
     "TierAuditLog#f60b7f6a315ec68a6ac240e69dca53652b38627f709a2caa217d9e18af4d7a60"
    ],
    "writes": [
-    "LiquidationEngine#52fb6a28cb3c239105f8f829bc7376f939b6bfb040c470bdc2bda0af2e784b95",
-    "LiquidationEngine#98843628b246c59c968b7fbead71d24e5375e4b14462757233bb5fd1deb5d5d",
-    "LiquidationEngine#52fb6a28cb3c239105f8f829bc7376f939b6bfb040c470bdc2bda0af2e784b94",
-    "LiquidationEngine#52fb6a28cb3c239105f8f829bc7376f939b6bfb040c470bdc2bda0af2e784b96",
+    "LiquidationEngine#60dd7f0393e3d3987afafbb50883ff45658a7a0c2d4460aa7a872d45c2ea2353",
+    "LiquidationEngine#8807a27d9a2a96c854a742fcddee545c03af1cb2d81935c5abe09d0e2d1d0e05",
+    "LiquidationEngine#60dd7f0393e3d3987afafbb50883ff45658a7a0c2d4460aa7a872d45c2ea2352",
+    "LiquidationEngine#60dd7f0393e3d3987afafbb50883ff45658a7a0c2d4460aa7a872d45c2ea2354",
     "TierAuditLog#353061a88c0592f32d7468be32ff6e5e91e49a3ea3ffb3c4fbe417c36501ba2",
     "TierAuditLog#353061a88c0592f32d7468be32ff6e5e91e49a3ea3ffb3c4fbe417c36501ba3",
     "TierAuditLog#353061a88c0592f32d7468be32ff6e5e91e49a3ea3ffb3c4fbe417c36501ba4",
@@ -1939,9 +1939,9 @@
     "TierAuditLog#f60b7f6a315ec68a6ac240e69dca53652b38627f709a2caa217d9e18af4d7a60"
    ],
    "balances": [
-    "account:0x697697fece9d6a8fc86cbaf38630ab0dced9d682"
+    "account:0x90deeea210db9cfb5ba243412d801425b1912e43"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 34,
@@ -1950,12 +1950,12 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346510,
+   "gasUsed": 346870,
    "reads": [
-    "LiquidationEngine#c6f8da1eb0f77655af0d84a5a72156e0ffb5e7022a0646de15af772ded576068",
+    "LiquidationEngine#5c803e1db6902b36029c98ad9ad0b0e757a990b4aca3bbcc2e6be55d61e8523e",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#d6e773d900ec812417038da9baf6d960fcc201dd4bfa0d6323c29c7f6d7d874f",
     "LendingPool#d6e773d900ec812417038da9baf6d960fcc201dd4bfa0d6323c29c7f6d7d874a",
@@ -1970,25 +1970,25 @@
     "LendingPool#d6e773d900ec812417038da9baf6d960fcc201dd4bfa0d6323c29c7f6d7d874d",
     "LendingPool#d6e773d900ec812417038da9baf6d960fcc201dd4bfa0d6323c29c7f6d7d874e",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#df2d718d55f2eac8210929336b1a3d29a4cf6b9c25ac5704d6b612eb03719b54",
+    "LiquidationEngine#9c2bdb097397f608e6dce94c8273f0a38d61c8969be0a62d62e1c3fdc7de6278",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#ad2d52b8047a96778c45f477dabddaae71b5ff6b355ac44a03c9522a54a18a27",
     "TierAuditLog#925be0b447003e4366d6addf976a9e5448b14e56ca3733fe4a9ca6f86b0dcbd5"
    ],
    "writes": [
-    "LiquidationEngine#c6f8da1eb0f77655af0d84a5a72156e0ffb5e7022a0646de15af772ded576068",
-    "LiquidationEngine#df2d718d55f2eac8210929336b1a3d29a4cf6b9c25ac5704d6b612eb03719b54",
-    "LiquidationEngine#c6f8da1eb0f77655af0d84a5a72156e0ffb5e7022a0646de15af772ded576067",
-    "LiquidationEngine#c6f8da1eb0f77655af0d84a5a72156e0ffb5e7022a0646de15af772ded576069",
+    "LiquidationEngine#5c803e1db6902b36029c98ad9ad0b0e757a990b4aca3bbcc2e6be55d61e8523e",
+    "LiquidationEngine#9c2bdb097397f608e6dce94c8273f0a38d61c8969be0a62d62e1c3fdc7de6278",
     "LiquidationEngine#5c803e1db6902b36029c98ad9ad0b0e757a990b4aca3bbcc2e6be55d61e8523d",
+    "LiquidationEngine#5c803e1db6902b36029c98ad9ad0b0e757a990b4aca3bbcc2e6be55d61e8523f",
+    "LiquidationEngine#66590d12219f971910678f100a255f87416146e9d30cdc99168c76a457f30fc",
     "TierAuditLog#ad2d52b8047a96778c45f477dabddaae71b5ff6b355ac44a03c9522a54a18a26",
     "TierAuditLog#ad2d52b8047a96778c45f477dabddaae71b5ff6b355ac44a03c9522a54a18a27",
     "TierAuditLog#ad2d52b8047a96778c45f477dabddaae71b5ff6b355ac44a03c9522a54a18a28",
@@ -1997,9 +1997,9 @@
     "TierAuditLog#925be0b447003e4366d6addf976a9e5448b14e56ca3733fe4a9ca6f86b0dcbd5"
    ],
    "balances": [
-    "account:0xb91da5ff8f654a01a775c149f97d8fe0a3ecc3ba"
+    "account:0x393f57a08b8d0f83b1d690d38d1751fad5f69405"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 35,
@@ -2008,10 +2008,10 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#26b4a10d0f0b04925c23bd4480ee147c916e5e87a7d68206a533dad160ac81e3",
-    "LiquidationEngine#a",
+    "LiquidationEngine#e0283e559c29e31ee7f56467acc9dd307779c843a883aeeb3bf5c6128c908145",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#7dfe757ecd65cbd7922a9c0161e935dd7fdbcc0e999689c7d31633896b1fc610",
     "LendingPool#7dfe757ecd65cbd7922a9c0161e935dd7fdbcc0e999689c7d31633896b1fc60b",
@@ -2026,24 +2026,24 @@
     "LendingPool#7dfe757ecd65cbd7922a9c0161e935dd7fdbcc0e999689c7d31633896b1fc60e",
     "LendingPool#7dfe757ecd65cbd7922a9c0161e935dd7fdbcc0e999689c7d31633896b1fc60f",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#da8ecf77006386f724b6398598ab078767b22a9646e894fdfaf15adbee525942",
+    "LiquidationEngine#87bd448805a9f84c823892c6fd902f10b091ff79ba5fc8fba9e95af7ede76e85",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#88601476d11616a71c5be67555bd1dff4b1cbf21533d2669b768b61518cfe1c4",
     "TierAuditLog#cbc4e5fb02c3d1de23a9f1e014b4d2ee5aeaea9505df5e855c9210bf472495af"
    ],
    "writes": [
-    "LiquidationEngine#26b4a10d0f0b04925c23bd4480ee147c916e5e87a7d68206a533dad160ac81e3",
-    "LiquidationEngine#da8ecf77006386f724b6398598ab078767b22a9646e894fdfaf15adbee525942",
-    "LiquidationEngine#26b4a10d0f0b04925c23bd4480ee147c916e5e87a7d68206a533dad160ac81e2",
-    "LiquidationEngine#26b4a10d0f0b04925c23bd4480ee147c916e5e87a7d68206a533dad160ac81e4",
+    "LiquidationEngine#e0283e559c29e31ee7f56467acc9dd307779c843a883aeeb3bf5c6128c908145",
+    "LiquidationEngine#87bd448805a9f84c823892c6fd902f10b091ff79ba5fc8fba9e95af7ede76e85",
+    "LiquidationEngine#e0283e559c29e31ee7f56467acc9dd307779c843a883aeeb3bf5c6128c908144",
+    "LiquidationEngine#e0283e559c29e31ee7f56467acc9dd307779c843a883aeeb3bf5c6128c908146",
     "TierAuditLog#88601476d11616a71c5be67555bd1dff4b1cbf21533d2669b768b61518cfe1c3",
     "TierAuditLog#88601476d11616a71c5be67555bd1dff4b1cbf21533d2669b768b61518cfe1c4",
     "TierAuditLog#88601476d11616a71c5be67555bd1dff4b1cbf21533d2669b768b61518cfe1c5",
@@ -2052,9 +2052,9 @@
     "TierAuditLog#cbc4e5fb02c3d1de23a9f1e014b4d2ee5aeaea9505df5e855c9210bf472495af"
    ],
    "balances": [
-    "account:0x92eeff6e1d8bb151d4a4b20284fcaa5d06f49873"
+    "account:0x664f9f58791943999ee6ec53dc79c26c58ae5a80"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 36,
@@ -2063,13 +2063,13 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287120,
+   "gasUsed": 287288,
    "reads": [
-    "LiquidationEngine#2ddd05873c3fef7c1c99202ed0e35ef9973e6d947ec745875f730f32ce6df88b",
+    "LiquidationEngine#f9b40ccbd72da968d49c559bdeb3f9302213a0d9b07d71a740292ff93de761b7",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#6280e9caec09c2f0007c3f9e61e9e1a060188c72cdbb510e12183e12d0752cf4",
     "LendingPool#6280e9caec09c2f0007c3f9e61e9e1a060188c72cdbb510e12183e12d0752cef",
@@ -2084,14 +2084,14 @@
     "LendingPool#6280e9caec09c2f0007c3f9e61e9e1a060188c72cdbb510e12183e12d0752cf2",
     "LendingPool#6280e9caec09c2f0007c3f9e61e9e1a060188c72cdbb510e12183e12d0752cf3",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -2101,7 +2101,7 @@
     "TierAuditLog#e0033292d8349127dd6b6fa9c34f6f3d290151b2785dbcbf18fa2c3985d1f743"
    ],
    "writes": [
-    "LiquidationEngine#2ddd05873c3fef7c1c99202ed0e35ef9973e6d947ec745875f730f32ce6df88b",
+    "LiquidationEngine#f9b40ccbd72da968d49c559bdeb3f9302213a0d9b07d71a740292ff93de761b7",
     "TierAuditLog#c61cb1584591e22c2f2af6b8faa5e1dfb9c5f01cb4cf13988b636ec701ab8cfa",
     "TierAuditLog#c61cb1584591e22c2f2af6b8faa5e1dfb9c5f01cb4cf13988b636ec701ab8cfb",
     "TierAuditLog#c61cb1584591e22c2f2af6b8faa5e1dfb9c5f01cb4cf13988b636ec701ab8cfc",
@@ -2110,9 +2110,9 @@
     "TierAuditLog#e0033292d8349127dd6b6fa9c34f6f3d290151b2785dbcbf18fa2c3985d1f743"
    ],
    "balances": [
-    "account:0x3029cbc307a3c2056a897c638e779f20fc51c1fc"
+    "account:0x911119831348c487f17ecf9ee0dcc2b11619369b"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 37,
@@ -2121,12 +2121,12 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346522,
+   "gasUsed": 346882,
    "reads": [
-    "LiquidationEngine#f8851ce6c4310b9be6bca97e0096f86a6320988daa397e63ba810d131bf2e105",
+    "LiquidationEngine#63dac8ac72609a2437a2da33ae5c3341a805b2815f084aeb7a66b5dcf5c8eb5a",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#2b00120b81607971383f6f5676c1551d6bb27be3f263689fd3630e1a5be1401d",
     "LendingPool#2b00120b81607971383f6f5676c1551d6bb27be3f263689fd3630e1a5be14018",
@@ -2141,25 +2141,25 @@
     "LendingPool#2b00120b81607971383f6f5676c1551d6bb27be3f263689fd3630e1a5be1401b",
     "LendingPool#2b00120b81607971383f6f5676c1551d6bb27be3f263689fd3630e1a5be1401c",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#8de423c58f1f67f6362487abf57b1824161561c3b6ca791fb3e9b30cec80499d",
+    "LiquidationEngine#862e69b29d639891e7d89b2e9c6527b88330bfcab24aa2dd0c42933518130039",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#fa3bcae139a60d3922021a29633a6c8687b9ba7e920e2516b2cfd8f5fd3e0e52",
     "TierAuditLog#370c8c7c6215b209793aa720f65163fbeecd5f5114008532ba0649ee23405402"
    ],
    "writes": [
-    "LiquidationEngine#f8851ce6c4310b9be6bca97e0096f86a6320988daa397e63ba810d131bf2e105",
-    "LiquidationEngine#8de423c58f1f67f6362487abf57b1824161561c3b6ca791fb3e9b30cec80499d",
-    "LiquidationEngine#f8851ce6c4310b9be6bca97e0096f86a6320988daa397e63ba810d131bf2e104",
-    "LiquidationEngine#f8851ce6c4310b9be6bca97e0096f86a6320988daa397e63ba810d131bf2e106",
+    "LiquidationEngine#63dac8ac72609a2437a2da33ae5c3341a805b2815f084aeb7a66b5dcf5c8eb5a",
+    "LiquidationEngine#862e69b29d639891e7d89b2e9c6527b88330bfcab24aa2dd0c42933518130039",
     "LiquidationEngine#63dac8ac72609a2437a2da33ae5c3341a805b2815f084aeb7a66b5dcf5c8eb59",
+    "LiquidationEngine#63dac8ac72609a2437a2da33ae5c3341a805b2815f084aeb7a66b5dcf5c8eb5b",
+    "LiquidationEngine#e0f7007f530b7e767adf64db9db91e8b07bbc4e05f83897ab46ef4b64efb2e9f",
     "TierAuditLog#fa3bcae139a60d3922021a29633a6c8687b9ba7e920e2516b2cfd8f5fd3e0e51",
     "TierAuditLog#fa3bcae139a60d3922021a29633a6c8687b9ba7e920e2516b2cfd8f5fd3e0e52",
     "TierAuditLog#fa3bcae139a60d3922021a29633a6c8687b9ba7e920e2516b2cfd8f5fd3e0e53",
@@ -2168,9 +2168,9 @@
     "TierAuditLog#370c8c7c6215b209793aa720f65163fbeecd5f5114008532ba0649ee23405402"
    ],
    "balances": [
-    "account:0xaf894ff5631fecea5eb0d6afebb36613a6bd647e"
+    "account:0x9f58025a5147ad6dfc097c51c98cac4360ae4081"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 38,
@@ -2179,13 +2179,13 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287144,
+   "gasUsed": 287312,
    "reads": [
-    "LiquidationEngine#24122b1af4725de4d15c86646f3f70018cddcad0f9cdddaa5a7645e74d8861c1",
+    "LiquidationEngine#867860e68c26dcf78da3e73b2d7cdac0e6f5e8894f50972c9e06418c7086789d",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#6f153c7bec1b961778a44c5a2c99b1e110e89aa94705c74c316b7331a3d8406a",
     "LendingPool#6f153c7bec1b961778a44c5a2c99b1e110e89aa94705c74c316b7331a3d84065",
@@ -2200,14 +2200,14 @@
     "LendingPool#6f153c7bec1b961778a44c5a2c99b1e110e89aa94705c74c316b7331a3d84068",
     "LendingPool#6f153c7bec1b961778a44c5a2c99b1e110e89aa94705c74c316b7331a3d84069",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -2217,7 +2217,7 @@
     "TierAuditLog#b79c508b45d95db38395ed273cca5afa4bcb8f1225ec7e9c849430db27d6f0fe"
    ],
    "writes": [
-    "LiquidationEngine#24122b1af4725de4d15c86646f3f70018cddcad0f9cdddaa5a7645e74d8861c1",
+    "LiquidationEngine#867860e68c26dcf78da3e73b2d7cdac0e6f5e8894f50972c9e06418c7086789d",
     "TierAuditLog#43b5581607f3794931937dc64797d2130b6bf8bdfd272fb8ea0df3fe46d9c410",
     "TierAuditLog#43b5581607f3794931937dc64797d2130b6bf8bdfd272fb8ea0df3fe46d9c411",
     "TierAuditLog#43b5581607f3794931937dc64797d2130b6bf8bdfd272fb8ea0df3fe46d9c412",
@@ -2226,9 +2226,9 @@
     "TierAuditLog#b79c508b45d95db38395ed273cca5afa4bcb8f1225ec7e9c849430db27d6f0fe"
    ],
    "balances": [
-    "account:0xc36b2f62b27d3434906c9063ca3d75a03f54aade"
+    "account:0x6b0a8732c12af901f72bba9f74a247513d3a8947"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 39,
@@ -2237,13 +2237,13 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287132,
+   "gasUsed": 287300,
    "reads": [
-    "LiquidationEngine#b7064c5f72f646cc2b351a32c2d7a23de23e6f2991c92d1bb345e0365ef90525",
+    "LiquidationEngine#9475d144584cca22df272b1820bb768aa8333d19a7fbf74e822a269b78119428",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#7f0d1b48082df3e2dc522530de36c82247a22429eca92f4f18d0e2f55931d68e",
     "LendingPool#7f0d1b48082df3e2dc522530de36c82247a22429eca92f4f18d0e2f55931d689",
@@ -2258,14 +2258,14 @@
     "LendingPool#7f0d1b48082df3e2dc522530de36c82247a22429eca92f4f18d0e2f55931d68c",
     "LendingPool#7f0d1b48082df3e2dc522530de36c82247a22429eca92f4f18d0e2f55931d68d",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -2275,7 +2275,7 @@
     "TierAuditLog#47bd603b2672149df187087e649a417345c22ebc601af252344b2472b5a5fea8"
    ],
    "writes": [
-    "LiquidationEngine#b7064c5f72f646cc2b351a32c2d7a23de23e6f2991c92d1bb345e0365ef90525",
+    "LiquidationEngine#9475d144584cca22df272b1820bb768aa8333d19a7fbf74e822a269b78119428",
     "TierAuditLog#a780ab882f61163081726a9afc75e90df3c1caced105f924cbb367ec432d483c",
     "TierAuditLog#a780ab882f61163081726a9afc75e90df3c1caced105f924cbb367ec432d483d",
     "TierAuditLog#a780ab882f61163081726a9afc75e90df3c1caced105f924cbb367ec432d483e",
@@ -2284,9 +2284,9 @@
     "TierAuditLog#47bd603b2672149df187087e649a417345c22ebc601af252344b2472b5a5fea8"
    ],
    "balances": [
-    "account:0xdf028546b8c7753f624a8d83354169ba0e7acc54"
+    "account:0xd033419538e9e3bff98498d624c9ffd86b131d6f"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 40,
@@ -2295,10 +2295,10 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#afafe8948a4ed9d478b1e9a5780b119b5edd00ea7d07bc35bef7c814824eb94c",
-    "LiquidationEngine#a",
+    "LiquidationEngine#a1d6913cd9e08c872be3e7525cca82e4fc0fc298a783f19022be725b19be685b",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#edc95719e9a3b28dd8e80877cb5880a9be7de1a13fc8b05e7999683b6b567648",
     "LendingPool#edc95719e9a3b28dd8e80877cb5880a9be7de1a13fc8b05e7999683b6b567643",
@@ -2313,24 +2313,24 @@
     "LendingPool#edc95719e9a3b28dd8e80877cb5880a9be7de1a13fc8b05e7999683b6b567646",
     "LendingPool#edc95719e9a3b28dd8e80877cb5880a9be7de1a13fc8b05e7999683b6b567647",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#9b4b00e375d99c70388cb550c5693ff1e062e8790b688240db7c40ff55e16b8f",
+    "LiquidationEngine#9aa03a1cefbea990380ef992155d59eb10df7d9d41583bb8f08a255a5b89f976",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#ee60d0579bcffd98e668647d59fec1ff86a7fb340ce572e844f234ae73a69190",
     "TierAuditLog#83ec6a1f0257b830b5e016457c9cf1435391bf56cc98f369a58a54fe93772465"
    ],
    "writes": [
-    "LiquidationEngine#afafe8948a4ed9d478b1e9a5780b119b5edd00ea7d07bc35bef7c814824eb94c",
-    "LiquidationEngine#9b4b00e375d99c70388cb550c5693ff1e062e8790b688240db7c40ff55e16b8f",
-    "LiquidationEngine#afafe8948a4ed9d478b1e9a5780b119b5edd00ea7d07bc35bef7c814824eb94b",
-    "LiquidationEngine#afafe8948a4ed9d478b1e9a5780b119b5edd00ea7d07bc35bef7c814824eb94d",
+    "LiquidationEngine#a1d6913cd9e08c872be3e7525cca82e4fc0fc298a783f19022be725b19be685b",
+    "LiquidationEngine#9aa03a1cefbea990380ef992155d59eb10df7d9d41583bb8f08a255a5b89f976",
+    "LiquidationEngine#a1d6913cd9e08c872be3e7525cca82e4fc0fc298a783f19022be725b19be685a",
+    "LiquidationEngine#a1d6913cd9e08c872be3e7525cca82e4fc0fc298a783f19022be725b19be685c",
     "TierAuditLog#ee60d0579bcffd98e668647d59fec1ff86a7fb340ce572e844f234ae73a6918f",
     "TierAuditLog#ee60d0579bcffd98e668647d59fec1ff86a7fb340ce572e844f234ae73a69190",
     "TierAuditLog#ee60d0579bcffd98e668647d59fec1ff86a7fb340ce572e844f234ae73a69191",
@@ -2339,9 +2339,9 @@
     "TierAuditLog#83ec6a1f0257b830b5e016457c9cf1435391bf56cc98f369a58a54fe93772465"
    ],
    "balances": [
-    "account:0x047d9b2637f7f5580475c57b7157c8828425bca8"
+    "account:0xf39280da6751281329a32411042f44d01c6c6140"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 41,
@@ -2350,12 +2350,12 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346510,
+   "gasUsed": 346870,
    "reads": [
-    "LiquidationEngine#86dcaef5b371562e25da7df8ee32083c9239bda56e7f70e4165f067bec093bc4",
+    "LiquidationEngine#41855fb39c7a9bc7dd5224540bf31aa8c51aa701281698eb9b0450eb341e390d",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#2480fe25ee21f0b2bc289ccff6df415947190b288094ab9f0cbd50f7b814fd63",
     "LendingPool#2480fe25ee21f0b2bc289ccff6df415947190b288094ab9f0cbd50f7b814fd5e",
@@ -2370,25 +2370,25 @@
     "LendingPool#2480fe25ee21f0b2bc289ccff6df415947190b288094ab9f0cbd50f7b814fd61",
     "LendingPool#2480fe25ee21f0b2bc289ccff6df415947190b288094ab9f0cbd50f7b814fd62",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#feeec9f9236b2edc17b9774722c4cd86fbab773f079d04e8e2fdc08f2681babc",
+    "LiquidationEngine#c7f2c09ebdd68528e54d6f99b71be17dc39f711af9358df2493269084f237b94",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#38378c408f71c9e5f35d8db763a45d2b35da16f98182f9f4d54306cbd58c0a0a",
     "TierAuditLog#ad96411afed98a37aa585ce71717b0782fa4bee47da09d8f483e532128238611"
    ],
    "writes": [
-    "LiquidationEngine#86dcaef5b371562e25da7df8ee32083c9239bda56e7f70e4165f067bec093bc4",
-    "LiquidationEngine#feeec9f9236b2edc17b9774722c4cd86fbab773f079d04e8e2fdc08f2681babc",
-    "LiquidationEngine#86dcaef5b371562e25da7df8ee32083c9239bda56e7f70e4165f067bec093bc3",
-    "LiquidationEngine#86dcaef5b371562e25da7df8ee32083c9239bda56e7f70e4165f067bec093bc5",
+    "LiquidationEngine#41855fb39c7a9bc7dd5224540bf31aa8c51aa701281698eb9b0450eb341e390d",
+    "LiquidationEngine#c7f2c09ebdd68528e54d6f99b71be17dc39f711af9358df2493269084f237b94",
     "LiquidationEngine#41855fb39c7a9bc7dd5224540bf31aa8c51aa701281698eb9b0450eb341e390c",
+    "LiquidationEngine#41855fb39c7a9bc7dd5224540bf31aa8c51aa701281698eb9b0450eb341e390e",
+    "LiquidationEngine#87f994d5ae59a99e2acf48b36d480618800117e5705e341836567036c9771939",
     "TierAuditLog#38378c408f71c9e5f35d8db763a45d2b35da16f98182f9f4d54306cbd58c0a09",
     "TierAuditLog#38378c408f71c9e5f35d8db763a45d2b35da16f98182f9f4d54306cbd58c0a0a",
     "TierAuditLog#38378c408f71c9e5f35d8db763a45d2b35da16f98182f9f4d54306cbd58c0a0b",
@@ -2397,9 +2397,9 @@
     "TierAuditLog#ad96411afed98a37aa585ce71717b0782fa4bee47da09d8f483e532128238611"
    ],
    "balances": [
-    "account:0x94d8bd78e7ceb7f88088872d0f4bf0c03d1181b4"
+    "account:0x22566999903c341f35b3da25f576072f8c53b72f"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 42,
@@ -2408,13 +2408,13 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287108,
+   "gasUsed": 287276,
    "reads": [
-    "LiquidationEngine#b500998a2231b583e908a1b39c18018d38ac385329d6bf58b8879659d91d392f",
+    "LiquidationEngine#195ad0e161a4326cd85229a1fcca74cf96f3c99e31b4ec5457e0d9c344e00032",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#68fb8e7cad479ccc9244a179d64897454189fd25db04e15d3a5135327a175980",
     "LendingPool#68fb8e7cad479ccc9244a179d64897454189fd25db04e15d3a5135327a17597b",
@@ -2429,14 +2429,14 @@
     "LendingPool#68fb8e7cad479ccc9244a179d64897454189fd25db04e15d3a5135327a17597e",
     "LendingPool#68fb8e7cad479ccc9244a179d64897454189fd25db04e15d3a5135327a17597f",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -2446,7 +2446,7 @@
     "TierAuditLog#6117fee2f1274e1b392d2c3fe842478040a980d896757f38cbfe2ceebfa9f55f"
    ],
    "writes": [
-    "LiquidationEngine#b500998a2231b583e908a1b39c18018d38ac385329d6bf58b8879659d91d392f",
+    "LiquidationEngine#195ad0e161a4326cd85229a1fcca74cf96f3c99e31b4ec5457e0d9c344e00032",
     "TierAuditLog#6ea47ca2f9e3a67b0e336c514aa9f125109f49309b7162caec32e7d27e5c838c",
     "TierAuditLog#6ea47ca2f9e3a67b0e336c514aa9f125109f49309b7162caec32e7d27e5c838d",
     "TierAuditLog#6ea47ca2f9e3a67b0e336c514aa9f125109f49309b7162caec32e7d27e5c838e",
@@ -2455,9 +2455,9 @@
     "TierAuditLog#6117fee2f1274e1b392d2c3fe842478040a980d896757f38cbfe2ceebfa9f55f"
    ],
    "balances": [
-    "account:0x25b7c8965e30a6a81d69caf4211198beb87ee00c"
+    "account:0x95c05fbf518bc185446e37bba96b5284589539e4"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 43,
@@ -2466,10 +2466,10 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#52c2086a203f40e709b1346663401f6c737b2fce5878601fcf875b047fed5fb7",
-    "LiquidationEngine#a",
+    "LiquidationEngine#7528327bfca11f705552fba9c3966003c5a3e73459dc289e7c8420997d319bef",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#fc80cd5fe514767bc6e66ec558e68a5429ea70b50fa6caa3b53fc9278e918637",
     "LendingPool#fc80cd5fe514767bc6e66ec558e68a5429ea70b50fa6caa3b53fc9278e918632",
@@ -2484,24 +2484,24 @@
     "LendingPool#fc80cd5fe514767bc6e66ec558e68a5429ea70b50fa6caa3b53fc9278e918635",
     "LendingPool#fc80cd5fe514767bc6e66ec558e68a5429ea70b50fa6caa3b53fc9278e918636",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#d7492f0869f9f463c078d807a823fbd385ea93283794d1e16f1ff5bfa5b7773c",
+    "LiquidationEngine#f319b130b946cb76ac00ea8345090f3a373be2c930c44d92b9883d5df8d019b9",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#ab9952baf6478d8cfb7253ce86a6c53a7b7549582c76210b1581ae682b7e5570",
     "TierAuditLog#2d72af3c1b2b2956e6f694fb741556d5ca9524373974378cdbec16afa8b84164"
    ],
    "writes": [
-    "LiquidationEngine#52c2086a203f40e709b1346663401f6c737b2fce5878601fcf875b047fed5fb7",
-    "LiquidationEngine#d7492f0869f9f463c078d807a823fbd385ea93283794d1e16f1ff5bfa5b7773c",
-    "LiquidationEngine#52c2086a203f40e709b1346663401f6c737b2fce5878601fcf875b047fed5fb6",
-    "LiquidationEngine#52c2086a203f40e709b1346663401f6c737b2fce5878601fcf875b047fed5fb8",
+    "LiquidationEngine#7528327bfca11f705552fba9c3966003c5a3e73459dc289e7c8420997d319bef",
+    "LiquidationEngine#f319b130b946cb76ac00ea8345090f3a373be2c930c44d92b9883d5df8d019b9",
+    "LiquidationEngine#7528327bfca11f705552fba9c3966003c5a3e73459dc289e7c8420997d319bee",
+    "LiquidationEngine#7528327bfca11f705552fba9c3966003c5a3e73459dc289e7c8420997d319bf0",
     "TierAuditLog#ab9952baf6478d8cfb7253ce86a6c53a7b7549582c76210b1581ae682b7e556f",
     "TierAuditLog#ab9952baf6478d8cfb7253ce86a6c53a7b7549582c76210b1581ae682b7e5570",
     "TierAuditLog#ab9952baf6478d8cfb7253ce86a6c53a7b7549582c76210b1581ae682b7e5571",
@@ -2510,9 +2510,9 @@
     "TierAuditLog#2d72af3c1b2b2956e6f694fb741556d5ca9524373974378cdbec16afa8b84164"
    ],
    "balances": [
-    "account:0x68c29e17706fc1f84276378b101c259b2e67923d"
+    "account:0x47e7f60b9cb444746492508cde9ae0a4669b1f23"
    ],
-   "steps": 5947
+   "steps": 5999
   },
   {
    "index": 44,
@@ -2521,13 +2521,13 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287132,
+   "gasUsed": 287300,
    "reads": [
-    "LiquidationEngine#860664a00dfe3a81038e4b9982a4dc19c019348163140cd91ec907f8a04990df",
+    "LiquidationEngine#a64d66100f9495abf0bf52bef446a9530dfe9440bbb706a7477689805873aaf2",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#b4595228ef9d6fd2aeb7154fa18462681cdc944621830181269e75d4b39a88a",
     "LendingPool#b4595228ef9d6fd2aeb7154fa18462681cdc944621830181269e75d4b39a885",
@@ -2542,14 +2542,14 @@
     "LendingPool#b4595228ef9d6fd2aeb7154fa18462681cdc944621830181269e75d4b39a888",
     "LendingPool#b4595228ef9d6fd2aeb7154fa18462681cdc944621830181269e75d4b39a889",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -2559,7 +2559,7 @@
     "TierAuditLog#4f8c9d329171a3577e6beb939d329b1f26da4c7a51f25bbe134c866f0feee945"
    ],
    "writes": [
-    "LiquidationEngine#860664a00dfe3a81038e4b9982a4dc19c019348163140cd91ec907f8a04990df",
+    "LiquidationEngine#a64d66100f9495abf0bf52bef446a9530dfe9440bbb706a7477689805873aaf2",
     "TierAuditLog#4b9bef40f84d0af3e7ab60bb731d04fce0950a559d5370235722888a1f5f99d8",
     "TierAuditLog#4b9bef40f84d0af3e7ab60bb731d04fce0950a559d5370235722888a1f5f99d9",
     "TierAuditLog#4b9bef40f84d0af3e7ab60bb731d04fce0950a559d5370235722888a1f5f99da",
@@ -2568,9 +2568,9 @@
     "TierAuditLog#4f8c9d329171a3577e6beb939d329b1f26da4c7a51f25bbe134c866f0feee945"
    ],
    "balances": [
-    "account:0x0ae97c72d34ca39e5980e93b96673f49393745eb"
+    "account:0xb0a2f31b15d6569bfb9aff4a3d8e747a9024a3c6"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 45,
@@ -2579,13 +2579,13 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287144,
+   "gasUsed": 287312,
    "reads": [
-    "LiquidationEngine#7a25df128260f11398f51be7070910b502921b3ad0cc78db6387cf899ea120f5",
+    "LiquidationEngine#22d693247411e4e82e8cfd4298d7d01b584d717e72112345c49f1cb7852eb12d",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#71b77ca6c28942a6a5831a75c27e59515f05848f3eb905d816d90fe6792b6dac",
     "LendingPool#71b77ca6c28942a6a5831a75c27e59515f05848f3eb905d816d90fe6792b6da7",
@@ -2600,14 +2600,14 @@
     "LendingPool#71b77ca6c28942a6a5831a75c27e59515f05848f3eb905d816d90fe6792b6daa",
     "LendingPool#71b77ca6c28942a6a5831a75c27e59515f05848f3eb905d816d90fe6792b6dab",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -2617,7 +2617,7 @@
     "TierAuditLog#f787d5ff306ee7ea1d7b35b5cacd5a837646921c113945dbc3a3b6329ce40033"
    ],
    "writes": [
-    "LiquidationEngine#7a25df128260f11398f51be7070910b502921b3ad0cc78db6387cf899ea120f5",
+    "LiquidationEngine#22d693247411e4e82e8cfd4298d7d01b584d717e72112345c49f1cb7852eb12d",
     "TierAuditLog#5759ed2ce2b5d312af3edff82a4df858741988b1bddfcca1f32b72a28d1d70f0",
     "TierAuditLog#5759ed2ce2b5d312af3edff82a4df858741988b1bddfcca1f32b72a28d1d70f1",
     "TierAuditLog#5759ed2ce2b5d312af3edff82a4df858741988b1bddfcca1f32b72a28d1d70f2",
@@ -2626,9 +2626,9 @@
     "TierAuditLog#f787d5ff306ee7ea1d7b35b5cacd5a837646921c113945dbc3a3b6329ce40033"
    ],
    "balances": [
-    "account:0xaa339dacd7400b4ded9cfdeb84a4472c205d83c5"
+    "account:0x01cae39265af7dbcda8f0897af250d5b9be3f167"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 46,
@@ -2637,13 +2637,13 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 287144,
+   "gasUsed": 287312,
    "reads": [
-    "LiquidationEngine#ddaad61099ff76f5feb0e0b828fc01d0ca3774aac4e783369f898dd8076a6f7d",
+    "LiquidationEngine#b561edf3fa4f34f12e63ca96b0c4a9a41b035d8b66fcc5400e41fde18314c0a5",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#5",
-    "LiquidationEngine#a",
+    "LiquidationEngine#6",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#f3acc69a9031f5037951ce1c99fcf7752f2d0ceae99c0b9690d37b7553f5f044",
     "LendingPool#f3acc69a9031f5037951ce1c99fcf7752f2d0ceae99c0b9690d37b7553f5f03f",
@@ -2658,14 +2658,14 @@
     "LendingPool#f3acc69a9031f5037951ce1c99fcf7752f2d0ceae99c0b9690d37b7553f5f042",
     "LendingPool#f3acc69a9031f5037951ce1c99fcf7752f2d0ceae99c0b9690d37b7553f5f043",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#6",
+    "LiquidationEngine#7",
     "LiquidationEngine#3",
     "Tier2Verifier#d6358ba4704dc2ef53593ece91b12eac26ff6c59b3ec43fba82898b4c5bd13f9",
     "Tier2Verifier#0",
@@ -2675,7 +2675,7 @@
     "TierAuditLog#10f5232ee9f6343d8bf0b7c9043a31ee616d8f028dcf3d2e9033ff8e0ce0ef0f"
    ],
    "writes": [
-    "LiquidationEngine#ddaad61099ff76f5feb0e0b828fc01d0ca3774aac4e783369f898dd8076a6f7d",
+    "LiquidationEngine#b561edf3fa4f34f12e63ca96b0c4a9a41b035d8b66fcc5400e41fde18314c0a5",
     "TierAuditLog#1d6259cceddee50e33c0ede37bb2e8136cec47688223681b2fb690d3fce7a3d9",
     "TierAuditLog#1d6259cceddee50e33c0ede37bb2e8136cec47688223681b2fb690d3fce7a3da",
     "TierAuditLog#1d6259cceddee50e33c0ede37bb2e8136cec47688223681b2fb690d3fce7a3db",
@@ -2684,9 +2684,9 @@
     "TierAuditLog#10f5232ee9f6343d8bf0b7c9043a31ee616d8f028dcf3d2e9033ff8e0ce0ef0f"
    ],
    "balances": [
-    "account:0x3041845aff0e4add527ce804dde0838e057db933"
+    "account:0xbcab067a4f73e1b79c1254d540757647c4476fbb"
    ],
-   "steps": 6363
+   "steps": 6417
   },
   {
    "index": 47,
@@ -2695,12 +2695,12 @@
    "market": 1,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346522,
+   "gasUsed": 346882,
    "reads": [
-    "LiquidationEngine#61aa25cf391356ba640a4a503ee096a9320b1458703836411a4cfd64367cc407",
+    "LiquidationEngine#1e3dcd93811a15ec9f36f04603879a32c5170fc20534b809651c2612846b406a",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#bdbfd5fe12b0725f9a86effbf0320821eb71455f8b2a1271fae01b3621e6f177",
     "LendingPool#bdbfd5fe12b0725f9a86effbf0320821eb71455f8b2a1271fae01b3621e6f172",
@@ -2715,25 +2715,25 @@
     "LendingPool#bdbfd5fe12b0725f9a86effbf0320821eb71455f8b2a1271fae01b3621e6f175",
     "LendingPool#bdbfd5fe12b0725f9a86effbf0320821eb71455f8b2a1271fae01b3621e6f176",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e567",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:WBTC#1",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:WBTC#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:WBTC#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#cf6a451fd2a6c69768bd9870c8b35cb44da26419103fe465af04517d8b03ea23",
+    "LiquidationEngine#9294eab79acbc958f06d01e23b5a1c3ce819be7f5b3b71fd55b7b768dd1264be",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#f3118d41e0deec621ee3de85ec11bfcf8aee617b34cd0b5f1496acc8de2cbdcd",
     "TierAuditLog#f0519a40093d7edad68f12e2ec868fdf92a03df1cbec3e035c987d6b218f2f4"
    ],
    "writes": [
-    "LiquidationEngine#61aa25cf391356ba640a4a503ee096a9320b1458703836411a4cfd64367cc407",
-    "LiquidationEngine#cf6a451fd2a6c69768bd9870c8b35cb44da26419103fe465af04517d8b03ea23",
-    "LiquidationEngine#61aa25cf391356ba640a4a503ee096a9320b1458703836411a4cfd64367cc406",
-    "LiquidationEngine#61aa25cf391356ba640a4a503ee096a9320b1458703836411a4cfd64367cc408",
+    "LiquidationEngine#1e3dcd93811a15ec9f36f04603879a32c5170fc20534b809651c2612846b406a",
+    "LiquidationEngine#9294eab79acbc958f06d01e23b5a1c3ce819be7f5b3b71fd55b7b768dd1264be",
     "LiquidationEngine#1e3dcd93811a15ec9f36f04603879a32c5170fc20534b809651c2612846b4069",
+    "LiquidationEngine#1e3dcd93811a15ec9f36f04603879a32c5170fc20534b809651c2612846b406b",
+    "LiquidationEngine#50d978d4bc9270721f1a9dd97a720c28c1f3a95f4dcd0b5e545f0f09925a841e",
     "TierAuditLog#f3118d41e0deec621ee3de85ec11bfcf8aee617b34cd0b5f1496acc8de2cbdcc",
     "TierAuditLog#f3118d41e0deec621ee3de85ec11bfcf8aee617b34cd0b5f1496acc8de2cbdcd",
     "TierAuditLog#f3118d41e0deec621ee3de85ec11bfcf8aee617b34cd0b5f1496acc8de2cbdce",
@@ -2742,9 +2742,9 @@
     "TierAuditLog#f0519a40093d7edad68f12e2ec868fdf92a03df1cbec3e035c987d6b218f2f4"
    ],
    "balances": [
-    "account:0xe74589751b32c3c1c805277938ee86e7752841a1"
+    "account:0x4b83c85cf890236081dbfc900e78d5a661dea25f"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 48,
@@ -2753,12 +2753,12 @@
    "market": 0,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 346522,
+   "gasUsed": 346882,
    "reads": [
-    "LiquidationEngine#1341e158d1184a2eb4edb96b016176e1c5ad075baae6651557fb93ae3925007b",
+    "LiquidationEngine#23e995b0ea7a69c30e45fb21cd9d4e2adf7852a8949479c1017e50a0a5021d52",
     "LiquidationEngine#1",
     "ModelRegistry#4f0ba3d8d83bdfec86254bf81e4429a1238bbe6778552b8cb571ada659d18168",
-    "LiquidationEngine#a",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#41cb80f82badddd72e38fda86a7cbba38fafd9735ef98c7795abbbaf2b149567",
     "LendingPool#41cb80f82badddd72e38fda86a7cbba38fafd9735ef98c7795abbbaf2b149562",
@@ -2773,25 +2773,25 @@
     "LendingPool#41cb80f82badddd72e38fda86a7cbba38fafd9735ef98c7795abbbaf2b149565",
     "LendingPool#41cb80f82badddd72e38fda86a7cbba38fafd9735ef98c7795abbbaf2b149566",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e564",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:ETH#1",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:ETH#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:ETH#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#c9868230684c75af5790d699c92aab412bc31b7106de6e86f135a79457c5ce35",
+    "LiquidationEngine#98ecd37d071c17f1bb03d13eb7983a13648892508ef83bcf349bbaf7605f6e96",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#4a5bded210bb862fae2c0d18b9d29bf7f88b08a75dd1594b1369abc7881e3fe2",
     "TierAuditLog#8a8166be5f30abeb6c91ee2f07eeb0b2eb14b4d59534d10a1c143964bd617919"
    ],
    "writes": [
-    "LiquidationEngine#1341e158d1184a2eb4edb96b016176e1c5ad075baae6651557fb93ae3925007b",
-    "LiquidationEngine#c9868230684c75af5790d699c92aab412bc31b7106de6e86f135a79457c5ce35",
-    "LiquidationEngine#1341e158d1184a2eb4edb96b016176e1c5ad075baae6651557fb93ae3925007a",
-    "LiquidationEngine#1341e158d1184a2eb4edb96b016176e1c5ad075baae6651557fb93ae3925007c",
+    "LiquidationEngine#23e995b0ea7a69c30e45fb21cd9d4e2adf7852a8949479c1017e50a0a5021d52",
+    "LiquidationEngine#98ecd37d071c17f1bb03d13eb7983a13648892508ef83bcf349bbaf7605f6e96",
     "LiquidationEngine#23e995b0ea7a69c30e45fb21cd9d4e2adf7852a8949479c1017e50a0a5021d51",
+    "LiquidationEngine#23e995b0ea7a69c30e45fb21cd9d4e2adf7852a8949479c1017e50a0a5021d53",
+    "LiquidationEngine#5f17331c879675a751c0e3884b2f2126ab802511155fffcf04a93b2bacc61e49",
     "TierAuditLog#4a5bded210bb862fae2c0d18b9d29bf7f88b08a75dd1594b1369abc7881e3fe1",
     "TierAuditLog#4a5bded210bb862fae2c0d18b9d29bf7f88b08a75dd1594b1369abc7881e3fe2",
     "TierAuditLog#4a5bded210bb862fae2c0d18b9d29bf7f88b08a75dd1594b1369abc7881e3fe3",
@@ -2800,9 +2800,9 @@
     "TierAuditLog#8a8166be5f30abeb6c91ee2f07eeb0b2eb14b4d59534d10a1c143964bd617919"
    ],
    "balances": [
-    "account:0x6a8b026199cb8a9da96ed45a7d2c7a7f64fb3ece"
+    "account:0x073ce4072c81545446081adcb4dc134b07d89ce9"
    ],
-   "steps": 6178
+   "steps": 6230
   },
   {
    "index": 49,
@@ -2811,10 +2811,10 @@
    "market": 2,
    "duplicate": false,
    "status": 1,
-   "gasUsed": 275952,
+   "gasUsed": 276312,
    "reads": [
-    "LiquidationEngine#a48544818c2c710afa9849c61ec9c60e8acdb3eaa2885f33b37e118cc8fd04ad",
-    "LiquidationEngine#a",
+    "LiquidationEngine#92b4482321f41ce3aa65f798bda23d0d12a60fc5f212868a548ddb00aa49de73",
+    "LiquidationEngine#b",
     "LiquidationEngine#4",
     "LendingPool#8f331abe73332f95a25873e8b430885974c0409691f89d643119a11623a7924f",
     "LendingPool#8f331abe73332f95a25873e8b430885974c0409691f89d643119a11623a7924a",
@@ -2829,24 +2829,24 @@
     "LendingPool#8f331abe73332f95a25873e8b430885974c0409691f89d643119a11623a7924d",
     "LendingPool#8f331abe73332f95a25873e8b430885974c0409691f89d643119a11623a7924e",
     "LendingPool#290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e56a",
-    "LiquidationEngine#8",
+    "LiquidationEngine#9",
     "VolFeed:LINK#1",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28c",
     "VolFeed:LINK#679795a0195a1b76cdebb7c51d74e058aee92919b8c3389af86ef24535e8a28d",
-    "LiquidationEngine#7",
+    "LiquidationEngine#8",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e0",
     "PriceFeed:LINK#e90b7bceb6e7df5418fb78d8ee546e97c83a08bbccc01a0644d599ccd2a7c2e1",
-    "LiquidationEngine#21e8368b5a4bbf84bb75840acbbc1c8a61400a04f08520fb776b92e9c72c1150",
+    "LiquidationEngine#d9cdda6e6254b8bf7cf388118887633aaff31afc47e43483ebfa64f0c7391800",
     "LiquidationEngine#2",
     "TierAuditLog#e103f43de2de1bcda6dfe452707986d8bbc45ad646d5b1996d4dc42b05afe",
     "TierAuditLog#59dd4b18488d12f51eda69757a0ed42a2010c14b564330cc74a06895e60c077c",
     "TierAuditLog#c69056f16cbaa3c616b828e333ab7d3a32310765507f8f58359e99ebb7a885f3"
    ],
    "writes": [
-    "LiquidationEngine#a48544818c2c710afa9849c61ec9c60e8acdb3eaa2885f33b37e118cc8fd04ad",
-    "LiquidationEngine#21e8368b5a4bbf84bb75840acbbc1c8a61400a04f08520fb776b92e9c72c1150",
-    "LiquidationEngine#a48544818c2c710afa9849c61ec9c60e8acdb3eaa2885f33b37e118cc8fd04ac",
-    "LiquidationEngine#a48544818c2c710afa9849c61ec9c60e8acdb3eaa2885f33b37e118cc8fd04ae",
+    "LiquidationEngine#92b4482321f41ce3aa65f798bda23d0d12a60fc5f212868a548ddb00aa49de73",
+    "LiquidationEngine#d9cdda6e6254b8bf7cf388118887633aaff31afc47e43483ebfa64f0c7391800",
+    "LiquidationEngine#92b4482321f41ce3aa65f798bda23d0d12a60fc5f212868a548ddb00aa49de72",
+    "LiquidationEngine#92b4482321f41ce3aa65f798bda23d0d12a60fc5f212868a548ddb00aa49de74",
     "TierAuditLog#59dd4b18488d12f51eda69757a0ed42a2010c14b564330cc74a06895e60c077b",
     "TierAuditLog#59dd4b18488d12f51eda69757a0ed42a2010c14b564330cc74a06895e60c077c",
     "TierAuditLog#59dd4b18488d12f51eda69757a0ed42a2010c14b564330cc74a06895e60c077d",
@@ -2855,9 +2855,9 @@
     "TierAuditLog#c69056f16cbaa3c616b828e333ab7d3a32310765507f8f58359e99ebb7a885f3"
    ],
    "balances": [
-    "account:0x32032d51ed15ad7736da57c31d2e6d36fc2da689"
+    "account:0xa94405764c48681f220d0d04a401e708f71129f4"
    ],
-   "steps": 5947
+   "steps": 5999
   }
  ]
 }

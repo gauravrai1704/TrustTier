@@ -9,8 +9,8 @@ correlation 0.6, crash probability 0.02/day
 | policy | forced liquidations (LTV >= LT) | insolvencies | bad debt (% of debt) | bonus paid by borrowers (% of debt) | pre-emptive soft liquidations | decision gas | gas / position-day |
 |---|---|---|---|---|---|---|---|
 | hf_rule | 2461 | 61 | 0.018% | 1.353% | 0 (0 unnecessary) | 0.0 M | 0 |
-| trusttier | 373 | 6 | 0.003% | 1.626% | 2262 (282 unnecessary) | 28,810.0 M | 320,111 |
-| always_zk | 373 | 6 | 0.003% | 1.626% | 2262 (282 unnecessary) | 90,525.0 M | 1,005,834 |
+| trusttier | 373 | 6 | 0.003% | 1.626% | 2262 (282 unnecessary) | 28,833.6 M | 320,374 |
+| always_zk | 373 | 6 | 0.003% | 1.626% | 2262 (282 unnecessary) | 90,530.6 M | 1,005,895 |
 
 TrustTier's decision gas is 68.2% below proving every position
 every day, for the same pre-emptive protection near the boundary.

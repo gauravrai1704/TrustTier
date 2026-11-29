@@ -29,7 +29,8 @@ random arguments and random time jumps (up to 1 hour, so challenge windows
 and approvals both open and expire): opening positions, moving prices,
 refreshing feeds, toggling proof validity, Tier 0/1/2 decisions, reveals,
 anchors, direct and commit-reveal challenges, bond settlement, liquidations,
-deposits, withdrawals and reward funding. After every call it checks:
+deposits, withdrawals, reward funding and governance model switches (alternating
+between two models with their own verifiers and weights hashes). After every call it checks:
 
 | Property | Meaning |
 |---|---|
@@ -40,13 +41,14 @@ deposits, withdrawals and reward funding. After every call it checks:
 | `echidna_slash_needs_valid_proof_on_snapshot` | A claim is slashed only by a valid high-risk proof on its own snapshot (an honest claim never is) |
 | `echidna_liquidation_needs_fresh_unused_approval` | Every liquidation consumes an approval younger than 30 minutes, at most once |
 | `echidna_bond_bookkeeping` | An open bond has a claimant; a slashed claim holds no bond |
+| `echidna_slash_uses_claims_model_version` | A claim is only ever slashed by a proof under the model version it was made under, even after a model switch |
 
 ```bash
 npx hardhat compile
 echidna . --contract EngineInvariants --config echidna.yaml --test-limit 100000
 ```
 
-**Result:** all seven hold over 100,117 calls (19,559 unique instructions).
+**Result:** all eight hold over 100,172 calls (21,245 unique instructions).
 The coverage report shows every outcome reached, including successful
 slashes (direct and commit-reveal), honest and self-contradicting reveals,
 forfeited and rewarded bonds, superseded claims, expired approvals and

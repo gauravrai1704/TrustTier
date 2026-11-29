@@ -40,6 +40,8 @@ contract EngineInvariants {
     bytes32 internal constant MODEL = keccak256("risk-model");
     uint256 internal constant WEIGHTS = 0x09c7c71239aa21b78a852b05f2a8a1cba3c955f0cfab2221e6263b04a9c6d609;
     bytes internal constant PROOF = hex"01";
+    bytes32 internal constant MODEL2 = keccak256("risk-model-v2");
+    uint256 internal constant WEIGHTS2 = 0x1234;
 
     MockV3Aggregator public priceFeed;
     MockV3Aggregator public volFeed;
@@ -47,6 +49,7 @@ contract EngineInvariants {
     ModelRegistry public registry;
     TierAuditLog public auditLog;
     MockTier2Verifier public verifier;
+    MockTier2Verifier public verifier2;
     LiquidationEngine public engine;
     TrustTierLiquidator public liquidator;
     Actor[N_ACTORS] public actors;
@@ -65,6 +68,12 @@ contract EngineInvariants {
     bool public tier2WithoutValidHighRiskProof;
     bool public slashedWithoutValidProofOnSnapshot;
     bool public liquidatedWithoutFreshApproval;
+    bool public slashedUnderOtherModelVersion;
+
+    // Model versions as the harness set them (version -> model), and the
+    // version each claim was made under.
+    mapping(uint256 => bool) internal versionIsSecond;
+    mapping(uint256 => uint256) internal claimVersion;
 
     constructor() payable {
         priceFeed = new MockV3Aggregator(8, "COLL/USD", P0);
@@ -80,6 +89,8 @@ contract EngineInvariants {
         engine = new LiquidationEngine(address(registry), address(auditLog), address(verifier), MODEL, WEIGHTS, address(pool), 3 hours, 2 days);
         auditLog.authorizeLogger(address(engine));
         registry.registerModel(MODEL, "ipfs://model");
+        verifier2 = new MockTier2Verifier();
+        registry.registerModel(MODEL2, "ipfs://model-v2");
         liquidator = new TrustTierLiquidator(address(engine), address(pool));
         engine.setLiquidator(address(liquidator));
         pool.setLiquidator(address(liquidator));
@@ -123,10 +134,20 @@ contract EngineInvariants {
         return _inputsW(q, highRisk, true);
     }
 
-    /// Public inputs [weightsHash, q..., label, P(low), P(high)].
     function _inputsW(uint256[5] memory q, bool highRisk, bool rightWeights) internal pure returns (uint256[] memory a) {
+        return _inputsM(q, highRisk, rightWeights, false);
+    }
+
+    /// The model, weights hash and verifier of version `v` (the harness alternates two models).
+    function _modelOf(uint256 v) internal view returns (bytes32 m, uint256 w, MockTier2Verifier ver) {
+        return versionIsSecond[v] ? (MODEL2, WEIGHTS2, verifier2) : (MODEL, WEIGHTS, verifier);
+    }
+
+    /// Public inputs [weightsHash, q..., label, P(low), P(high)] for the first or second model.
+    function _inputsM(uint256[5] memory q, bool highRisk, bool rightWeights, bool second) internal pure returns (uint256[] memory a) {
         a = new uint256[](9);
-        a[0] = rightWeights ? WEIGHTS : WEIGHTS ^ 1;
+        uint256 w = second ? WEIGHTS2 : WEIGHTS;
+        a[0] = rightWeights ? w : w ^ 1;
         for (uint256 i = 0; i < 5; i++) a[1 + i] = q[i];
         a[6] = highRisk ? 1 : 0;
         a[7] = highRisk ? 3 : 1021;
@@ -171,8 +192,16 @@ contract EngineInvariants {
         volFeed.updateAnswer(int256(5 + uint256(volSeed) % 96) * 1e8);   // 5% - 100% volatility
     }
 
-    function act_setVerifier(bool valid) public {
-        verifier.setShouldVerify(valid);
+    function act_setVerifier(bool valid, bool second) public {
+        (second ? verifier2 : verifier).setShouldVerify(valid);
+    }
+
+    /// Governance switches the Tier-2 model (alternating between two models).
+    function act_switchModel() public {
+        bool second = !versionIsSecond[engine.tier2Version()];
+        (bytes32 m, uint256 w, MockTier2Verifier ver) = second ? (MODEL2, WEIGHTS2, verifier2) : (MODEL, WEIGHTS, verifier);
+        engine.setTier2Verifier(address(ver), m, w);
+        versionIsSecond[engine.tier2Version()] = second;
     }
 
     function act_fundRewards(uint64 amount) public {
@@ -196,6 +225,7 @@ contract EngineInvariants {
             (int256 b0, ) = _bands(q[1]);
             if (delta <= b0) tierBandViolated = true;
             snapshotQ[pid] = q;
+            claimVersion[pid] = engine.tier2Version();
         }
     }
 
@@ -207,10 +237,11 @@ contract EngineInvariants {
         uint256[] memory qd = new uint256[](5);
         for (uint256 i = 0; i < 5; i++) qd[i] = q[i];
         bytes32 c = keccak256(abi.encode(qd, score, salt));
-        if (_call(_actor(who), engine.requiredBond(), abi.encodeCall(engine.decideCommitment, (pid, _pastRound(), MODEL, c)))) {
+        if (_call(_actor(who), engine.requiredBond(), abi.encodeCall(engine.decideCommitment, (pid, _pastRound(), versionIsSecond[engine.tier2Version()] ? MODEL2 : MODEL, c)))) {
             (, int256 b1) = _bands(q[1]);
             if (delta <= b1) tierBandViolated = true;
             snapshotQ[pid] = q;
+            claimVersion[pid] = engine.tier2Version();
             salts[pid] = salt;
             scores[pid] = score;
         }
@@ -233,9 +264,11 @@ contract EngineInvariants {
         uint256 pid = _pid(pidSeed);
         (bool ok, uint256[5] memory q, ) = _features(pid);
         if (!ok) return;
-        bool valid = verifier.shouldVerify();
-        uint256[] memory ins = _inputsW(q, highRisk, rightWeights);
-        bytes memory data = abi.encodeCall(engine.decideZkProof, (pid, _pastRound(), MODEL, PROOF, ins));
+        bool second = versionIsSecond[engine.tier2Version()];
+        (bytes32 m, , MockTier2Verifier ver) = _modelOf(engine.tier2Version());
+        bool valid = ver.shouldVerify();
+        uint256[] memory ins = _inputsM(q, highRisk, rightWeights, second);
+        bytes memory data = abi.encodeCall(engine.decideZkProof, (pid, _pastRound(), m, PROOF, ins));
         if (_call(_actor(who), 0, data)) {
             if (!highRisk || !valid) tier2WithoutValidHighRiskProof = true;
             if (!rightWeights) acceptedWrongWeights = true;
@@ -246,16 +279,20 @@ contract EngineInvariants {
 
     // ------------------------------------------------------------------ challenges
 
-    function act_challenge(uint256 who, uint256 pidSeed, bool highRisk, bool onSnapshot, bool rightWeights) public {
+    function act_challenge(uint256 who, uint256 pidSeed, bool highRisk, bool onSnapshot, bool rightWeights, bool otherModel) public {
         uint256 pid = _pid(pidSeed);
         uint256[5] memory q = snapshotQ[pid];
         if (!onSnapshot) q[0] = q[0] + 1;
-        bool valid = verifier.shouldVerify();
-        uint256[] memory ins = _inputsW(q, highRisk, rightWeights);
-        bytes memory data = abi.encodeCall(engine.challengeDecision, (pid, MODEL, PROOF, ins));
+        uint256 cv = claimVersion[pid];
+        bool second = versionIsSecond[cv] != otherModel;   // the claim's model, or the other one
+        (, , MockTier2Verifier claimVer) = _modelOf(cv);
+        bool valid = claimVer.shouldVerify();
+        uint256[] memory ins = _inputsM(q, highRisk, rightWeights, second);
+        bytes memory data = abi.encodeCall(engine.challengeDecision, (pid, second ? MODEL2 : MODEL, PROOF, ins));
         if (_call(_actor(who), 0, data)) {
             if (!highRisk || !valid || !onSnapshot) slashedWithoutValidProofOnSnapshot = true;
             if (!rightWeights) acceptedWrongWeights = true;
+            if (otherModel) slashedUnderOtherModelVersion = true;
         }
     }
 
@@ -268,8 +305,11 @@ contract EngineInvariants {
 
     function act_revealChallenge(uint256 who, uint256 pidSeed, bool highRisk) public {
         uint256 pid = _pid(pidSeed);
-        bool valid = verifier.shouldVerify();
-        if (_call(_actor(who), 0, abi.encodeCall(engine.revealChallenge, (pid, MODEL, PROOF, _inputs(snapshotQ[pid], highRisk))))) {
+        bool second = versionIsSecond[claimVersion[pid]];
+        (, , MockTier2Verifier claimVer) = _modelOf(claimVersion[pid]);
+        bool valid = claimVer.shouldVerify();
+        if (_call(_actor(who), 0, abi.encodeCall(engine.revealChallenge,
+                (pid, second ? MODEL2 : MODEL, PROOF, _inputsM(snapshotQ[pid], highRisk, true, second))))) {
             if (!highRisk || !valid) slashedWithoutValidProofOnSnapshot = true;
         }
     }
@@ -325,6 +365,11 @@ contract EngineInvariants {
 
     function echidna_slash_needs_valid_proof_on_snapshot() public view returns (bool) {
         return !slashedWithoutValidProofOnSnapshot;
+    }
+
+    /// A claim is only ever slashed with a proof under the model version it was made under.
+    function echidna_slash_uses_claims_model_version() public view returns (bool) {
+        return !slashedUnderOtherModelVersion;
     }
 
     function echidna_liquidation_needs_fresh_unused_approval() public view returns (bool) {
