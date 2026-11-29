@@ -45,6 +45,7 @@ with the reasoning spelled out so it isn't silently forgotten.
 | 30 | A JSON-RPC proxy would expose the node's unlocked accounts | Elevation of Privilege | Critical | **Fixed** (method allow-list) |
 | 31 | Keys generated in the browser live in browser storage | Information Disclosure | Medium | Mitigated (encrypted keystore; testnet only) |
 | 32 | Private weights were unconstrained: a proof made with forged weights verified | Spoofing | Critical | Fixed (Poseidon weights hash is a public input, checked on-chain) |
+| 33 | A model update during a claim's window changed how the claim was judged | Tampering | Medium | **Fixed** (each claim records its model version; challenges use it) |
 
 ---
 
@@ -548,6 +549,35 @@ challenge paths. Tests prove with forged weights and see the revert; the
 Echidna property `echidna_proofs_use_registered_weights` checks that no
 approval or slash ever rests on other weights. Cost: one public input, 4.7 KB
 of verifier code (20,361 bytes, under EIP-170) and ~124k gas per verification.
+
+---
+
+## 33. A model update during a claim's window changed how the claim was judged (Fixed — Medium)
+
+**Where:** `LiquidationEngine.setTier2Verifier`, `_openBondedClaim`, `_slash`.
+
+**The issue:** a cheap claim stored its feature snapshot but not the model it
+was made under, and a challenge was checked against the model registered *at
+challenge time*. A governance update (after the timelock) that took effect
+during a claim's one-hour window would judge the claim by the new model: an
+honest claim under the old model could be slashed with a proof under the new
+one, and a false one could escape. The accountability argument (paper,
+Theorem 2) had to assume no model change during the window.
+
+**The fix:** every `setTier2Verifier` records a new version (verifier, model
+hash, weights hash) in `modelVersions`, and keeps the old ones. A claim stores
+the current `tier2Version` (packed into a storage slot the claim already
+writes; the version is packed with `positionSource`, which every decision
+already reads, so a claim costs 254 more gas). A challenge must cite that
+version's model hash and weights hash and is verified by that version's
+verifier. Challenges no longer ask the model registry whether the model is
+still authorized: a claim is judged by the model it was made under, even if
+that model was retired since (dropping the external call saves ~7,200 gas
+per challenge). Tier-2 decisions keep using the current model. Tests cover a
+claim judged by its own version after a switch and an honest claim that a
+switch cannot get slashed; the Echidna property
+`echidna_slash_uses_claims_model_version` checks that no slash ever uses
+another version's model.
 
 ---
 

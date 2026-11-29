@@ -7,10 +7,10 @@
       "COMMITMENT": 9,
       "ZK_PROOF": 36
     },
-    "total_gas_trusttier": 47437283,
-    "total_gas_always_tier0": 20040680,
-    "total_gas_always_tier2": 74327228,
-    "gas_savings_vs_always_tier2_pct": 36.17778534671036,
+    "total_gas_trusttier": 47449959,
+    "total_gas_always_tier0": 20059476,
+    "total_gas_always_tier2": 74331816,
+    "gas_savings_vs_always_tier2_pct": 36.16467139723857,
     "tier0_count": 29,
     "tier0_high_risk_misses": 0,
     "miss_rate_pct": 0.0,
@@ -27,10 +27,10 @@
       "COMMITMENT": 64,
       "ZK_PROOF": 119
     },
-    "total_gas_trusttier": 175562814,
-    "total_gas_always_tier0": 81246000,
-    "total_gas_always_tier2": 301326600,
-    "gas_savings_vs_always_tier2_pct": 41.736702302418706,
+    "total_gas_trusttier": 175621798,
+    "total_gas_always_tier0": 81322200,
+    "total_gas_always_tier2": 301345200,
+    "gas_savings_vs_always_tier2_pct": 41.7207249360534,
     "tier0_count": 117,
     "tier0_high_risk_misses": 0,
     "miss_rate_pct": 0.0,
@@ -47,10 +47,10 @@
       "COMMITMENT": 73,
       "ZK_PROOF": 155
     },
-    "total_gas_trusttier": 223000097,
-    "total_gas_always_tier0": 101286680,
-    "total_gas_always_tier2": 375653828,
-    "gas_savings_vs_always_tier2_pct": 40.6368096427331,
+    "total_gas_trusttier": 223071757,
+    "total_gas_always_tier0": 101381676,
+    "total_gas_always_tier2": 375677016,
+    "gas_savings_vs_always_tier2_pct": 40.621398834790575,
     "tier0_count": 146,
     "tier0_high_risk_misses": 0,
     "miss_rate_pct": 0.0,
@@ -60,8 +60,8 @@
     "escalated_tier1_to_tier2": 15
   },
   "gas_by_tier": {
-    "HEURISTIC": 270820,
-    "COMMITMENT": 380479,
-    "ZK_PROOF": 1004422
+    "HEURISTIC": 271074,
+    "COMMITMENT": 380821,
+    "ZK_PROOF": 1004484
   }
 }

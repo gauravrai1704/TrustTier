@@ -13,14 +13,14 @@ a tier that is too weak:
 
 | Tier | Allowed when (enforced on-chain) | Evidence on-chain | Gas per decision* |
 |---|---|---|---|
-| 0 Heuristic | δ > B0(σ) (15% at σ = 35%) | Safe-claim + feature snapshot + gas-scaled bond, slashable for 1 h | 270,820 |
-| 1 Commitment | δ > B1(σ) (5% at σ = 35%) | Registered model + salted commitment that must be opened in the window + snapshot + same bond | 380,479** |
-| 2 zk-SNARK | always | Halo2 proof that the **registered weights**, run on the position's on-chain features, output "high risk"; verified on-chain; approves one liquidation | 1,004,422 |
+| 0 Heuristic | δ > B0(σ) (15% at σ = 35%) | Safe-claim + feature snapshot + gas-scaled bond, slashable for 1 h | 271,074 |
+| 1 Commitment | δ > B1(σ) (5% at σ = 35%) | Registered model + salted commitment that must be opened in the window + snapshot + same bond | 380,821** |
+| 2 zk-SNARK | always | Halo2 proof that the **registered weights**, run on the position's on-chain features, output "high risk"; verified on-chain; approves one liquidation | 1,004,484 |
 
 \*Full decision transaction, including reading the position, both feeds and
 the 24-hour price round and computing the features. Measured by
 `scripts/measure_gas.js` with the real EZKL verifier and real proofs
-(`off-chain/evaluation/results/gas_measurements.json`). \*\*Claim 341,390 + mandatory reveal 39,089.
+(`off-chain/evaluation/results/gas_measurements.json`). \*\*Claim 341,644 + mandatory reveal 39,177.
 
 The bands widen with the collateral's 30-day volatility σ:
 B0(σ) = clamp(5% + 0.3σ, 10%, 30%) and B1(σ) = clamp(1.5% + 0.1σ, 3%, 12%)
@@ -95,11 +95,15 @@ circuit sees. The circuit's feature inputs are **public**, so:
 - Tier 0/1 claims snapshot the features they were made on, and a challenge
   must prove high risk *on that snapshot*: an honest claimant is not slashed
   because prices moved later, and a false one is slashed even after topping up.
+- each claim also records the Tier-2 model version it was made under, and a
+  challenge is judged by that version's model, weights hash and verifier: a
+  governance model update during the claim's window cannot change how the
+  claim is judged (`docs/SECURITY.md` finding 33).
 
 The only things still trusted are what the lending protocol already trusts
 (its accounting and its Chainlink feeds) and the governance-controlled
 pointer to the position source. Features are public chain data anyway; the
-model weights stay private behind their hash. See `docs/SECURITY.md` findings 15, 20-22, 32.
+model weights stay private behind their hash. See `docs/SECURITY.md` findings 15, 20-22, 32, 33.
 
 ## Status
 
@@ -149,7 +153,7 @@ model weights stay private behind their hash. See `docs/SECURITY.md` findings 15
   and a funded testnet key (see "Deploying to Sepolia").
 
 Tests: **137 contract tests** (Hardhat) and **94 Python tests** pass; Slither reports no findings and
-Echidna checks seven invariants over 100,000 random calls (`docs/FUZZING.md`). CI runs all of them on every push.
+Echidna checks eight invariants over 100,000 random calls (`docs/FUZZING.md`). CI runs all of them on every push.
 
 ## Results
 
@@ -158,14 +162,14 @@ Echidna checks seven invariants over 100,000 random calls (`docs/FUZZING.md`). C
 | Proving time per Tier-2 proof | ~10 s on 4 vCPUs (EZKL, 2^16-row circuit, 785 MB proving key) |
 | Proof calldata | 4,480 bytes; 9 public instances [weights hash, 5 features, label, P(low), P(high)] |
 | On-chain verification (standalone) | 745,517 gas |
-| Full Tier-2 decision / challenge / commit-reveal challenge / liquidation | 1,004,422 / 804,800 / 900,046 / 96,582 gas |
+| Full Tier-2 decision / challenge / commit-reveal challenge / liquidation | 1,004,484 / 797,569 / 892,726 / 96,560 gas |
 | Gas vs always-zkML, real Aave V2 random borrowers (33,676 position-days) | **66.0% saving**; tiers 23,620 / 8,033 / 2,023 |
 | Gas vs always-zkML, 374-position design set | **40.6% saving** (223.0 M vs 375.7 M); tiers 146 / 73 / 155 |
 | Soft liquidations approved, real random borrowers (model vs δ-only rule) | 838 vs 2,023; 80 vs 124 became liquidatable within 7 days |
 | Accounts warned ≥ 1 day before becoming liquidatable | 228 of 386 (median lead 6 days) |
 | vs health-factor rule, 3,000-position 30-day stress test | forced liquidations −85%, insolvencies 61 → 6 |
 | Decisions per 60 M-gas block (Tier 0 / Tier 1 / Tier 2, real verifier) | 216 / 172 / 59; 166 in the real tier mix (measured) |
-| Parallel EVM (RISE pevm, Block-STM), full 60 M-gas block (166 decisions, real mix, real verifier) | 3.39x on 4 threads (simulated 3.89x; 13.7x on 16); 3.74x for an oversized 374-decision block; gas and status match Hardhat on all 36 blocks |
+| Parallel EVM (RISE pevm, Block-STM), full 60 M-gas block (166 decisions, real mix, real verifier) | 3.38x on 4 threads (simulated 3.89x; 13.7x on 16); 3.99x for an oversized 374-decision block; gas and status match Hardhat on all 36 blocks |
 | Model size: 29 → 4,609 parameters | ROC-AUC 0.921-0.929; proving 5.5 s → 56 s, proving key 392 MB → 3.1 GB; verifier gas flat (742 k) |
 | Watcher profit at 20 gwei (fixed bond / gas-scaled bond) | −0.0061 / +0.0139 ETH |
 | Scheduling rounds for 374 decisions (old array log → per-position storage) | 374 → 1 |
@@ -197,11 +201,12 @@ position-days.
 mainnet fee data (OP Stack `GasPriceOracle.getL1Fee`, Arbitrum
 `NodeInterface.gasEstimateL1Component`; nothing is sent). Snapshot
 2026-11-24, ETH $1,699, per position-year = one decision a day with
-the real tier mix:
+the real tier mix (re-priced with the current gas and the same fee snapshot:
+`L2_REUSE_FEES=1 node scripts/l2_costs.js`):
 
 | Chain | Gas price (gwei) | Tier 0 | Tier 2 | TrustTier / yr | On-chain inference / yr | Always zk / yr |
 |---|---|---|---|---|---|---|
-| Ethereum L1 | 0.2307 | $0.106 | $0.394 | $48.81 | $43.37 | $143.76 |
+| Ethereum L1 | 0.2307 | $0.106 | $0.394 | $48.85 | $43.38 | $143.77 |
 | Base | 0.0069 | $0.0032 | $0.012 | $1.47 | $1.30 | $4.35 |
 | OP Mainnet | 0.0010 | $0.0005 | $0.0019 | $0.225 | $0.196 | $0.711 |
 | Arbitrum One | 0.0203 | $0.0094 | $0.035 | $4.33 | $3.83 | $12.87 |
@@ -269,7 +274,7 @@ frontend/                    React DApp (light/dark): overview + guided demo,
                              positions, watchtower, economics, activity,
                              protocol; live mode or in-browser simulation
 .github/workflows/           tests on every push; DApp to GitHub Pages
-docs/SECURITY.md             32 findings, their status, and the trust assumptions
+docs/SECURITY.md             33 findings, their status, and the trust assumptions
 docs/SNARK_VS_STARK.md       why Tier 2 uses a SNARK
 ```
 
@@ -572,4 +577,4 @@ panel.
   exported blocks without a client's storage I/O; 16/64-thread figures are
   simulated; mainnet clients execute sequentially today.
 - **Base-fee spikes**: a bond covers a challenge while the base fee stays
-  under ~1.86x its value at the claim.
+  under ~1.88x its value at the claim.

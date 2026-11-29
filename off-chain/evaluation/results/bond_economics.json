@@ -1,130 +1,130 @@
 {
   "measured": {
-    "challengeDecision": 804800,
-    "commit_plus_reveal": 900046,
-    "decideHeuristic": 270820
+    "challengeDecision": 797569,
+    "commit_plus_reveal": 892726,
+    "decideHeuristic": 271074
   },
   "fixed_bond_eth": 0.01,
   "bond_gas_cover": 1500000,
-  "fixed_bond_breakeven_gwei": 12.43,
-  "fixed_bond_breakeven_committed_gwei": 11.11,
-  "gas_scaled_max_basefee_rise": 1.86,
-  "gas_scaled_max_basefee_rise_committed": 1.67,
+  "fixed_bond_breakeven_gwei": 12.54,
+  "fixed_bond_breakeven_committed_gwei": 11.2,
+  "gas_scaled_max_basefee_rise": 1.88,
+  "gas_scaled_max_basefee_rise_committed": 1.68,
   "withdraw_gas": 30070,
   "with_withdrawal": {
-    "fixed_bond_breakeven_gwei": 11.98,
-    "fixed_bond_breakeven_committed_gwei": 10.75,
-    "max_gas_price_over_claim_basefee": 1.8,
-    "max_gas_price_over_claim_basefee_committed": 1.61
+    "fixed_bond_breakeven_gwei": 12.08,
+    "fixed_bond_breakeven_committed_gwei": 10.84,
+    "max_gas_price_over_claim_basefee": 1.81,
+    "max_gas_price_over_claim_basefee_committed": 1.63
   },
   "table": [
     {
       "gas_price_gwei": 1,
-      "challenge_cost_eth": 0.000805,
-      "committed_challenge_cost_eth": 0.0009,
-      "fixed_bond_profit_eth": 0.009195,
+      "challenge_cost_eth": 0.000798,
+      "committed_challenge_cost_eth": 0.000893,
+      "fixed_bond_profit_eth": 0.009202,
       "gas_scaled_bond_eth": 0.01,
-      "gas_scaled_profit_eth": 0.009195,
-      "gas_scaled_profit_committed_eth": 0.0091
+      "gas_scaled_profit_eth": 0.009202,
+      "gas_scaled_profit_committed_eth": 0.009107
     },
     {
       "gas_price_gwei": 2,
-      "challenge_cost_eth": 0.00161,
-      "committed_challenge_cost_eth": 0.0018,
-      "fixed_bond_profit_eth": 0.00839,
+      "challenge_cost_eth": 0.001595,
+      "committed_challenge_cost_eth": 0.001785,
+      "fixed_bond_profit_eth": 0.008405,
       "gas_scaled_bond_eth": 0.01,
-      "gas_scaled_profit_eth": 0.00839,
-      "gas_scaled_profit_committed_eth": 0.0082
+      "gas_scaled_profit_eth": 0.008405,
+      "gas_scaled_profit_committed_eth": 0.008215
     },
     {
       "gas_price_gwei": 5,
-      "challenge_cost_eth": 0.004024,
-      "committed_challenge_cost_eth": 0.0045,
-      "fixed_bond_profit_eth": 0.005976,
+      "challenge_cost_eth": 0.003988,
+      "committed_challenge_cost_eth": 0.004464,
+      "fixed_bond_profit_eth": 0.006012,
       "gas_scaled_bond_eth": 0.01,
-      "gas_scaled_profit_eth": 0.005976,
-      "gas_scaled_profit_committed_eth": 0.0055
+      "gas_scaled_profit_eth": 0.006012,
+      "gas_scaled_profit_committed_eth": 0.005536
     },
     {
       "gas_price_gwei": 10,
-      "challenge_cost_eth": 0.008048,
-      "committed_challenge_cost_eth": 0.009,
-      "fixed_bond_profit_eth": 0.001952,
+      "challenge_cost_eth": 0.007976,
+      "committed_challenge_cost_eth": 0.008927,
+      "fixed_bond_profit_eth": 0.002024,
       "gas_scaled_bond_eth": 0.015,
-      "gas_scaled_profit_eth": 0.006952,
-      "gas_scaled_profit_committed_eth": 0.006
+      "gas_scaled_profit_eth": 0.007024,
+      "gas_scaled_profit_committed_eth": 0.006073
     },
     {
       "gas_price_gwei": 15,
-      "challenge_cost_eth": 0.012072,
-      "committed_challenge_cost_eth": 0.013501,
-      "fixed_bond_profit_eth": -0.002072,
+      "challenge_cost_eth": 0.011964,
+      "committed_challenge_cost_eth": 0.013391,
+      "fixed_bond_profit_eth": -0.001964,
       "gas_scaled_bond_eth": 0.0225,
-      "gas_scaled_profit_eth": 0.010428,
-      "gas_scaled_profit_committed_eth": 0.008999
+      "gas_scaled_profit_eth": 0.010536,
+      "gas_scaled_profit_committed_eth": 0.009109
     },
     {
       "gas_price_gwei": 20,
-      "challenge_cost_eth": 0.016096,
-      "committed_challenge_cost_eth": 0.018001,
-      "fixed_bond_profit_eth": -0.006096,
+      "challenge_cost_eth": 0.015951,
+      "committed_challenge_cost_eth": 0.017855,
+      "fixed_bond_profit_eth": -0.005951,
       "gas_scaled_bond_eth": 0.03,
-      "gas_scaled_profit_eth": 0.013904,
-      "gas_scaled_profit_committed_eth": 0.011999
+      "gas_scaled_profit_eth": 0.014049,
+      "gas_scaled_profit_committed_eth": 0.012145
     },
     {
       "gas_price_gwei": 30,
-      "challenge_cost_eth": 0.024144,
-      "committed_challenge_cost_eth": 0.027001,
-      "fixed_bond_profit_eth": -0.014144,
+      "challenge_cost_eth": 0.023927,
+      "committed_challenge_cost_eth": 0.026782,
+      "fixed_bond_profit_eth": -0.013927,
       "gas_scaled_bond_eth": 0.045,
-      "gas_scaled_profit_eth": 0.020856,
-      "gas_scaled_profit_committed_eth": 0.017999
+      "gas_scaled_profit_eth": 0.021073,
+      "gas_scaled_profit_committed_eth": 0.018218
     },
     {
       "gas_price_gwei": 50,
-      "challenge_cost_eth": 0.04024,
-      "committed_challenge_cost_eth": 0.045002,
-      "fixed_bond_profit_eth": -0.03024,
+      "challenge_cost_eth": 0.039878,
+      "committed_challenge_cost_eth": 0.044636,
+      "fixed_bond_profit_eth": -0.029878,
       "gas_scaled_bond_eth": 0.075,
-      "gas_scaled_profit_eth": 0.03476,
-      "gas_scaled_profit_committed_eth": 0.029998
+      "gas_scaled_profit_eth": 0.035122,
+      "gas_scaled_profit_committed_eth": 0.030364
     },
     {
       "gas_price_gwei": 75,
-      "challenge_cost_eth": 0.06036,
-      "committed_challenge_cost_eth": 0.067503,
-      "fixed_bond_profit_eth": -0.05036,
+      "challenge_cost_eth": 0.059818,
+      "committed_challenge_cost_eth": 0.066954,
+      "fixed_bond_profit_eth": -0.049818,
       "gas_scaled_bond_eth": 0.1125,
-      "gas_scaled_profit_eth": 0.05214,
-      "gas_scaled_profit_committed_eth": 0.044997
+      "gas_scaled_profit_eth": 0.052682,
+      "gas_scaled_profit_committed_eth": 0.045546
     },
     {
       "gas_price_gwei": 100,
-      "challenge_cost_eth": 0.08048,
-      "committed_challenge_cost_eth": 0.090005,
-      "fixed_bond_profit_eth": -0.07048,
+      "challenge_cost_eth": 0.079757,
+      "committed_challenge_cost_eth": 0.089273,
+      "fixed_bond_profit_eth": -0.069757,
       "gas_scaled_bond_eth": 0.15,
-      "gas_scaled_profit_eth": 0.06952,
-      "gas_scaled_profit_committed_eth": 0.059995
+      "gas_scaled_profit_eth": 0.070243,
+      "gas_scaled_profit_committed_eth": 0.060727
     },
     {
       "gas_price_gwei": 150,
-      "challenge_cost_eth": 0.12072,
-      "committed_challenge_cost_eth": 0.135007,
-      "fixed_bond_profit_eth": -0.11072,
+      "challenge_cost_eth": 0.119635,
+      "committed_challenge_cost_eth": 0.133909,
+      "fixed_bond_profit_eth": -0.109635,
       "gas_scaled_bond_eth": 0.225,
-      "gas_scaled_profit_eth": 0.10428,
-      "gas_scaled_profit_committed_eth": 0.089993
+      "gas_scaled_profit_eth": 0.105365,
+      "gas_scaled_profit_committed_eth": 0.091091
     },
     {
       "gas_price_gwei": 200,
-      "challenge_cost_eth": 0.16096,
-      "committed_challenge_cost_eth": 0.180009,
-      "fixed_bond_profit_eth": -0.15096,
+      "challenge_cost_eth": 0.159514,
+      "committed_challenge_cost_eth": 0.178545,
+      "fixed_bond_profit_eth": -0.149514,
       "gas_scaled_bond_eth": 0.3,
-      "gas_scaled_profit_eth": 0.13904,
-      "gas_scaled_profit_committed_eth": 0.119991
+      "gas_scaled_profit_eth": 0.140486,
+      "gas_scaled_profit_committed_eth": 0.121455
     }
   ],
   "assumptions": {
@@ -133,33 +133,33 @@
     "decision_cadence": "one decision per position per day (hf_baseline)"
   },
   "gas_per_position_day": {
-    "trusttier": 320111,
-    "always_zk": 1005834
+    "trusttier": 320374,
+    "always_zk": 1005895
   },
   "viability": [
     {
       "network": "Ethereum L1 (20 gwei)",
       "gas_price_gwei": 20.0,
-      "trusttier_usd_per_position_year": 7010.43,
-      "trusttier_min_debt_usd": 1402086.0,
-      "always_zk_usd_per_position_year": 22027.76,
-      "always_zk_min_debt_usd": 4405553.0
+      "trusttier_usd_per_position_year": 7016.19,
+      "trusttier_min_debt_usd": 1403238.0,
+      "always_zk_usd_per_position_year": 22029.1,
+      "always_zk_min_debt_usd": 4405820.0
     },
     {
       "network": "Ethereum L1 (5 gwei)",
       "gas_price_gwei": 5.0,
-      "trusttier_usd_per_position_year": 1752.61,
-      "trusttier_min_debt_usd": 350522.0,
-      "always_zk_usd_per_position_year": 5506.94,
-      "always_zk_min_debt_usd": 1101388.0
+      "trusttier_usd_per_position_year": 1754.05,
+      "trusttier_min_debt_usd": 350810.0,
+      "always_zk_usd_per_position_year": 5507.28,
+      "always_zk_min_debt_usd": 1101455.0
     },
     {
       "network": "Rollup (0.05 gwei effective)",
       "gas_price_gwei": 0.05,
-      "trusttier_usd_per_position_year": 17.53,
-      "trusttier_min_debt_usd": 3505.0,
+      "trusttier_usd_per_position_year": 17.54,
+      "trusttier_min_debt_usd": 3508.0,
       "always_zk_usd_per_position_year": 55.07,
-      "always_zk_min_debt_usd": 11014.0
+      "always_zk_min_debt_usd": 11015.0
     }
   ]
 }

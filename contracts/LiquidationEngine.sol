@@ -83,6 +83,22 @@ contract LiquidationEngine is Ownable {
     TierAuditLog public auditLog;
     ITier2Verifier public tier2Verifier;
     IPositionSource public positionSource;
+    /// @notice Version of the current Tier-2 model (verifier, model hash,
+    ///         weights hash); incremented by every `setTier2Verifier`. Packed
+    ///         into `positionSource`'s slot, which every decision already
+    ///         reads, so recording it with a claim costs almost nothing.
+    uint24 public tier2Version;
+
+    /// @notice Every Tier-2 model ever set, by version. A cheap claim records
+    ///         the version current when it was made, and a challenge is
+    ///         judged against that version, so a model update during a
+    ///         claim's window cannot change how the claim is judged.
+    struct ModelVersion {
+        ITier2Verifier verifier;
+        bytes32 modelHash;
+        uint256 weightsHash;
+    }
+    mapping(uint24 => ModelVersion) public modelVersions;
 
     /// @notice The registered model whose circuit `tier2Verifier` verifies.
     bytes32 public tier2ModelHash;
@@ -159,6 +175,7 @@ contract LiquidationEngine is Ownable {
         bool challenged;           // slot 1
         bool isCommitment;         // slot 1: the open claim is Tier 1
         bool revealed;             // slot 1: its commitment was opened
+        uint24 modelVersion;       // slot 1: Tier-2 model version the claim is judged by
         bytes32 featureSnapshot;   // slot 2: keccak256 of the claim's five features
     }
 
@@ -199,6 +216,8 @@ contract LiquidationEngine is Ownable {
     event BondForfeited(uint256 indexed positionId, address indexed claimant, uint256 bond);
     event ChallengeCommitted(uint256 indexed positionId, address indexed challenger);
     event Tier2VerifierUpdated(address indexed newVerifier, bytes32 indexed modelHash, uint256 weightsHash);
+    /// @notice A Tier-2 model was recorded as `version`; claims made from now on are judged by it.
+    event Tier2VersionSet(uint256 indexed version, address verifier, bytes32 modelHash, uint256 weightsHash);
     event PositionSourceUpdated(address indexed newSource);
     event LiquidatorUpdated(address indexed newLiquidator);
     event SequencerFeedUpdated(address indexed feed);
@@ -254,10 +273,8 @@ contract LiquidationEngine is Ownable {
     ) Ownable(msg.sender) {
         modelRegistry = ModelRegistry(_modelRegistry);
         auditLog = TierAuditLog(_auditLog);
-        tier2Verifier = ITier2Verifier(_tier2Verifier);
-        tier2ModelHash = _tier2ModelHash;
-        tier2WeightsHash = _tier2WeightsHash;
         positionSource = IPositionSource(_positionSource);
+        _setTier2(_tier2Verifier, _tier2ModelHash, _tier2WeightsHash);
         maxPriceAge = _maxPriceAge;
         maxVolatilityAge = _maxVolatilityAge;
     }
@@ -304,6 +321,11 @@ contract LiquidationEngine is Ownable {
         return _state[positionId].challenged;
     }
 
+    /// @notice The Tier-2 model version a cheap claim on `positionId` is judged by.
+    function claimModelVersion(uint256 positionId) external view returns (uint256) {
+        return _state[positionId].modelVersion;
+    }
+
     function commitmentRevealed(uint256 positionId) external view returns (bool) {
         return _state[positionId].revealed;
     }
@@ -322,10 +344,20 @@ contract LiquidationEngine is Ownable {
         external
         onlyOwner
     {
+        _setTier2(_tier2Verifier, _tier2ModelHash, _tier2WeightsHash);
+        emit Tier2VerifierUpdated(_tier2Verifier, _tier2ModelHash, _tier2WeightsHash);
+    }
+
+    /// @dev Sets the current Tier-2 model and records it as a new version;
+    ///      earlier versions stay available to judge the claims made under them.
+    function _setTier2(address _tier2Verifier, bytes32 _tier2ModelHash, uint256 _tier2WeightsHash) internal {
+        uint24 v = tier2Version + 1;
+        tier2Version = v;
+        modelVersions[v] = ModelVersion(ITier2Verifier(_tier2Verifier), _tier2ModelHash, _tier2WeightsHash);
         tier2Verifier = ITier2Verifier(_tier2Verifier);
         tier2ModelHash = _tier2ModelHash;
         tier2WeightsHash = _tier2WeightsHash;
-        emit Tier2VerifierUpdated(_tier2Verifier, _tier2ModelHash, _tier2WeightsHash);
+        emit Tier2VersionSet(v, _tier2Verifier, _tier2ModelHash, _tier2WeightsHash);
     }
 
     /// @notice The tier bands for a position whose quantized volatility
@@ -596,6 +628,7 @@ contract LiquidationEngine is Ownable {
         st.challenged = false;
         st.isCommitment = commitment;
         st.revealed = false;
+        st.modelVersion = tier2Version;
         snap = _featureHash(q);
         st.featureSnapshot = snap;
         emit FeaturesSnapshotted(positionId, q, deltaBps);
@@ -617,7 +650,14 @@ contract LiquidationEngine is Ownable {
     ///      fails (checks-effects-interactions): the revert undoes the writes,
     ///      and a re-entrant call from the verifier would only see final state.
     function _verify(bytes calldata proof, uint256[] calldata publicInputs) internal returns (bool) {
-        try tier2Verifier.verifyProof(proof, publicInputs) returns (bool ok) {
+        return _verifyWith(tier2Verifier, proof, publicInputs);
+    }
+
+    function _verifyWith(ITier2Verifier verifier, bytes calldata proof, uint256[] calldata publicInputs)
+        internal
+        returns (bool)
+    {
+        try verifier.verifyProof(proof, publicInputs) returns (bool ok) {
             return ok;
         } catch {
             return false;
@@ -804,18 +844,22 @@ contract LiquidationEngine is Ownable {
         uint256 bond = st.bond;
         if (bond == 0) revert NotChallengeable(positionId);
         if (block.timestamp > st.challengeDeadline) revert ChallengeWindowClosed(positionId);
-        _requireTier2Model(modelHash);
+        // Judged by the model version the claim was made under, not the current
+        // one: a model update during the window cannot change the verdict.
+        ModelVersion storage mv = modelVersions[st.modelVersion];
+        if (modelHash != mv.modelHash) revert ModelNotBoundToVerifier(modelHash);
         if (publicInputs.length <= INSTANCE_LABEL || _proofFeatureHash(publicInputs) != st.featureSnapshot) {
             revert ProofNotForPosition(positionId);
         }
-        _requireWeights(positionId, publicInputs);
+        uint256 h = publicInputs[INSTANCE_WEIGHTS_HASH];
+        if (h != mv.weightsHash) revert WrongModelWeights(positionId, h);
         if (publicInputs[INSTANCE_LABEL] != HIGH_RISK) revert ChallengeDidNotContradictClaim(positionId);
 
         st.challenged = true;
         st.bond = 0;
         if (!st.liquidationFinal) st.decided = false; // the claim was false: re-open for Tier 2
         pendingWithdrawals[msg.sender] += bond;
-        if (!_verify(proof, publicInputs)) revert InvalidZkProof(positionId); // undoes the writes above
+        if (!_verifyWith(mv.verifier, proof, publicInputs)) revert InvalidZkProof(positionId); // undoes the writes above
 
         emit DecisionChallenged(positionId, msg.sender, bond);
     }

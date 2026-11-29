@@ -40,7 +40,7 @@
       "bad_debt": 0.0556,
       "borrower_bonus_paid": 29.0852,
       "soft_liquidations": 2262,
-      "gas": 28809963989,
+      "gas": 28833629951,
       "tier_counts": {
         "HEURISTIC": 69629,
         "COMMITMENT": 17045,
@@ -51,7 +51,7 @@
       "borrower_bonus_paid_pct_of_debt": 1.626,
       "positions_soft_liquidated": 1238,
       "unnecessary_soft_liquidations": 282,
-      "gas_per_position_day": 320111
+      "gas_per_position_day": 320374
     },
     "always_zk": {
       "forced_liquidations": 373,
@@ -59,7 +59,7 @@
       "bad_debt": 0.0556,
       "borrower_bonus_paid": 29.0852,
       "soft_liquidations": 2262,
-      "gas": 90525046082,
+      "gas": 90530570676,
       "tier_counts": {
         "HEURISTIC": 0,
         "COMMITMENT": 0,
@@ -70,7 +70,7 @@
       "borrower_bonus_paid_pct_of_debt": 1.626,
       "positions_soft_liquidated": 1238,
       "unnecessary_soft_liquidations": 282,
-      "gas_per_position_day": 1005834
+      "gas_per_position_day": 1005895
     }
   },
   "trusttier_gas_saving_vs_always_zk_pct": 68.2,

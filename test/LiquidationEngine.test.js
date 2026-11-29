@@ -363,7 +363,7 @@ describe("LiquidationEngine (verified on-chain inputs)", function () {
       await expect(engine.challengeDecision(SAFE, MODEL, PROOF, []))
         .to.be.revertedWithCustomError(engine, "ProofNotForPosition");
       await expect(engine.challengeDecision(SAFE, UNREGISTERED, PROOF, good))
-        .to.be.revertedWithCustomError(engine, "ModelNotAuthorized");
+        .to.be.revertedWithCustomError(engine, "ModelNotBoundToVerifier");
       await mockVerifier.setShouldVerify(false);
       await expect(engine.challengeDecision(SAFE, MODEL, PROOF, good)).to.be.revertedWithCustomError(engine, "InvalidZkProof");
       await mockVerifier.setShouldVerify(true);
@@ -462,6 +462,67 @@ describe("LiquidationEngine (verified on-chain inputs)", function () {
       await expect(engine.setTier2Verifier(await strict.getAddress(), MODEL, WEIGHTS_HASH))
         .to.emit(engine, "Tier2VerifierUpdated").withArgs(await strict.getAddress(), MODEL, WEIGHTS_HASH);
       await expect(tier2(RISKY)).to.be.revertedWithCustomError(engine, "InvalidZkProof");
+    });
+
+    it("a claim is judged by the model version it was made under, not by a later one", async function () {
+      const NEW_MODEL = ethers.keccak256(ethers.toUtf8Bytes("model-v2"));
+      const NEW_WEIGHTS = 777n;
+      await registry.registerModel(NEW_MODEL, "ipfs://v2");
+      const v2 = await (await ethers.getContractFactory("MockTier2Verifier")).deploy();
+      await v2.setShouldVerify(true);
+      expect(await engine.tier2Version()).to.equal(1n);
+
+      await tier0(SAFE, other);                       // made under version 1
+      expect(await engine.claimModelVersion(SAFE)).to.equal(1n);
+      await expect(engine.setTier2Verifier(await v2.getAddress(), NEW_MODEL, NEW_WEIGHTS))
+        .to.emit(engine, "Tier2VersionSet").withArgs(2n, await v2.getAddress(), NEW_MODEL, NEW_WEIGHTS);
+      const [verifierV1, modelV1, weightsV1] = await engine.modelVersions(1);
+      expect(verifierV1).to.equal(await mockVerifier.getAddress());
+      expect(modelV1).to.equal(MODEL);
+      expect(weightsV1).to.equal(WEIGHTS_HASH);
+
+      // A proof under the new model cannot judge the old claim ...
+      await expect(engine.connect(challenger).challengeDecision(SAFE, NEW_MODEL, PROOF, await t.inputs(SAFE, 1, NEW_WEIGHTS)))
+        .to.be.revertedWithCustomError(engine, "ModelNotBoundToVerifier");
+      await expect(engine.connect(challenger).challengeDecision(SAFE, MODEL, PROOF, await t.inputs(SAFE, 1, NEW_WEIGHTS)))
+        .to.be.revertedWithCustomError(engine, "WrongModelWeights");
+      // ... and the old claim is checked with the old verifier: if that rejects, so does the challenge.
+      await mockVerifier.setShouldVerify(false);
+      await expect(engine.connect(challenger).challengeDecision(SAFE, MODEL, PROOF, await t.inputs(SAFE, 1)))
+        .to.be.revertedWithCustomError(engine, "InvalidZkProof");
+      await mockVerifier.setShouldVerify(true);
+      await expect(engine.connect(challenger).challengeDecision(SAFE, MODEL, PROOF, await t.inputs(SAFE, 1)))
+        .to.emit(engine, "DecisionChallenged");
+
+      // New claims are made under version 2 and judged by it; Tier 2 uses the current model.
+      await tier0(SAFE, other);
+      expect(await engine.claimModelVersion(SAFE)).to.equal(2n);
+      await expect(engine.connect(challenger).challengeDecision(SAFE, MODEL, PROOF, await t.inputs(SAFE, 1)))
+        .to.be.revertedWithCustomError(engine, "ModelNotBoundToVerifier");
+      await expect(engine.connect(challenger).challengeDecision(SAFE, NEW_MODEL, PROOF, await t.inputs(SAFE, 1, NEW_WEIGHTS)))
+        .to.emit(engine, "DecisionChallenged");
+      await expect(engine.decideZkProof(RISKY, PAST_ROUND, MODEL, PROOF, await t.inputs(RISKY, 1)))
+        .to.be.revertedWithCustomError(engine, "ModelNotBoundToVerifier");
+      await expect(engine.decideZkProof(RISKY, PAST_ROUND, NEW_MODEL, PROOF, await t.inputs(RISKY, 1, NEW_WEIGHTS)))
+        .to.emit(engine, "LiquidationApproved");
+    });
+
+    it("an honest claim cannot be slashed through a model update made during its window", async function () {
+      const NEW_MODEL = ethers.keccak256(ethers.toUtf8Bytes("model-v2"));
+      await registry.registerModel(NEW_MODEL, "ipfs://v2");
+      await tier0(SAFE, other);
+      // Governance switches to a model (and a verifier that accepts anything) during the window.
+      const lax = await (await ethers.getContractFactory("MockTier2Verifier")).deploy();
+      await lax.setShouldVerify(true);
+      await engine.setTier2Verifier(await lax.getAddress(), NEW_MODEL, 4242n);
+      await mockVerifier.setShouldVerify(false); // version 1's verifier: the claim was honest
+      await expect(engine.connect(challenger).challengeDecision(SAFE, NEW_MODEL, PROOF, await t.inputs(SAFE, 1, 4242n)))
+        .to.be.revertedWithCustomError(engine, "ModelNotBoundToVerifier");
+      await expect(engine.connect(challenger).challengeDecision(SAFE, MODEL, PROOF, await t.inputs(SAFE, 1)))
+        .to.be.revertedWithCustomError(engine, "InvalidZkProof");
+      await increaseTime(3601);
+      await engine.connect(other).reclaimBond(SAFE);
+      expect(await engine.pendingWithdrawals(other.address)).to.equal(BOND);
     });
 
     it("feed age limits are configurable", async function () {

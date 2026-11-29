@@ -29,7 +29,8 @@ random arguments and random time jumps (up to 1 hour, so challenge windows
 and approvals both open and expire): opening positions, moving prices,
 refreshing feeds, toggling proof validity, Tier 0/1/2 decisions, reveals,
 anchors, direct and commit-reveal challenges, bond settlement, liquidations,
-deposits, withdrawals and reward funding. After every call it checks:
+deposits, withdrawals, reward funding and governance model switches (alternating
+between two models with their own verifiers and weights hashes). After every call it checks:
 
 | Property | Meaning |
 |---|---|
@@ -40,13 +41,14 @@ deposits, withdrawals and reward funding. After every call it checks:
 | `echidna_slash_needs_valid_proof_on_snapshot` | A claim is slashed only by a valid high-risk proof on its own snapshot (an honest claim never is) |
 | `echidna_liquidation_needs_fresh_unused_approval` | Every liquidation consumes an approval younger than 30 minutes, at most once |
 | `echidna_bond_bookkeeping` | An open bond has a claimant; a slashed claim holds no bond |
+| `echidna_slash_uses_claims_model_version` | A claim is only ever slashed by a proof under the model version it was made under, even after a model switch |
 
 ```bash
 npx hardhat compile
 echidna . --contract EngineInvariants --config echidna.yaml --test-limit 100000
 ```
 
-**Result:** all seven hold over 100,117 calls (19,559 unique instructions).
+**Result:** all eight hold over 100,172 calls (21,245 unique instructions).
 The coverage report shows every outcome reached, including successful
 slashes (direct and commit-reveal), honest and self-contradicting reveals,
 forfeited and rewarded bonds, superseded claims, expired approvals and
@@ -61,5 +63,17 @@ executed liquidations.
 | Approvals never expire | `echidna_liquidation_needs_fresh_unused_approval` |
 | A challenge ignores the claim's snapshot | `echidna_slash_needs_valid_proof_on_snapshot` |
 | A settled bond is not zeroed (paid twice) | `echidna_engine_is_exactly_solvent` |
+
+The eighth property (`echidna_slash_uses_claims_model_version`) was checked
+the same way, by judging challenges with the *current* model instead of the
+claim's: a directed sequence through the harness (open a position, claim,
+switch the model, challenge under the new model) sets the property's violation
+flag on the planted bug and not on the real contract, and the Hardhat tests
+`a claim is judged by the model version it was made under` and `an honest
+claim cannot be slashed through a model update made during its window` fail
+on it. Random fuzzing did not reach that sequence within 500,201 calls (the
+challenge has to land inside the claim's one-hour window, and Echidna's time
+jumps of up to an hour usually close it), so this bug is not counted as caught
+by Echidna.
 
 CI runs 50,000 calls on every push.
