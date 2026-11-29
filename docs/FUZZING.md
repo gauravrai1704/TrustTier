@@ -64,4 +64,16 @@ executed liquidations.
 | A challenge ignores the claim's snapshot | `echidna_slash_needs_valid_proof_on_snapshot` |
 | A settled bond is not zeroed (paid twice) | `echidna_engine_is_exactly_solvent` |
 
+The eighth property (`echidna_slash_uses_claims_model_version`) was checked
+the same way, by judging challenges with the *current* model instead of the
+claim's: a directed sequence through the harness (open a position, claim,
+switch the model, challenge under the new model) sets the property's violation
+flag on the planted bug and not on the real contract, and the Hardhat tests
+`a claim is judged by the model version it was made under` and `an honest
+claim cannot be slashed through a model update made during its window` fail
+on it. Random fuzzing did not reach that sequence within 500,201 calls (the
+challenge has to land inside the claim's one-hour window, and Echidna's time
+jumps of up to an hour usually close it), so this bug is not counted as caught
+by Echidna.
+
 CI runs 50,000 calls on every push.
