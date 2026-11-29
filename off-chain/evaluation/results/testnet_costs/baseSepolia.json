@@ -1,82 +1,82 @@
 {
   "network": "baseSepolia",
   "chain_id": 84532,
-  "measured_at": "2026-11-24T17:38:39.918Z",
+  "measured_at": "2026-11-29T18:50:09.922Z",
   "rows": [
     {
       "action": "tier0_decideHeuristic",
-      "tx": "0x23320e0a16c1e973c78f22b927773266ffcee361e27fd4fb8425c650a78e7192",
-      "gas_used": 270828,
+      "tx": "0x9a64444a28087c9bd4435c0af61b1ccbca3662b8951473758cd6a1b5d1d67f57",
+      "gas_used": 271082,
       "effective_gas_price_wei": "6000000",
-      "l1_data_fee_wei": "689",
+      "l1_data_fee_wei": "23313118697",
       "arbitrum_l1_gas": null,
       "calldata_bytes": 68,
-      "total_fee_wei": "1624968000689"
+      "total_fee_wei": "1649805118697"
     },
     {
       "action": "tier1_decideCommitment",
-      "tx": "0x69c5f5568547bb8984ada6eb6ae2776a8ca69fb79744e365b77ac9f85f118519",
-      "gas_used": 341462,
+      "tx": "0x0a030f09572b50773fb5733dcf8210b593257c48cbd5ee1082a37f8f4c9ae177",
+      "gas_used": 341716,
       "effective_gas_price_wei": "6000000",
-      "l1_data_fee_wei": "929",
+      "l1_data_fee_wei": "31414986959",
       "arbitrum_l1_gas": null,
       "calldata_bytes": 132,
-      "total_fee_wei": "2048772000929"
+      "total_fee_wei": "2081710986959"
     },
     {
       "action": "tier1_revealCommitment",
-      "tx": "0x08a43104aa2a5aa634c28bd9f9c26a4190ddeaf746b532e88b37ba44289315c9",
-      "gas_used": 39173,
+      "tx": "0x6d17e77e4289003104be8bcb4c8df08d68952dcfd0398a854d17abed3bf34097",
+      "gas_used": 39261,
       "effective_gas_price_wei": "6000000",
-      "l1_data_fee_wei": "1056",
+      "l1_data_fee_wei": "35705300193",
       "arbitrum_l1_gas": null,
       "calldata_bytes": 324,
-      "total_fee_wei": "235038001056"
+      "total_fee_wei": "271271300193"
     },
     {
       "action": "tier2_decideZkProof",
-      "tx": "0xcf35391863b69abbb5ea16cb355d555f2258f982ed4ced89656a66b8605ea917",
-      "gas_used": 1004494,
+      "tx": "0xedbcf2563a25f3903d844fe0126c764065aefdea1675580a7f5a710676531864",
+      "gas_used": 1004556,
       "effective_gas_price_wei": "6000000",
-      "l1_data_fee_wei": "27835",
+      "l1_data_fee_wei": "940766378309",
       "arbitrum_l1_gas": null,
       "calldata_bytes": 4996,
-      "total_fee_wei": "6026964027835"
+      "total_fee_wei": "6968102378309"
     },
     {
       "action": "baseline_deploy",
-      "tx": "0x28a714cdc1dd9f0a246ec5b4f04437f51783557437eeb7e6de24b88e3f0a32eb",
+      "tx": "0xe4b1350fe915ac27176ed24750bdd74b4c5e8e49920aa5cf535e0eafb68f8f99",
       "gas_used": 1019915
     },
     {
       "action": "baseline_setParams",
-      "tx": "0x666bf6fad3f1b98ba668cc54764036db16c73af419f899a96dfd1a3315b2856e",
+      "tx": "0xa7e8c3b336269ca0ca9c3e2158e52af77c26c866955de40d0b04c90dcfa024fe",
       "gas_used": 1001585,
       "effective_gas_price_wei": "6000000",
-      "l1_data_fee_wei": "3179",
+      "l1_data_fee_wei": "107470539742",
       "arbitrum_l1_gas": null,
       "calldata_bytes": 2052,
-      "total_fee_wei": "6009510003179"
+      "total_fee_wei": "6116980539742"
     },
     {
       "action": "baseline_decide",
-      "tx": "0x6759b19040751872ac00e95d811c7f23a8ac4e4261c67242cab25ae900113b8c",
-      "gas_used": 303081,
+      "tx": "0x7ed04b3749f4c3a51b7334eb965dc077e27568173ee94ccf452eef429afed83c",
+      "gas_used": 303148,
       "effective_gas_price_wei": "6000000",
-      "l1_data_fee_wei": "689",
+      "l1_data_fee_wei": "23313118697",
       "arbitrum_l1_gas": null,
       "calldata_bytes": 68,
-      "total_fee_wei": "1818486000689"
+      "total_fee_wei": "1842201118697"
     },
     {
       "action": "liquidate",
-      "tx": "0x974306b9ac077f50827941ba30082e8bc85f8a025eb95861c4f40487ee7b7696",
-      "gas_used": 96654,
-      "effective_gas_price_wei": "5010000",
-      "l1_data_fee_wei": "689",
+      "tx": "0x8a16acaba46d202083943fc84217c6900787820233be9923c693e88c2537bae8",
+      "gas_used": 96632,
+      "effective_gas_price_wei": "6000000",
+      "l1_data_fee_wei": "23313118697",
       "arbitrum_l1_gas": null,
       "calldata_bytes": 36,
-      "total_fee_wei": "484236540689"
+      "total_fee_wei": "603105118697"
     }
   ]
 }
